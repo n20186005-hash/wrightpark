@@ -25,14 +25,16 @@ const operator = copy.operator ?? place.operator;
 const managementSource = place.managementSource ?? place.source;
 const facts = [
   [t.location, place.location],
-  [t.hours, place.hours?.[lang]],
-  [t.fee, place.fee?.[lang]],
+  [t.category, copy.facts.type],
+  [t.duration, copy.facts.duration],
 ].filter(([, value]) => value);
 const faq = [
+  { q: t.when, a: place.hours?.[lang] },
+  { q: t.cost, a: place.fee?.[lang] },
   { q: t.write, a: copy.transport },
   ...copy.faq,
   { q: t.combine, a: copy.next },
-];
+].filter((item): item is { q: string; a: string } => Boolean(item.a));
 const schema = [
   {
     '@type': 'TouristAttraction',
@@ -66,11 +68,10 @@ const schema = [
         <a class="underline" href={nearbyPath(lang)}>{t.directory}</a>
       </nav>
       <h1 class="mt-6 font-serif text-3xl font-bold text-green-deep md:text-4xl">{place.name}</h1>
-      <p class="mt-3 text-lg text-charcoal/75">{place.location}</p>
-      <p class="mt-4 leading-relaxed text-charcoal/80">{copy.intro}</p>
+      <p class="mt-3 text-lg text-charcoal/75">{copy.facts.type} · {place.location}</p>
       <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-charcoal/80">
         {place.rating && <a class="font-semibold text-green-deep underline" href="#reviews">{place.rating.value}/5 ({place.rating.count.toLocaleString(lang)})</a>}
-        {place.hours?.[lang] && <span>{place.hours[lang]}</span>}
+        {place.hours?.[lang] && <a href="#hours" class="underline underline-offset-4">{place.hours[lang]}</a>}
         <a class="rounded-full bg-green-deep px-4 py-2 font-semibold text-white" href={map}>{t.map}</a>
       </div>
       {image && (
@@ -79,6 +80,20 @@ const schema = [
           {place.imageSource && <figcaption class="mt-2 text-xs text-charcoal/70"><a class="underline" href={place.imageSource}>{place.imageCredit ?? t.photographer}</a></figcaption>}
         </figure>
       )}
+      <section class="mt-8">
+        <h2 class="font-serif text-2xl font-semibold text-green-deep">{t.introHeading} {place.name}</h2>
+        <p class="mt-3 leading-relaxed text-charcoal/80">{copy.intro}</p>
+      </section>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2">
+        <section class="glass-card rounded-2xl p-5">
+          <h2 class="font-serif text-xl font-semibold text-green-deep">{t.plan}</h2>
+          <p class="mt-2 leading-relaxed text-charcoal/80">{copy.visit}</p>
+        </section>
+        <section class="glass-card rounded-2xl p-5">
+          <h2 class="font-serif text-xl font-semibold text-green-deep">{t.highlights}</h2>
+          <p class="mt-2 leading-relaxed text-charcoal/80">{copy.highlight}</p>
+        </section>
+      </div>
       <section id="about" class="glass-card mt-8 rounded-2xl p-5 sm:p-6">
         <h2 class="font-serif text-2xl font-semibold text-green-deep">{t.about} {place.name}</h2>
         {operator && (
@@ -104,9 +119,26 @@ const schema = [
         <a class="mt-3 inline-block text-green-deep underline" href={place.source}>{t.source}</a>
       </section>
       <div class="mt-8 space-y-8">
-        {[[t.plan, copy.tip], [t.highlights, copy.highlight], [t.transport, copy.transport], [t.photo, copy.photo]].map(([heading, body]) => (
-          <section><h2 class="font-serif text-xl font-semibold text-green-deep">{heading}</h2><p class="mt-2 leading-relaxed text-charcoal/80">{body}</p></section>
-        ))}
+        <div class="grid gap-4 sm:grid-cols-2">
+          <section class="glass-card scroll-mt-28 rounded-2xl p-5" id="hours">
+            <h2 class="font-serif text-xl font-semibold text-green-deep">{t.hours}</h2>
+            <p class="mt-2 leading-relaxed text-charcoal/80">{place.hours?.[lang]}</p>
+            <a class="mt-3 inline-block text-sm text-green-deep underline" href={place.hoursSource ?? place.visitSource ?? place.accessSource ?? place.source}>{t.hoursSource}</a>
+          </section>
+          <section class="glass-card rounded-2xl p-5" id="admission">
+            <h2 class="font-serif text-xl font-semibold text-green-deep">{t.fee}</h2>
+            <p class="mt-2 leading-relaxed text-charcoal/80">{place.fee?.[lang]}</p>
+            <a class="mt-3 inline-block text-sm text-green-deep underline" href={place.feeSource ?? place.visitSource ?? place.accessSource ?? place.source}>{t.feeSource}</a>
+          </section>
+        </div>
+        <section>
+          <h2 class="font-serif text-xl font-semibold text-green-deep">{t.transport}</h2>
+          <p class="mt-2 leading-relaxed text-charcoal/80">{copy.transport}</p>
+        </section>
+        <section>
+          <h2 class="font-serif text-xl font-semibold text-green-deep">{t.focus}</h2>
+          <p class="mt-2 leading-relaxed text-charcoal/80">{copy.explore}</p>
+        </section>
         <section>
           <h2 class="font-serif text-xl font-semibold text-green-deep">{t.itinerary}</h2>
           <ol class="mt-3 list-decimal space-y-2 pl-5 text-charcoal/80">
@@ -114,13 +146,19 @@ const schema = [
           </ol>
           <p class="mt-3 leading-relaxed text-charcoal/80"><strong>{t.onward}</strong> {copy.next}</p>
         </section>
+        {[[t.tips, copy.tip], [t.photo, copy.photo], [t.stay, copy.stay]].map(([heading, body]) => (
+          <section>
+            <h2 class="font-serif text-xl font-semibold text-green-deep">{heading}</h2>
+            <p class="mt-2 leading-relaxed text-charcoal/80">{body}</p>
+          </section>
+        ))}
         <section id="reviews" class="scroll-mt-28">
           <h2 class="font-serif text-xl font-semibold text-green-deep">{t.reviews}</h2>
           {place.rating && <p class="mt-2">{place.rating.value}/5 · {place.rating.count.toLocaleString(lang)} · <a class="underline" href={place.rating.source ?? map}>{place.rating.sourceName ?? 'Google Maps'}</a> · {t.reviewed} <time datetime={place.rating.date}>{place.rating.date}</time></p>}
           <a class="mt-2 inline-block text-green-deep underline" href={place.rating?.url ?? map}>{t.googleReviews}</a>
         </section>
         <section>
-          <h2 class="font-serif text-xl font-semibold text-green-deep">{t.location}</h2>
+          <h2 class="font-serif text-xl font-semibold text-green-deep">{t.directions}</h2>
           <p class="mt-2 text-charcoal/80">{place.location}</p>
           <a class="mt-3 inline-flex rounded-full bg-green-deep px-4 py-2 font-semibold text-white" href={map}>{t.map}</a>
         </section>

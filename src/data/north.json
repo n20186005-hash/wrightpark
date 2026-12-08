@@ -32,7 +32,14 @@
           "a": "Closed shoes with grip are usually enough on dry lanes. Wear shoes you can clean if rain has left mud between the beds."
         }
       ],
-      "operatorLabel": "Land owned by"
+      "operatorLabel": "Land owned by",
+      "facts": {
+        "type": "Working strawberry farm",
+        "duration": "45–75 minutes"
+      },
+      "stay": "Stay around Km 5 in La Trinidad for an early visit or near lower Session Road for more transport choices.",
+      "explore": "Watch how raised beds and clear lanes make the harvest easier to handle.",
+      "visit": "Pack fruit separately from heavier purchases so it keeps its shape on the ride back."
     },
     "tl": {
       "intro": "Lakarin ang mga daanan sa bukid sa Km 5 para makita kung paano nagtatanim ng presa ang mga magsasaka sa lambak ng La Trinidad. May nagtitinda rin sa may pasukan, kaya may mabibili kahit nagpapahinga ang mga taniman. Pag-aari ng Benguet State University ang lupa at mga lokal na magsasaka ang nag-aalaga sa mga taniman.",
@@ -61,7 +68,14 @@
           "a": "Karaniwang sapat ang saradong sapatos na may kapit kapag tuyo ang daanan. Magsuot ng sapatos na madaling linisin kung maputik matapos umulan."
         }
       ],
-      "operatorLabel": "May-ari ng lupa"
+      "operatorLabel": "May-ari ng lupa",
+      "facts": {
+        "type": "Sakahang taniman ng presa",
+        "duration": "45–75 minuto"
+      },
+      "stay": "Mamili ng tuluyan sa Km 5 sa La Trinidad para sa maagang pagbisita o sa ibabang bahagi ng Session Road para sa mas maraming sakayan.",
+      "explore": "Pansinin kung paano pinadadali ng mataas na pilapil at maluwag na daan ang pag-aani.",
+      "visit": "Ihiwalay ang prutas sa mabibigat na pinamili upang hindi ito madurog sa biyahe."
     },
     "fee": {
       "en": "Free entry. Picking and produce are charged separately.",
@@ -81,7 +95,11 @@
     },
     "historySource": "https://www.latrinidadbenguet.com/post/tieza-eyes-agri-tourism-hub-for-lt",
     "operator": "Benguet State University",
-    "managementSource": "https://www.latrinidadbenguet.com/post/tieza-eyes-agri-tourism-hub-for-lt"
+    "managementSource": "https://www.latrinidadbenguet.com/post/tieza-eyes-agri-tourism-hub-for-lt",
+    "hours": {
+      "en": "Ask growers at the farm gate which plots will admit visitors that day.",
+      "tl": "Itanong sa mga magsasaka sa tarangkahan kung aling taniman ang bukas sa araw na iyon."
+    }
   },
   {
     "slug": "bell-church",
@@ -115,7 +133,14 @@
           "q": "What is the walk like from the highway?",
           "a": "The last stretch climbs the access road, and the precinct itself uses steps between terraces. Ask your driver for the closest permitted drop-off if climbing is difficult."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Chinese-Filipino temple",
+        "duration": "30–45 minutes"
+      },
+      "stay": "Stay in Balili for a short ride to the temple or near Baguio City Public Market for La Trinidad-bound jeepneys.",
+      "explore": "Look above the arches for the curved rooflines and the way they mark the change from one terrace to the next.",
+      "visit": "Walk single file on narrow steps and give way to worshippers."
     },
     "tl": {
       "intro": "Ang Bell Church ay isang sambahang Tsino-Pilipino sa daan mula Baguio papuntang La Trinidad. Mula sa paakyat na pasukan ay mararating ang mga bakuran, makukulay na arko at mga gusali ng templo.",
@@ -143,7 +168,14 @@
           "q": "Matatarik ba ang daanan mula sa pangunahing kalsada?",
           "a": "Paakyat ang huling bahagi ng kalsada at may hagdan sa pagitan ng mga terasa. Itanong sa drayber ang pinakamalapit na pinahihintulutang babaan kung mahirap umakyat."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Sambahang Tsino-Pilipino",
+        "duration": "30–45 minuto"
+      },
+      "stay": "Mamili ng tuluyan sa Balili para sa maikling biyahe o malapit sa Baguio City Public Market para sa mga dyip na pa-La Trinidad.",
+      "explore": "Tumingala sa mga kurbadong bubong sa itaas ng mga arko at tingnan kung paano nila inihihiwalay ang magkakasunod na terasa.",
+      "visit": "Maglakad nang paisa-isa sa makitid na hagdan at magbigay-daan sa mga sumasamba."
     },
     "image": "/gallery/nearby/bell-church.webp",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Bell_Church_Benguet.jpg",
@@ -157,7 +189,16 @@
       "source": "https://wanderlog.com/place/details/4565",
       "sourceName": "Wanderlog · Google Maps"
     },
-    "historySource": "https://visita.baguio.gov.ph/park-tickets"
+    "historySource": "https://visita.baguio.gov.ph/park-tickets",
+    "hours": {
+      "en": "6 a.m.–5 p.m. per Baguio VISITA. Follow posted worship notices.",
+      "tl": "Alas 6 ng umaga hanggang alas 5 ng hapon ayon sa Baguio VISITA. Sundin ang mga paunawa tungkol sa pagsamba."
+    },
+    "fee": {
+      "en": "Ask at the temple gate about any visitor charge.",
+      "tl": "Itanong sa tarangkahan ng templo kung may bayad sa pagbisita."
+    },
+    "accessSource": "https://visita.baguio.gov.ph/park-tickets"
   },
   {
     "slug": "valley-of-colors",
@@ -191,7 +232,14 @@
           "q": "Can I see the whole work from the roadside?",
           "a": "The public viewpoint gives the clearest overall view. The higher houses become harder to see at close range."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Public hillside artwork",
+        "duration": "15–25 minutes"
+      },
+      "stay": "Stay in Balili or Pico for quick access to StoBoSa and Bell Church.",
+      "explore": "From the public viewpoint, look for color bands crossing rooflines and house boundaries.",
+      "visit": "Use the phone zoom for detail shots from the viewing area."
     },
     "tl": {
       "intro": "Ang Colors of StoBoSa ay likhang-sining sa gilid ng bundok na binubuo ng mga bahay na tinitirhan sa Balili. Pinagsama sa pangalan ang Stonehill, Botiwtiw at Sadjap, ang tatlong pamayanang bumubuo sa makulay na dalisdis.",
@@ -219,7 +267,14 @@
           "q": "Makikita ba ang buong likhang-sining mula sa tabi ng kalsada?",
           "a": "Mula sa pampublikong tanawan pinakamadaling makita ang kabuuan. Mahirap masilayan ang matataas na bahay kapag masyadong malapit sa dalisdis."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Pampublikong sining sa dalisdis",
+        "duration": "15–25 minuto"
+      },
+      "stay": "Mamili ng tuluyan sa Balili o Pico para mabilis makarating sa StoBoSa at Bell Church.",
+      "explore": "Mula sa pampublikong tanawan, hanapin ang mga kulay na nagpapatuloy sa magkabilang panig ng mga bubong at bahay.",
+      "visit": "Ilapit sa lente ng telepono ang maliliit na detalye mula sa tanawan."
     },
     "image": "/gallery/nearby/valley-of-colors.webp",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Colors_of_Stobosa.jpg",
@@ -233,7 +288,16 @@
       "source": "https://wanderlog.com/place/details/107790/valley-of-colors",
       "sourceName": "Wanderlog · Google Maps"
     },
-    "historySource": "https://www.tourism.gov.ph/destination/cordillera-administrative-region/benguet/"
+    "historySource": "https://www.tourism.gov.ph/destination/cordillera-administrative-region/benguet/",
+    "hours": {
+      "en": "Roadside viewing is best during daylight.",
+      "tl": "Mas malinaw ang tanawin sa tabi ng kalsada habang maliwanag."
+    },
+    "fee": {
+      "en": "Free to view from the public roadside.",
+      "tl": "Libre ang pagtingin mula sa pampublikong tabi ng kalsada."
+    },
+    "accessSource": "https://galatayo.app/places/la-trinidad"
   },
   {
     "slug": "mount-kalugong",
@@ -267,7 +331,14 @@
           "q": "Is the Mount Yangbew trailhead the same entrance?",
           "a": "Each place has separate access. Ask for Mount Kalugong Cultural Village when arranging your ride."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Limestone ridge and cultural grounds",
+        "duration": "1–2 hours"
+      },
+      "stay": "Stay in Pico or Buyagan to arrange an early ride to the designated Tawang entrance.",
+      "explore": "Compare the bare limestone blocks with the pine-covered stretches between them from the level path.",
+      "visit": "Carry water from town and allow time to descend before late-afternoon fog."
     },
     "tl": {
       "intro": "Nasa itaas ng lambak ng La Trinidad ang Mount Kalugong. Kapansin-pansin dito ang mga batong apog sa pagitan ng mga punong pino at daanan. Ang pangalan ay tumutukoy sa sombrero, na inihahalintulad sa hugis ng isa sa mga bato.",
@@ -295,7 +366,14 @@
           "q": "Iisa ba ang pasukan nito at ng Mount Yangbew?",
           "a": "May sariling pasukan ang bawat lugar. Sabihin na sa Mount Kalugong Cultural Village ka papunta kapag nag-aayos ng sasakyan."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Gulod na batong apog at pook pangkultura",
+        "duration": "1–2 oras"
+      },
+      "stay": "Mamili ng tuluyan sa Pico o Buyagan para makapag-ayos ng maagang sakay patungo sa nakatalagang pasukan sa Tawang.",
+      "explore": "Mula sa patag na daan, paghambingin ang nakalitaw na batong apog at ang mga bahaging may pino sa pagitan nito.",
+      "visit": "Magdala ng tubig mula sa bayan at maglaan ng oras na bumaba bago lumapot ang hamog sa hapon."
     },
     "image": "/gallery/nearby/mount-kalugong.webp",
     "imageSource": "https://commons.wikimedia.org/wiki/File:The_rock_formations_in_Mt_Kalugong.jpg",
@@ -309,7 +387,16 @@
       "source": "https://wanderlog.com/place/details/347155",
       "sourceName": "Wanderlog · Google Maps"
     },
-    "historySource": "https://www.sunstar.com.ph/more-articles/tourist-sites-in-tawang-village-named-"
+    "historySource": "https://www.sunstar.com.ph/more-articles/tourist-sites-in-tawang-village-named-",
+    "hours": {
+      "en": "Local guide lists 7 a.m.–6 p.m. Check access in poor weather.",
+      "tl": "Nakalista sa lokal na gabay ang alas 7 ng umaga hanggang alas 6 ng gabi. Itanong kung bukas kapag masama ang panahon."
+    },
+    "fee": {
+      "en": "Published admission is ₱100. Ask about separate charges at the gate.",
+      "tl": "₱100 ang nakalistang bayad sa pagpasok. Itanong sa tarangkahan kung may ibang singil."
+    },
+    "accessSource": "https://baguio-benguet.com/places/mount-kalugong-cultural-village/"
   },
   {
     "slug": "mount-yangbew",
@@ -343,7 +430,14 @@
           "q": "Does the summit have shade?",
           "a": "The crest is largely open and grassy. Bring a layer for wind and sun protection on clear days."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Grassland summit hike",
+        "duration": "1.5–2.5 hours"
+      },
+      "stay": "Stay in Pico or central La Trinidad if the hike is your first stop.",
+      "explore": "Look back as the path reaches the open grass to see the valley buildings appear below the ridge.",
+      "visit": "Set a turnaround time before you start and keep a light rain layer close at hand."
     },
     "tl": {
       "intro": "Ang Mount Yangbew, na tinatawag ding Mount Jumbo, ay ang bukas at madamong tuktok sa itaas ng Barangay Tawang. Mula sa barangay, paakyat ang landas hanggang sa maluwang na gulod na tanaw ang La Trinidad kapag maaliwalas.",
@@ -371,7 +465,14 @@
           "q": "May lilim ba sa tuktok?",
           "a": "Karamihan sa gulod ay bukas at madamo. Magdala ng damit panangga sa hangin at proteksiyon sa araw kapag maaliwalas."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Pag-akyat sa madamong tuktok",
+        "duration": "1.5–2.5 oras"
+      },
+      "stay": "Mamili ng tuluyan sa Pico o sa sentro ng La Trinidad kung ito ang unang lakad.",
+      "explore": "Lumingon pagdating sa bukas na damuhan upang masilayan ang mga gusali sa lambak sa ibaba ng gulod.",
+      "visit": "Magtakda ng oras ng pagbaba bago umakyat at ihanda ang magaan na panangga sa ulan."
     },
     "image": "/gallery/nearby/mount-yangbew.webp",
     "imageSource": "https://www.cordilleransun.com/2016/03/hiking-destination-in-la-trinidad-gets.html",
@@ -387,7 +488,16 @@
       "sourceName": "Wanderlog · Google Maps"
     },
     "historySource": "https://www.cordilleransun.com/2016/03/hiking-destination-in-la-trinidad-gets.html",
-    "managementSource": "https://www.sunstar.com.ph/more-articles/mount-yangbew-re-opens-to-hikers"
+    "managementSource": "https://www.sunstar.com.ph/more-articles/mount-yangbew-re-opens-to-hikers",
+    "hours": {
+      "en": "Ask Barangay Tawang for the day’s hiking window and registration requirements.",
+      "tl": "Itanong sa Barangay Tawang ang oras ng pag-akyat at patakaran sa pagpaparehistro."
+    },
+    "fee": {
+      "en": "Ask Barangay Tawang for the applicable environmental fee at registration.",
+      "tl": "Itanong ang kaukulang bayad para sa kapaligiran sa pagpaparehistro sa Barangay Tawang."
+    },
+    "accessSource": "https://www.sunstar.com.ph/more-articles/mount-yangbew-re-opens-to-hikers"
   },
   {
     "slug": "baguio-night-market",
@@ -421,7 +531,14 @@
           "q": "Can I rely on card payment?",
           "a": "Carry small notes and coins. If you prefer to pay by card or phone, confirm with each vendor before ordering."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Evening street market",
+        "duration": "45–90 minutes"
+      },
+      "stay": "Stay around Burnham Park or lower Session Road for a walk back after shopping.",
+      "explore": "Notice how the market shifts from racks of thrift clothing to separate rows of ready-to-eat food.",
+      "visit": "Agree on a meeting place at the edge of the market in case your group separates."
     },
     "tl": {
       "intro": "Sa gabi, napupuno ng mga hanay ng damit, kagamitan at pagkain ang bahagi ng Harrison Road sa tabi ng Burnham Park. May sarili itong lugar at oras ng bentahan, hiwalay sa pampublikong pamilihan na dinadalaw sa araw.",
@@ -449,7 +566,14 @@
           "q": "Puwede bang umasa sa pagbabayad sa kard?",
           "a": "Magdala ng barya at maliliit na perang papel. Kung gusto mong magbayad gamit ang kard o telepono, itanong muna sa bawat tindero bago umorder."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Pamilihan sa kalsada sa gabi",
+        "duration": "45–90 minuto"
+      },
+      "stay": "Mamili ng tuluyan sa paligid ng Burnham Park o sa ibabang bahagi ng Session Road para madaling makalakad pabalik.",
+      "explore": "Pansinin ang paglipat mula sa mga sabitan ng ukay-ukay hanggang sa hiwalay na mga hanay ng pagkaing handa nang kainin.",
+      "visit": "Magtakda ng tagpuan sa gilid ng pamilihan kung sakaling magkahiwalay ang inyong pangkat."
     },
     "operator": "City Government of Baguio",
     "hours": {
@@ -468,7 +592,12 @@
       "sourceName": "Google Maps"
     },
     "historySource": "https://www.tourism.gov.ph/destination/cordillera-administrative-region/baguio-city/",
-    "managementSource": "https://www.govserv.org/PH/Baguio-City/112724673914215/Baguio-Visita"
+    "managementSource": "https://www.govserv.org/PH/Baguio-City/112724673914215/Baguio-Visita",
+    "fee": {
+      "en": "Free to walk through. Pay vendors for purchases.",
+      "tl": "Libre ang paglibot. Sa mga tindero binabayaran ang mga binili."
+    },
+    "accessSource": "https://thebestphilippines.com/place/baguio-night-market-baguio/"
   },
   {
     "slug": "emilio-aguinaldo-museum",
@@ -502,7 +631,14 @@
           "q": "Can groups just turn up?",
           "a": "Contact the museum first to agree on the tour schedule and group size."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Philippine independence museum",
+        "duration": "45–75 minutes"
+      },
+      "stay": "Stay near upper Session Road or Baguio Cathedral for a walkable base for downtown heritage stops.",
+      "explore": "Ask how the guides use reproductions and historical objects to explain the sequence of events.",
+      "visit": "Leave time between your reserved tour and your next stop. The street from Session Road includes uphill sections."
     },
     "tl": {
       "intro": "Isinasalaysay ng museo sa Baguio ang pakikibaka para sa kalayaan ng Pilipinas sa pamamagitan ng mga eksibit tungkol kay Emilio Aguinaldo. Nasa Happy Glen Loop ito sa sentro, kaya madaling isunod ang isa pang hinto sa lungsod.",
@@ -530,7 +666,14 @@
           "q": "Puwede bang dumating agad ang isang pangkat?",
           "a": "Makipag-ugnayan muna sa museo para mapagkasunduan ang oras ng paglilibot at bilang ng mga kasama."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Museo ng kasarinlan ng Pilipinas",
+        "duration": "45–75 minuto"
+      },
+      "stay": "Mamili ng tuluyan malapit sa itaas na bahagi ng Session Road o sa Katedral ng Baguio para malakad ang mga pasyalang pangkasaysayan sa sentro.",
+      "explore": "Itanong kung paano ginagamit ng mga gabay ang mga kopya at makasaysayang bagay upang ipaliwanag ang pagkakasunod-sunod ng mga pangyayari.",
+      "visit": "Maglaan ng pagitan sa oras ng paglilibot at susunod na hinto. May paakyat na bahagi mula sa Session Road."
     },
     "image": "/gallery/nearby/emilio-aguinaldo-museum.webp",
     "imageSource": "https://newsinfo.inquirer.net/1603507/aguinaldo-descendant-frayed-1st-ph-flag-losing-battle-with-time",
@@ -544,7 +687,16 @@
       "source": "https://www.google.com/maps/search/General%2BEmilio%2BAguinaldo%2BMuseum%2BBaguio",
       "sourceName": "Google Maps"
     },
-    "historySource": "https://newsinfo.inquirer.net/14128/aguinaldo-museum-in-baguio-now-%E2%80%98interactive%E2%80%99-for-other-heroes-too/amp"
+    "historySource": "https://newsinfo.inquirer.net/14128/aguinaldo-museum-in-baguio-now-%E2%80%98interactive%E2%80%99-for-other-heroes-too/amp",
+    "hours": {
+      "en": "Listings give Tuesday–Sunday, 10 a.m.–5 p.m. Ask the museum to reserve a tour.",
+      "tl": "Nakalista ang Martes hanggang Linggo, alas 10 ng umaga hanggang alas 5 ng hapon. Magtakda ng oras ng paglilibot sa museo."
+    },
+    "fee": {
+      "en": "Ask for current admission and tour prices when booking.",
+      "tl": "Itanong ang kasalukuyang bayad sa pagpasok at paglilibot kapag nagpapareserba."
+    },
+    "accessSource": "https://www.waze.com/live-map/directions/gen.-emilio-aguinaldo-museum-happy-glen-loop-rd-baguio?to=place.w.79036580.790365801.3130933"
   },
   {
     "slug": "philippine-military-academy",
@@ -578,7 +730,14 @@
           "q": "Can I take photos throughout the campus?",
           "a": "Ask gate staff which spaces allow photos and follow notices along the visitor route."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Historic academy grounds and museum",
+        "duration": "1–2 hours"
+      },
+      "stay": "Stay near Camp John Hay or along Loakan Road for an early trip to the academy.",
+      "explore": "Compare the dates on the historic marker with those in the museum to trace how the academy settled in Loakan.",
+      "visit": "Arrange a pickup location outside the gate if your driver will leave during the visit."
     },
     "tl": {
       "intro": "Aktibong paaralan ang Philippine Military Academy sa Fort Gregorio del Pilar. Tumatanggap ito ng mga bisita sa makasaysayang bakuran kapag pinahihintulutan ng akademya. Nakatuon ang pagbisita sa kasaysayan ng kampus at mga tradisyon ng mga kadete.",
@@ -606,7 +765,14 @@
           "q": "Puwede bang kumuha ng larawan saanman sa kampus?",
           "a": "Itanong sa bantay kung saang mga lugar puwedeng kumuha ng larawan at sundin ang mga karatula sa daan ng mga bisita."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Makasaysayang bakuran at museo ng akademya",
+        "duration": "1–2 oras"
+      },
+      "stay": "Mamili ng tuluyan malapit sa Camp John Hay o sa Loakan Road para sa maagang biyahe papuntang akademya.",
+      "explore": "Paghambingin ang mga petsa sa panandang pangkasaysayan at sa museo para masundan ang paglipat ng akademya sa Loakan.",
+      "visit": "Magtakda ng susundong puwesto sa labas ng tarangkahan kung aalis muna ang drayber."
     },
     "operator": "Philippine Military Academy",
     "image": "/gallery/nearby/philippine-military-academy.webp",
@@ -622,7 +788,16 @@
       "sourceName": "Wanderlog · Google Maps"
     },
     "historySource": "https://philhistoricsites.nhcp.gov.ph/registry_database/philippine-military-academy/",
-    "managementSource": "https://www.pma.edu.ph/"
+    "managementSource": "https://www.pma.edu.ph/",
+    "hours": {
+      "en": "Visitor listings give 8 a.m.–5 p.m. Check academy notices and ask about museum access before going.",
+      "tl": "Nakalista ang alas 8 ng umaga hanggang alas 5 ng hapon. Tingnan ang abiso ng akademya at itanong kung bukas ang museo bago pumunta."
+    },
+    "fee": {
+      "en": "Free entry to authorized campus visitor areas. Ask at the gate about the museum.",
+      "tl": "Libre ang pagpasok sa mga bahaging bukas sa bisita. Itanong sa tarangkahan ang bayad sa museo."
+    },
+    "accessSource": "https://baguiovisit.com/attractions/philippine-military-academy"
   },
   {
     "slug": "slu-museum-of-igorot-cultures",
@@ -656,7 +831,14 @@
           "q": "Does the museum offer interpretation for groups?",
           "a": "Museum tours are among the center’s listed services. Contact it to ask about guided group visits."
         }
-      ]
+      ],
+      "facts": {
+        "type": "University ethnographic museum",
+        "duration": "45–75 minutes"
+      },
+      "stay": "Stay around Bonifacio Street or lower Session Road for a short walk to the university gate.",
+      "explore": "Read the community names on the instrument labels and ask how the university’s performance group uses traditional instruments.",
+      "visit": "Allow extra time to check in at the campus gate and ask about carrying large bags into the gallery."
     },
     "tl": {
       "intro": "Nasa Saint Louis University ang museong ito na nagtatanghal ng mga bagay at sining ng mga katutubong pamayanan sa Cordillera. May gawain din ang mga tauhan sa pagsasaliksik at edukasyon bukod sa mga eksibit.",
@@ -684,7 +866,14 @@
           "q": "May gabay ba ang museo para sa mga pangkat?",
           "a": "May paglilibot sa mga serbisyong inililista ng sentro. Makipag-ugnayan upang magtanong tungkol sa pagbisita ng pangkat na may gabay."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Museo ng mga kulturang katutubo sa pamantasan",
+        "duration": "45–75 minuto"
+      },
+      "stay": "Mamili ng tuluyan sa Bonifacio Street o ibabang bahagi ng Session Road para sa maikling lakad patungong tarangkahan.",
+      "explore": "Basahin ang pangalan ng mga pamayanan sa tabi ng mga instrumento at itanong kung paano ginagamit ng pangkat ng pamantasan ang mga tradisyonal na instrumento.",
+      "visit": "Maglaan ng oras sa pagpapalista sa tarangkahan at itanong kung puwedeng magdala ng malaking bag sa galeriya."
     },
     "operator": "Saint Louis University",
     "fee": {
@@ -708,7 +897,8 @@
       "sourceName": "Wanderlog · Google Maps"
     },
     "historySource": "https://www.slu.edu.ph/museum-of-igorot-culture-and-arts/",
-    "managementSource": "https://www.slu.edu.ph/museum-of-igorot-culture-and-arts/"
+    "managementSource": "https://www.slu.edu.ph/museum-of-igorot-culture-and-arts/",
+    "accessSource": "https://www.visitmuseums.ph/listings/slu-museum-of-igorot-cultures-and-arts"
   },
   {
     "slug": "mount-costa",
@@ -742,7 +932,14 @@
           "q": "What can I see beyond the flower beds?",
           "a": "The themed paths include reflective panels and layouts such as a maze. Explore what is open on the day."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Themed landscaped gardens",
+        "duration": "1.5–2.5 hours"
+      },
+      "stay": "Stay near Pico for the Puguis approach or around Legarda Road for an itinerary on the west side of Baguio.",
+      "explore": "Move a few steps beside the mirrors to see how the same panels can reflect either the forest or the path behind you.",
+      "visit": "Shorten your circuit if the stone paths turn slick and leave planted edges clear."
     },
     "tl": {
       "intro": "Ang Mount Costa ay hanay ng mga dinisenyong hardin sa Puguis, sa kanlurang bahagi ng La Trinidad. Pinagdudugtong ng mga landas ang maliliit na tanawin na may magkakaibang disenyo.",
@@ -770,7 +967,14 @@
           "q": "Ano ang makikita bukod sa mga bulaklak?",
           "a": "May mga landas na idinisenyo gamit ang mga salamin at ayos na parang labirinto. Libutin ang mga bahaging bukas sa araw ng pagbisita."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Mga harding may temang disenyo",
+        "duration": "1.5–2.5 oras"
+      },
+      "stay": "Mamili ng tuluyan malapit sa Pico para sa daan pa-Puguis o sa paligid ng Legarda Road para sa mga lakad sa kanlurang Baguio.",
+      "explore": "Humakbang nang kaunti sa tabi ng mga salamin upang makita kung paano naipakikita ng parehong salamin ang gubat o ang landas sa likuran.",
+      "visit": "Paikliin ang paglibot kung madulas ang mga daang bato at huwag tapakan ang mga gilid na may tanim."
     },
     "image": "/gallery/nearby/mount-costa.webp",
     "imageSource": "https://www.tripadvisor.com/Attraction_Review-g676743-d12173747-Reviews-Mount_Costa-La_Trinidad_Benguet_Province_Cordillera_Region_Luzon.html",
@@ -784,6 +988,15 @@
       "source": "https://evendo.com/locations/philippines/luzon/landmark/mount-costa",
       "sourceName": "Evendo · Google Maps"
     },
-    "historySource": "https://baguio-benguet.com/places/mount-costa-garden/"
+    "historySource": "https://baguio-benguet.com/places/mount-costa-garden/",
+    "hours": {
+      "en": "Local guide lists 7 a.m.–5 p.m. Check with Mount Costa for holiday arrangements.",
+      "tl": "Nakalista sa lokal na gabay ang alas 7 ng umaga hanggang alas 5 ng hapon. Itanong sa Mount Costa ang iskedyul sa pista opisyal."
+    },
+    "fee": {
+      "en": "Published admission is ₱300. Check the current charge with Mount Costa.",
+      "tl": "₱300 ang nakalistang bayad. Itanong sa Mount Costa ang kasalukuyang singil."
+    },
+    "accessSource": "https://baguio-benguet.com/places/mount-costa-garden/"
   }
 ]

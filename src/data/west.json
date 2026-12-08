@@ -31,7 +31,14 @@
           "q": "Can I rely on the same hours as the university?",
           "a": "Check museum notices for gallery access. Campus access and exhibition schedules can differ."
         }
-      ]
+      ],
+      "stay": "Stay around Upper Session Road or Governor Pack Road if you want a short walk to the university museum.",
+      "explore": "In the study of weaving, look beyond color to compare how fibers cross and how the finished edges hold their shape. The museum's virtual textile exhibition also gives you a way to prepare for the themes encountered on site.",
+      "visit": "Bring a valid school, senior, disability, or UP ID if you qualify for a discounted or free ticket under the university schedule.",
+      "facts": {
+        "type": "Ethnographic museum",
+        "duration": "45–75 minutes"
+      }
     },
     "tl": {
       "intro": "Iniuugnay ng museo ng etnograpiya sa UP Baguio ang mga bagay at kuwentong pasalita sa mga pamayanang gumawa at gumamit ng mga ito. Mainam itong puntahan bago bumisita sa isang pagawaan ng mga likhang-kamay upang makilala ang iba’t ibang pangkat sa Cordillera.",
@@ -59,7 +66,14 @@
           "q": "Pareho ba ang oras ng museo at ng unibersidad?",
           "a": "Tingnan ang abiso tungkol sa pagpasok sa galeriya. Maaaring magkaiba ang oras ng pagpasok sa kampus at ang iskedyul ng eksibit."
         }
-      ]
+      ],
+      "stay": "Humanap ng matutuluyan sa Upper Session Road o Governor Pack Road kung nais mong malakad ang museo sa unibersidad.",
+      "explore": "Sa pagtingin sa mga hinabi, pansinin bukod sa kulay kung paano nagtatagpo ang mga sinulid at kung paano pinananatili ng mga gilid ang hugis ng tela. Makikita rin sa eksibit ng museo sa internet ang ilang paksang maaari mong balikan pagdating.",
+      "visit": "Magdala ng balidong ID ng paaralan, nakatatanda, taong may kapansanan, o UP kung kuwalipikado ka sa diskuwento o libreng tiket ayon sa talaan ng unibersidad.",
+      "facts": {
+        "type": "Museo ng etnograpiya",
+        "duration": "45–75 minuto"
+      }
     },
     "operator": "University of the Philippines Baguio",
     "image": "/gallery/nearby/museo-kordilyera.webp",
@@ -74,7 +88,17 @@
       "sourceName": "Wanderlog"
     },
     "historySource": "https://www.upb.edu.ph/office-of-the-vice-chancellor-for-academic-affairs/museo-kordilyera/",
-    "managementSource": "https://www.upb.edu.ph/office-of-the-vice-chancellor-for-academic-affairs/museo-kordilyera/"
+    "managementSource": "https://www.upb.edu.ph/office-of-the-vice-chancellor-for-academic-affairs/museo-kordilyera/",
+    "hours": {
+      "en": "Monday–Friday, 9 am–4 pm. Call (074) 423 0119 for the current exhibition schedule.",
+      "tl": "Lunes hanggang Biyernes, 9 ng umaga hanggang 4 ng hapon. Tumawag sa (074) 423 0119 para sa iskedyul ng mga kasalukuyang eksibit."
+    },
+    "hoursSource": "https://museokordilyera.upb.edu.ph/contact-us/",
+    "fee": {
+      "en": "₱60 regular, ₱45 for seniors or visitors with disabilities with ID, and ₱30 for students with ID. UP students, staff, faculty and alumni enter free.",
+      "tl": "₱60 ang karaniwang bayad, ₱45 para sa nakatatanda o taong may kapansanan na may ID, at ₱30 para sa mag-aaral na may ID. Libre para sa mga mag-aaral, kawani, guro, at nagtapos sa UP."
+    },
+    "feeSource": "https://up.edu.ph/wp-content/uploads/2026/03/07-UP-Baguio.pdf#page=464"
   },
   {
     "slug": "baguio-museum",
@@ -108,7 +132,14 @@
           "q": "What can a family focus on during a short visit?",
           "a": "Choose one group of objects, such as clothing or tools, and compare what their labels say about the communities that used them."
         }
-      ]
+      ],
+      "stay": "Stay near Upper Session Road for convenient access to the museum and to eating places downtown. Around Kisad Road, you can add Burnham Park to the same day.",
+      "explore": "The regional and urban collections offer two scales of history. Compare household implements in the Cordillera exhibits with the city-history displays to see how the museum moves from objects used by families to Baguio’s development.",
+      "visit": "Have the guard or front desk point out the most suitable entrance and route if someone in your group needs to avoid stairs.",
+      "facts": {
+        "type": "Regional and city history museum",
+        "duration": "45–60 minutes"
+      }
     },
     "tl": {
       "intro": "Itinatag noong 1977 bilang Baguio Mountain Provinces Museum, pinagsasama ng maliit na museong ito ang mga kagamitang mula sa Cordillera at mga eksibit tungkol sa kasaysayan ng Baguio.",
@@ -136,7 +167,14 @@
           "q": "Ano ang maaaring pagtuunan ng pamilya sa maikling pagbisita?",
           "a": "Pumili ng isang pangkat ng mga bagay, gaya ng kasuotan o kagamitan, at ihambing ang nakasulat tungkol sa mga gumamit sa mga ito."
         }
-      ]
+      ],
+      "stay": "Maghanap ng matutuluyan malapit sa Upper Session Road para madaling makarating sa museo at mga kainan sa sentro. Kung malapit sa Kisad Road, maisasabay mo rin ang Burnham Park.",
+      "explore": "Makikita sa mga koleksiyon ang kasaysayan sa dalawang antas. Ihambing ang mga kagamitang pambahay sa eksibit tungkol sa Cordillera at ang mga tala tungkol sa pag-unlad ng lungsod upang makita ang ugnayan ng dalawa.",
+      "visit": "Magtanong sa bantay o tanggapan kung aling pasukan at daan ang pinakamadaling gamitin kung may kasamang kailangang umiwas sa hagdan.",
+      "facts": {
+        "type": "Museo ng kasaysayan ng lungsod at rehiyon",
+        "duration": "45–60 minuto"
+      }
     },
     "operator": "Baguio Museum Inc.",
     "hours": {
@@ -155,7 +193,13 @@
       "sourceName": "Wanderlog"
     },
     "historySource": "https://www.visitmuseums.ph/listings/baguio-museum-inc",
-    "managementSource": "https://www.visitmuseums.ph/listings/baguio-museum-inc"
+    "managementSource": "https://www.visitmuseums.ph/listings/baguio-museum-inc",
+    "fee": {
+      "en": "Call the museum desk at (074) 248 1147 for current individual and group ticket prices.",
+      "tl": "Tumawag sa (074) 248 1147 upang malaman ang kasalukuyang presyo ng indibidwal at panggrupong tiket."
+    },
+    "feeSource": "https://www.visitmuseums.ph/listings/baguio-museum-inc",
+    "hoursSource": "https://www.visitmuseums.ph/listings/baguio-museum-inc"
   },
   {
     "slug": "session-road",
@@ -189,7 +233,14 @@
           "q": "Can I visit Session Road for free?",
           "a": "Walking along the public street is free. Budget separately for meals, events, and purchases from individual businesses."
         }
-      ]
+      ],
+      "stay": "Stay near Lower Session Road or Magsaysay Avenue if the public market is your next stop. Choose Upper Session Road to be closer to the Governor Pack Road museums.",
+      "explore": "The street's grade changes how you see it: from below, the buildings seem stacked up the hill, while from above the signs, traffic, and storefronts lead your eye toward the central business district.",
+      "visit": "If rain starts, wait inside a café and use the pedestrian crossings after visibility improves. Check the city traffic page before arranging a pickup during a special event.",
+      "facts": {
+        "type": "Historic commercial street",
+        "duration": "30–60 minutes"
+      }
     },
     "tl": {
       "intro": "Pinagdurugtong ng pahilis na kalsadang ito ang mataas na bahagi ng sentro at ang mga lansangan patungo sa Pampublikong Pamilihan ng Baguio. Maraming kapihan, panaderya, at tindahan na maaaring paghintuan habang naglalakad.",
@@ -217,13 +268,30 @@
           "q": "Libre bang puntahan ang Session Road?",
           "a": "Libre ang paglalakad sa pampublikong lansangan. Maglaan ng hiwalay na gastos para sa pagkain, programa at pamimili."
         }
-      ]
+      ],
+      "stay": "Maghanap ng matutuluyan sa ibabang bahagi ng Session Road o sa Magsaysay Avenue kung ang pamilihan ang kasunod mong pupuntahan. Piliin ang Upper Session Road para mas malapit sa mga museo sa Governor Pack Road.",
+      "explore": "Nagbabago ang tanawin dahil sa dalisdis ng kalsada. Mula sa ibaba, tila magkakapatong ang mga gusali. Mula sa itaas, inaakay ng mga karatula, trapiko, at hanay ng mga tindahan ang tingin patungo sa sentro ng kalakalan.",
+      "visit": "Kung umulan, maghintay muna sa loob ng kapihan at gumamit ng tawiran kapag luminaw ang tanawin. Tingnan ang pahina ng lungsod tungkol sa trapiko bago magpasundo kung may espesyal na programa.",
+      "facts": {
+        "type": "Makasaysayang lansangang pangkalakalan",
+        "duration": "30–60 minuto"
+      }
     },
     "image": "/gallery/nearby/session-road.webp",
     "imageSource": "https://baguiotransient.net/guides/walking-distance-burnham-park-transient-baguio",
     "imageCredit": "Baguio Transient",
     "placeId": "ChIJVXnY3EKhkTMRtk1WbiYlVpY",
-    "historySource": "https://thecordillerareview.upb.edu.ph/wp-content/uploads/2021/05/TCR-VII-1_Seng-Guan_Healing-Baguio-City_-Pine-Trees-Tourism-and-Nostalgia-in-a-Fabled-Mountain-City-doi.pdf"
+    "historySource": "https://thecordillerareview.upb.edu.ph/wp-content/uploads/2021/05/TCR-VII-1_Seng-Guan_Healing-Baguio-City_-Pine-Trees-Tourism-and-Nostalgia-in-a-Fabled-Mountain-City-doi.pdf",
+    "hours": {
+      "en": "Public street. Shop hours and event street closures vary. See the city traffic page for current conditions.",
+      "tl": "Pampublikong kalsada. Nag-iiba ang oras ng mga tindahan at pagsasara ng daan kapag may programa. Tingnan ang pahina ng lungsod tungkol sa trapiko."
+    },
+    "hoursSource": "https://alternateroutes.baguio.gov.ph/traffic_flow/",
+    "fee": {
+      "en": "Free to walk. Shops and ticketed events set their own prices.",
+      "tl": "Libre ang paglalakad. Ang mga tindahan at programang may tiket ay may sariling presyo."
+    },
+    "feeSource": "https://rtf.tpb.gov.ph/cordillera/baguio/"
   },
   {
     "slug": "diplomat-hotel",
@@ -257,7 +325,14 @@
           "q": "Does the stop still operate as a hotel?",
           "a": "The building’s hotel period ended in 1987. Plan your visit around the public heritage grounds."
         }
-      ]
+      ],
+      "stay": "Stay on the Dominican Hill or Lourdes side for an early visit, or use Legarda Road as a base if you also want to reach downtown.",
+      "explore": "The repeated arched openings spread the composition horizontally across the hill. From an allowed position off center, you can see how the side wings bring attention back toward the middle of the entrance front.",
+      "visit": "Plan this as an exterior stop and keep moving space around the entry points clear for visitors and staff.",
+      "facts": {
+        "type": "Historic retreat house and public heritage grounds",
+        "duration": "30–45 minutes"
+      }
     },
     "tl": {
       "intro": "Idinisenyo ni Padre Roque Ruaño ang pahingahan ng mga Dominikano na binuksan noong 1915 at naging Diplomat Hotel mula 1973 hanggang 1987. Kapansin-pansin ang malapad na harapang bato at ang bakuran nito sa tuktok ng burol.",
@@ -285,7 +360,14 @@
           "q": "Tumatanggap pa ba ito ng mga bisitang matutulog?",
           "a": "Natapos ang paggamit dito bilang hotel noong 1987. Ituon ang pagbisita sa mga bahaging bukas sa publiko."
         }
-      ]
+      ],
+      "stay": "Maghanap ng matutuluyan sa Dominican Hill o sa may Lourdes kung nais mong pumunta nang maaga. Maginhawa rin ang Legarda Road kung gusto mong makapunta sa sentro.",
+      "explore": "Pinahahaba ng magkakasunod na arko ang anyo ng gusali sa tuktok ng burol. Mula sa pinahihintulutang bahagi sa gilid, mapapansin kung paano ibinabalik ng mga pakpak ng gusali ang tingin sa gitna ng harapan.",
+      "visit": "Ituring itong pagtingin sa labas ng gusali at huwag harangan ang mga pasukan para malayang makadaan ang mga bisita at tauhan.",
+      "facts": {
+        "type": "Makasaysayang pahingahan at pampublikong pook-pamana",
+        "duration": "30–45 minuto"
+      }
     },
     "operator": "City Government of Baguio",
     "image": "/gallery/nearby/diplomat-hotel.webp",
@@ -300,7 +382,17 @@
       "sourceName": "Google Travel"
     },
     "historySource": "https://philhistoricsites.nhcp.gov.ph/registry_database/dominican-hill-and-retreat-house/",
-    "managementSource": "https://philhistoricsites.nhcp.gov.ph/registry_database/dominican-hill-and-retreat-house/"
+    "managementSource": "https://philhistoricsites.nhcp.gov.ph/registry_database/dominican-hill-and-retreat-house/",
+    "hours": {
+      "en": "Plan a daylight visit to the public grounds. Check Baguio VISITA alerts for weather closures and on-site notices for gate hours.",
+      "tl": "Pumunta sa pampublikong bakuran habang maliwanag. Tingnan ang mga abiso ng Baguio VISITA kung sarado dahil sa panahon at ang karatula sa pasukan para sa oras."
+    },
+    "hoursSource": "https://visita.baguio.gov.ph/bulletin/announcements",
+    "fee": {
+      "en": "Free entry to the public grounds during ordinary access. Check posted prices for any event or parking.",
+      "tl": "Libre ang pasok sa pampublikong bakuran sa karaniwang pagbisita. Tingnan ang nakapaskil na halaga kung may programa o bayad sa paradahan."
+    },
+    "feeSource": "https://meridiela.com/philippines/diplomat-hotel/"
   },
   {
     "slug": "mirador-heritage-park",
@@ -334,7 +426,14 @@
           "q": "What should I bring for the bamboo paths?",
           "a": "Wear shoes with good grip and carry water. Keep a light rain layer handy in case fog turns to drizzle."
         }
-      ]
+      ],
+      "stay": "Stay near Lourdes or Dominican Hill if Mirador is your first stop of the day. Downtown around Legarda Road is practical if you want dining choices after returning from the hill.",
+      "explore": "The landscape moves from close views in the bamboo and rock gardens to a wider horizon at the memorial. That contrast is part of the experience, and the quiet sections reward more time than a quick photo stop.",
+      "visit": "As soon as you arrive, note the location of the entrance in relation to the bamboo paths so you can find your way back without rushing.",
+      "facts": {
+        "type": "Contemplative garden and heritage park",
+        "duration": "60–90 minutes"
+      }
     },
     "tl": {
       "intro": "Pinagdurugtong ng mga landas sa pahingahang Heswita ang mga kawayanan, harding bato, lugar ng panalangin, at bantayog ng kapayapaan. Dahan-dahang lumakad upang mapansin ang mga halaman at madama ang katahimikan ng lugar.",
@@ -362,7 +461,14 @@
           "q": "Ano ang dapat dalhin sa kawayanan?",
           "a": "Magsuot ng sapatos na may kapit at magdala ng tubig. Maghanda ng magaang panangga sa ulan kung mauwi sa ambon ang hamog."
         }
-      ]
+      ],
+      "stay": "Maghanap ng matutuluyan malapit sa Lourdes o Dominican Hill kung Mirador ang unang pupuntahan. Maginhawa ang paligid ng Legarda Road kung nais mong may mapili sa mga kainan pagbalik mula sa burol.",
+      "explore": "Mula sa malalapit na tanawin sa kawayanan at hardin ng bato, bubukas ang tanaw sa mas malawak na abot-tanaw sa bantayog. Bahagi ng karanasan ang pagbabagong iyon, at sulit maglaan ng panahon sa mga tahimik na bahagi.",
+      "visit": "Pagdating, tandaan kung nasaan ang pasukan kaugnay ng mga landas sa kawayanan upang madali kang makabalik nang hindi nagmamadali.",
+      "facts": {
+        "type": "Hardin para sa pagninilay at parke ng pamanang pangkultura",
+        "duration": "60–90 minuto"
+      }
     },
     "operator": "Mirador Jesuit Villa",
     "image": "/gallery/nearby/mirador-heritage-park.webp",
@@ -377,7 +483,17 @@
       "sourceName": "Google Travel"
     },
     "historySource": "https://mirador.phjesuits.org/mirador-heritage-and-eco-spirituality-park/",
-    "managementSource": "https://mirador.phjesuits.org/mirador-heritage-and-eco-spirituality-park/"
+    "managementSource": "https://mirador.phjesuits.org/mirador-heritage-and-eco-spirituality-park/",
+    "hours": {
+      "en": "6 am–6 pm, as listed by Baguio VISITA.",
+      "tl": "6 ng umaga–6 ng gabi ayon sa Baguio VISITA."
+    },
+    "hoursSource": "https://visita.baguio.gov.ph/park-tickets",
+    "fee": {
+      "en": "Suggested stewardship offering ₱150, or ₱100 for seniors, people with disabilities and students. Children age 7 and under are free.",
+      "tl": "Iminungkahing ambag sa pangangalaga na ₱150, o ₱100 para sa nakatatanda, taong may kapansanan, at mag-aaral. Libre ang batang 7 taong gulang pababa."
+    },
+    "feeSource": "https://mirador.phjesuits.org/mirador-heritage-and-eco-spirituality-park/"
   },
   {
     "slug": "bencab-museum",
@@ -412,7 +528,14 @@
           "a": "It sits along Asin Road in Tuba, Benguet. Set the destination to Km 6 and plan transport separately from a downtown walk."
         }
       ],
-      "operatorLabel": "Museum project by"
+      "operatorLabel": "Museum project by",
+      "stay": "Stay around Asin Road or Lower Kitma if the museum and west-side stops are your priority. Lower central Baguio is an alternative for easier access to evening meals.",
+      "explore": "A visit can move from the Cordillera collection's objects and textures to very different uses of form and color in contemporary works. Take a moment in each room to see how its display changes the relationship between the works and the visitor.",
+      "visit": "If adding the EcoTrail, build in more time than the gallery estimate and ask where to rejoin your group if some members prefer to stay indoors.",
+      "facts": {
+        "type": "Art museum and ethnographic collection",
+        "duration": "90–120 minutes for galleries"
+      }
     },
     "tl": {
       "intro": "Ipinapakita ng museo sa Asin Road ang mga gawa ni Benedicto Cabrera, sining ng mga makabagong alagad ng sining na Pilipino, at mga likhang mula sa Cordillera. Nasa gilid ito ng bangin kaya may tanawin din sa labas matapos libutin ang mga galeriya.",
@@ -441,15 +564,22 @@
           "a": "Nasa Asin Road ito sa Tuba, Benguet. Hanapin ang Km 6 at maghanda ng masasakyan mula sa sentro."
         }
       ],
-      "operatorLabel": "Proyekto ng"
+      "operatorLabel": "Proyekto ng",
+      "stay": "Maghanap ng matutuluyan sa Asin Road o Lower Kitma kung museo at kanlurang Baguio ang prayoridad. Maaari ring mamalagi sa mababang bahagi ng sentro para madaling makahanap ng hapunan.",
+      "explore": "Mula sa mga bagay at himaymay sa koleksiyon ng Cordillera, mapupunta ka sa ibang paggamit ng hugis at kulay sa mga makabagong likha. Pagmasdan sa bawat silid kung paano binabago ng pagkakaayos ang paraan ng pagtingin sa mga gawa.",
+      "visit": "Kung isasama ang EcoTrail, maglaan ng higit na oras kaysa sa paglibot sa mga galeriya at magtakda ng tagpuan kung may gustong manatili sa loob.",
+      "facts": {
+        "type": "Museo ng sining at koleksiyon ng etnograpiya",
+        "duration": "90–120 minuto para sa mga galeriya"
+      }
     },
     "hours": {
       "en": "Tuesday–Sunday, 9 am–6 pm. Last entry 5:30 pm. Closed Monday, Christmas Day and New Year’s Day.",
       "tl": "Martes–Linggo, 9 ng umaga–6 ng gabi. Huling pasok 5:30 ng hapon. Sarado tuwing Lunes, Pasko at Bagong Taon."
     },
     "fee": {
-      "en": "₱200 regular museum admission; separate EcoTrail fee.",
-      "tl": "₱200 karaniwang tiket sa museo; hiwalay ang bayad sa EcoTrail."
+      "en": "Museum admission is ₱200 regular, ₱150 for seniors and visitors with disabilities with ID, and ₱120 for students with a valid Philippine school ID. Children 42 inches tall or shorter enter free. The EcoTrail has a separate fee.",
+      "tl": "Ang regular na bayad sa museo ay ₱200. ₱150 para sa mga nakatatanda at mga bisitang may kapansanan na may ID, at ₱120 para sa mga estudyanteng may balidong ID mula sa paaralan sa Pilipinas. Libre ang mga batang may taas na 42 pulgada o mas mababa. May hiwalay na bayad sa EcoTrail."
     },
     "image": "/gallery/nearby/bencab-museum.webp",
     "imageSource": "https://www.visitmuseums.ph/listings/bencab-museum",
@@ -464,7 +594,9 @@
     },
     "historySource": "https://bencabmuseum.org/museum-galleries/",
     "operator": "BenCab Art Foundation",
-    "managementSource": "https://bencabmuseum.org/bencab-art-foundation/"
+    "managementSource": "https://bencabmuseum.org/bencab-art-foundation/",
+    "hoursSource": "https://bencabmuseum.org/location-info/",
+    "feeSource": "https://bencabmuseum.org/location-info/"
   },
   {
     "slug": "tam-awan-village",
@@ -498,7 +630,14 @@
           "q": "How can I time a visit for an arts event?",
           "a": "Check the village’s current calendar or call before heading to Pinsao if you want to join a workshop or see a particular exhibition."
         }
-      ]
+      ],
+      "stay": "Stay near Pinsao Proper to spend more time on the village and nearby sites. Ask Tam-awan about hut lodging if you want to stay on site and are comfortable with the arrangement.",
+      "explore": "Compare the shape of the Kalinga and Ifugao structures as you climb the hillside. The village's planned paths fit distinct building forms into the slope, while exhibitions bring a different kind of creative work into the same setting.",
+      "visit": "Book a workshop separately if it is central to your plan. Its activity schedule may differ from the village’s opening hours.",
+      "facts": {
+        "type": "Living heritage village and art space",
+        "duration": "60–90 minutes"
+      }
     },
     "tl": {
       "intro": "Sa makahoy na dalisdis ng Tam-awan naroon ang mga muling itinayong bahay ng Ifugao at Kalinga, kasama ang mga gawaing pansining at pangkultura. Bahagi ng pagbisita ang paglalakad sa pagitan ng mga bahay.",
@@ -526,7 +665,14 @@
           "q": "Paano maisasabay ang pagbisita sa isang gawaing pansining?",
           "a": "Tingnan ang kasalukuyang kalendaryo ng nayon o tumawag bago pumunta sa Pinsao kung may gawaang nais salihan o eksibit na gustong makita."
         }
-      ]
+      ],
+      "stay": "Maghanap ng matutuluyan malapit sa Pinsao Proper para may mas maraming oras sa nayon at mga kalapit na pook. Magtanong din sa Tam-awan tungkol sa pagtuloy sa isang bahay kung komportable ka sa ayos nito.",
+      "explore": "Ihambing ang hugis ng mga bahay ng Kalinga at Ifugao habang umaakyat. Iniaangkop ng mga planadong landas ang iba't ibang gusali sa dalisdis, at nagdadala naman ang mga eksibit ng ibang uri ng sining sa parehong pook.",
+      "visit": "Magpareserba nang hiwalay kung mahalaga sa iyo ang pagsali sa isang gawaan. Maaaring magkaiba ang oras ng gawaing ito at ng pagbubukas ng nayon.",
+      "facts": {
+        "type": "Buhay na nayong pamana at pook-sining",
+        "duration": "60–90 minuto"
+      }
     },
     "operator": "Chanum Foundation, Inc.",
     "hours": {
@@ -544,7 +690,13 @@
       "sourceName": "Google Travel"
     },
     "historySource": "https://tamawanvillage.com/",
-    "managementSource": "https://tamawanvillage.com/"
+    "managementSource": "https://tamawanvillage.com/",
+    "fee": {
+      "en": "Ask the village at (074) 446 2949 for the current entry price. Workshops and overnight hut stays are arranged separately.",
+      "tl": "Tumawag sa nayon sa (074) 446 2949 para sa kasalukuyang bayad sa pagpasok. Hiwalay ang pag-aayos ng mga gawaan at pagtuloy sa bahay."
+    },
+    "feeSource": "https://tamawanvillage.com/",
+    "hoursSource": "https://tamawanvillage.com/"
   },
   {
     "slug": "easter-weaving-room",
@@ -578,7 +730,14 @@
           "q": "Are visitors allowed to handle the threads on the loom?",
           "a": "Leave working threads to the artisans. Staff can advise whether a piece or sample may be handled."
         }
-      ]
+      ],
+      "stay": "Stay in Guisad if you plan to visit the workshop and then continue to Pinsao. Around Legarda Road, you have a central base for combining it with downtown stops.",
+      "explore": "Follow one detail from loom to finished cloth. Seeing the strands spaced on the loom helps explain how the cloth can carry repeating stripes with edges that remain distinct even after sewing.",
+      "visit": "Bring the measurements you need if buying fabric for a specific project. Ask staff whether the finished article needs special care before taking it home.",
+      "facts": {
+        "type": "Working textile shop and weaving workshop",
+        "duration": "30–60 minutes"
+      }
     },
     "tl": {
       "intro": "Ang Easter Weaving Room ay pagawaan at tindahan ng tela sa Guisad na nagsimula noong 1908. Dito mauunawaan kung paano ginagawa ang mga hinabing telang nakikita sa mga museo ng lungsod.",
@@ -606,7 +765,14 @@
           "q": "Maaari bang hawakan ng mga bisita ang sinulid sa habihan?",
           "a": "Ipaubaya sa mga manghahabi ang sinulid na ginagawa pa. Maaaring magturo ang tauhan ng piraso o halimbawang puwedeng hawakan."
         }
-      ]
+      ],
+      "stay": "Maghanap ng matutuluyan sa Guisad kung pupunta ka sa pagawaan at tutuloy sa Pinsao. Mainam na base rin ang Legarda Road kung isasabay mo ang mga pook sa sentro.",
+      "explore": "Sundan ang isang detalye mula sa habihan hanggang sa natapos na tela. Kapag nakita ang pagitan ng mga sinulid sa habihan, mas madaling maunawaan kung paano nananatiling malinaw ang hangganan ng mga guhit kahit natahi na ang tela.",
+      "visit": "Dalhin ang mga sukat na kailangan kung bibili ng tela para sa isang proyekto. Itanong sa tauhan kung nangangailangan ng espesyal na pag-aalaga ang napiling piraso.",
+      "facts": {
+        "type": "Tindahan ng tela at aktibong pagawaan ng habi",
+        "duration": "30–60 minuto"
+      }
     },
     "operator": "Easter Weaving Room, Inc.",
     "hours": {
@@ -625,7 +791,13 @@
       "sourceName": "Wanderlog"
     },
     "historySource": "https://easterweavinginc.com/",
-    "managementSource": "https://easterweavinginc.com/"
+    "managementSource": "https://easterweavinginc.com/",
+    "fee": {
+      "en": "Item prices are set by the shop. For a hosted workshop visit, call (074) 619 0043 and ask about the arrangements.",
+      "tl": "Ang tindahan ang nagtatakda ng presyo ng mga paninda. Para sa pagbisita sa pagawaang may gabay, tumawag sa (074) 619 0043 at magtanong tungkol sa kaayusan."
+    },
+    "feeSource": "https://easterweavinginc.com/",
+    "hoursSource": "https://easterweavinginc.com/"
   },
   {
     "slug": "igorot-stone-kingdom",
@@ -659,7 +831,14 @@
           "q": "What do the stone terraces represent?",
           "a": "The attraction uses terraced forms that evoke mountain landscapes and stone-building traditions of the Cordillera."
         }
-      ]
+      ],
+      "stay": "Stay in Pinsao Proper if you want to be close to both Igorot Stone Kingdom and Tam-awan Village. Booking around Guisad gives you a base between the hillside and downtown.",
+      "explore": "Look for the relationship between the uneven stone faces and the regular lines of the terraces. The contrast is easiest to see from a lower landing with a long view across the hillside.",
+      "visit": "Agree where to meet before splitting up for different stair levels, and allow extra time to walk back down comfortably.",
+      "facts": {
+        "type": "Hillside cultural park",
+        "duration": "60–90 minutes"
+      }
     },
     "tl": {
       "intro": "Makabagong pasyalan sa dalisdis ng Pinsao Proper ang Igorot Stone Kingdom. Hango sa mga paraan ng pagtatayo at mga lokal na kuwento ng Cordillera ang mga hagdan-hagdang pader at tore nito.",
@@ -687,7 +866,14 @@
           "q": "Ano ang ipinahihiwatig ng mga hagdan-hagdang pader na bato?",
           "a": "Ang anyo nito ay hango sa mga tanawin sa kabundukan at tradisyon ng pagtatayo gamit ang bato sa Cordillera."
         }
-      ]
+      ],
+      "stay": "Maghanap ng matutuluyan sa Pinsao Proper kung nais mong malapit sa Igorot Stone Kingdom at Tam-awan Village. Kung sa Guisad mamalagi, nasa pagitan ka ng dalisdis at ng sentro.",
+      "explore": "Pansinin ang ugnayan ng hindi pantay na ibabaw ng mga bato at ng maayos na linya ng magkakapatong na pader. Pinakamadaling makita ang pagkakaiba mula sa mababang bahagi na tanaw ang malaking bahagi ng dalisdis.",
+      "visit": "Magtakda ng tagpuan bago maghiwa-hiwalay sa iba't ibang antas ng hagdan at maglaan ng dagdag na oras sa pagbaba.",
+      "facts": {
+        "type": "Parkeng pangkultura sa dalisdis",
+        "duration": "60–90 minuto"
+      }
     },
     "fee": {
       "en": "₱100 per person on Baguio VISITA; parking listed separately.",
@@ -710,7 +896,9 @@
     },
     "operator": "Igorot Stone Kingdom Inc.",
     "historySource": "https://visita.baguio.gov.ph/park-tickets/11",
-    "managementSource": "https://visita.baguio.gov.ph/park-tickets/11"
+    "managementSource": "https://visita.baguio.gov.ph/park-tickets/11",
+    "hoursSource": "https://visita.baguio.gov.ph/park-tickets/11",
+    "feeSource": "https://visita.baguio.gov.ph/park-tickets/11"
   },
   {
     "slug": "baguio-convention-center",
@@ -744,7 +932,14 @@
           "q": "What makes the building worth noticing before an event?",
           "a": "From the entrance, look at the angled roof and exposed framing. The lobby’s woodwork and mural are visible when access is open."
         }
-      ]
+      ],
+      "stay": "Stay near Governor Pack Road or Upper Session Road if you have an early event. Around Kisad Road, you can combine your booking with a visit to Burnham Park.",
+      "explore": "The lobby's timber framing and mural are easiest to notice when you arrive before the event crowd. From the forecourt, the strong roofline gives a sense of how the building handles a large gathering on a small urban approach.",
+      "visit": "Check the organizer’s policy for registration, queues, and bags. Find your event entrance before using the rest of your time to explore the grounds.",
+      "facts": {
+        "type": "Civic events venue and cultural center",
+        "duration": "30–45 minutes for the approach and lobby, plus event time"
+      }
     },
     "tl": {
       "intro": "Dito ginaganap ang mga programang pangkultura, eksibit, at pagtitipong pampamayanan ng lungsod. Nasa gusali rin ang tanggapan ng turismo kung saan makapagtatanong tungkol sa mga kasalukuyang ruta at abiso.",
@@ -772,7 +967,14 @@
           "q": "Ano ang magandang pansinin sa gusali bago ang programa?",
           "a": "Mula sa pasukan, tingnan ang pahilis na bubong at lantad na balangkas nito. Kapag bukas ang loob, makikita ang mga bahaging kahoy at larawan sa dingding ng bulwagan."
         }
-      ]
+      ],
+      "stay": "Maghanap ng matutuluyan sa Governor Pack Road o Upper Session Road kung maaga ang programa. Kung malapit sa Kisad Road, maisasabay ang pagpunta sa Burnham Park.",
+      "explore": "Mas madaling mapansin ang balangkas na kahoy at larawan sa dingding ng bulwagan kung darating bago dumagsa ang mga dadalo. Mula sa bakuran sa harap, ipinapakita ng malaking bubong ang laki ng gusaling pinagtitipunan sa isang maliit na bahagi ng lungsod.",
+      "visit": "Alamin ang tuntunin ng tagapag-ayos sa pagpapatala, pagpila, at pagdadala ng mga bag. Hanapin muna ang pasukan para sa iyong programa bago maglibot sa bakuran.",
+      "facts": {
+        "type": "Sentro ng kultura at mga pagtitipong pampamayanan",
+        "duration": "30–45 minuto sa labas at bulwagan, bukod sa oras ng programa"
+      }
     },
     "operator": "City Government of Baguio",
     "image": "/gallery/nearby/baguio-convention-center.webp",
@@ -787,6 +989,16 @@
       "sourceName": "Wanderlog"
     },
     "historySource": "https://convease.baguio.gov.ph/",
-    "managementSource": "https://convease.baguio.gov.ph/"
+    "managementSource": "https://convease.baguio.gov.ph/",
+    "hours": {
+      "en": "Public access follows the published event schedule. Check the venue calendar and the organizer’s entry time.",
+      "tl": "Sumusunod ang pagpasok ng publiko sa nakalistang iskedyul ng programa. Tingnan ang kalendaryo at ang takdang oras ng pagpasok."
+    },
+    "hoursSource": "https://convease.baguio.gov.ph/",
+    "fee": {
+      "en": "Check the event listing for tickets, registration or free public entry.",
+      "tl": "Tingnan sa tala ng programa kung kailangan ng tiket o pagpapatala, o kung libre ang pasok."
+    },
+    "feeSource": "https://convease.baguio.gov.ph/"
   }
 ]

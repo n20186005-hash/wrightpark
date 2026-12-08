@@ -32,7 +32,14 @@
           "q": "Can I make this the same stop as Wright Park?",
           "a": "Yes. The upper entrance of Wright Park is directly opposite The Mansion, across Romulo Drive."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Presidential museum",
+        "duration": "45–75 minutes"
+      },
+      "stay": "Stay near Romulo Drive for an early tour followed by a walk at the Pool of Pines across the road.",
+      "explore": "Compare the height and ornament of the gateway with the low, symmetrical front of the house behind it. The long approach leaves the central axis visible from the street.",
+      "visit": "Allow a gap before your next reservation. Guided groups leave at set times and must assemble at the visitor center."
     },
     "tl": {
       "intro": "Nasa tapat mismo ng Luneta ng mga Pino ng Wright Park ang The Mansion, sa kabila ng Romulo Drive. Itinayo ang tahanang pantag-init noong 1908 at ipinanumbalik matapos ang Ikalawang Digmaang Pandaigdig. Narito na rin ang Museo ng Panguluhan. Puwedeng saglit na tumigil sa tarangkahan o maglaan ng oras para sa paglilibot na may gabay.",
@@ -60,7 +67,14 @@
           "q": "Puwede bang isabay ito sa Wright Park?",
           "a": "Oo. Nasa tapat ng The Mansion ang itaas na pasukan ng Wright Park, sa kabila ng Romulo Drive."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Museo ng panguluhan",
+        "duration": "45–75 minuto"
+      },
+      "stay": "Manatili malapit sa Romulo Drive kung balak mong maagang maglibot sa museo at maglakad sa Luneta ng mga Pino sa kabila ng kalsada.",
+      "explore": "Ihambing ang taas at disenyo ng tarangkahan sa mababa at simetrikong harapan ng bahay. Dahil sa mahabang daanan, tanaw ang gitnang linya ng bakuran mula sa kalsada.",
+      "visit": "Maglaan ng pagitan bago ang susunod na reserbasyon. Umaalis ang mga pangkat sa tiyak na oras at nagtitipon muna sa tanggapan ng mga bisita."
     },
     "hours": {
       "en": "Guided tours Tuesday–Sunday. Published tour starts are 9:00–11:00 a.m. and 1:00–3:00 p.m. in half-hour intervals.",
@@ -83,7 +97,9 @@
     "imageCredit": "Francisco M. Pajares, Jr.",
     "imageLicense": "https://creativecommons.org/licenses/by-sa/3.0/deed.en",
     "historySource": "https://baguiomansionhouse.gov.ph/",
-    "managementSource": "https://museums.gov.ph/baguio-mansion-tour-form/"
+    "managementSource": "https://museums.gov.ph/baguio-mansion-tour-form/",
+    "hoursSource": "https://museums.gov.ph/baguio-mansion-tour-form/",
+    "feeSource": "https://museums.gov.ph/baguio-mansion-tour-form/"
   },
   {
     "slug": "baguio-botanical-garden",
@@ -118,7 +134,14 @@
           "q": "Is the visit mostly on level paths?",
           "a": "The garden occupies a slope. The approaches to the terraces involve changes in level, so keep the first loop short if that suits your group."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Botanical garden",
+        "duration": "60–90 minutes"
+      },
+      "stay": "Stay along Leonard Wood Road to reach the garden early. Upper Session Road works well if your afternoon plans are downtown.",
+      "explore": "In the Cordillera section, compare the raised floors and roof profiles of the huts before examining the plantings on the lower terraces.",
+      "visit": "Choose your turnaround point while descending. The uphill return to the main gate may take longer than the same walk down."
     },
     "tl": {
       "intro": "Mula sa Leonard Wood Road, pababa ang mga landas ng Baguio Botanical Garden sa magkakasunod na terasa ng halaman. Pagkatapos ng Wright Park, magandang dito maglakad nang mas matagal sa pagitan ng mga pino, hanay ng bulaklak at eskultura.",
@@ -146,7 +169,14 @@
           "q": "Patag ba ang karamihan sa mga lakaran?",
           "a": "Nasa dalisdis ang hardin at may mga paakyat at pababa sa pagitan ng mga terasa. Pumili ng maikling ikot kung kailangan."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Botanikong hardin",
+        "duration": "60–90 minuto"
+      },
+      "stay": "Manatili sa Leonard Wood Road para maagang makarating sa hardin. Mainam ang itaas na Session Road kung sa sentro ka magpapalipas ng hapon.",
+      "explore": "Sa bahagi ng Cordillera, ihambing ang taas ng sahig at hugis ng bubong ng mga bahay bago tingnan ang mga taniman sa mas mababang terasa.",
+      "visit": "Pumili ng babalikan habang bumababa pa lamang. Maaaring mas matagal ang pag-akyat sa pangunahing pasukan kaysa sa pagbaba."
     },
     "hours": {
       "en": "6:00 a.m.–6:00 p.m. under the regular park schedule.",
@@ -169,7 +199,9 @@
     "imageCredit": "Gelomaics photography",
     "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
     "historySource": "https://visita.baguio.gov.ph/park-tickets",
-    "managementSource": "https://pia.gov.ph/news/baguio-city-wins-2025-asean-public-toilet-award/"
+    "managementSource": "https://pia.gov.ph/news/baguio-city-wins-2025-asean-public-toilet-award/",
+    "hoursSource": "https://visita.baguio.gov.ph/park-tickets",
+    "feeSource": "https://main.baguio.gov.ph/media/announcements?limit=8&page=1"
   },
   {
     "slug": "mines-view-park",
@@ -204,7 +236,14 @@
           "q": "Do souvenir purchases cover park admission?",
           "a": "Check the entrance fee separately at the park gate. Purchases from roadside vendors are separate."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Ridge viewpoint",
+        "duration": "25–45 minutes"
+      },
+      "stay": "Choose Gibraltar Road or Outlook Drive for an early start at the deck and an easy side trip to Good Shepherd.",
+      "explore": "Read the landscape from near to far. The ridge across the valley has sharper folds than the hazier ridgelines behind it, particularly when the clouds lift.",
+      "visit": "If fog hides the deck’s view, set a limit on how long you will wait. Keep time for a stop at the shops or a return to Wright Park."
     },
     "tl": {
       "intro": "Nasa silangang bahagi ng lungsod ang Mines View Park, sa itaas ng mga lambak at dating pook ng pagmimina sa Benguet. Maraming tindahan sa daan papasok. Pagdating sa dulong tanawan, biglang bubukas sa harap mo ang malawak na tanawin.",
@@ -232,7 +271,14 @@
           "q": "Kasama ba sa pagbili ng pasalubong ang bayad sa pagpasok?",
           "a": "Tingnan sa tarangkahan ang hiwalay na bayad sa pagpasok. May sariling singil ang mga nagtitinda sa tabing-daan."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Tanawan sa gulod",
+        "duration": "25–45 minuto"
+      },
+      "stay": "Pumili ng matutuluyan sa Gibraltar Road o Outlook Drive para makapunta nang maaga sa tanawan at madaling makadaan sa Good Shepherd.",
+      "explore": "Pagmasdan ang tanawin mula sa malapit hanggang sa malayo. Mas litaw ang mga tiklop ng gulod sa kabilang panig ng lambak kaysa sa mas malalabong gulod sa likod nito, lalo na kapag umaangat ang ulap.",
+      "visit": "Kung natatakpan ng hamog ang tanawin, magtakda ng hangganan sa paghihintay. Maglaan ng oras para makadaan sa mga tindahan o makabalik sa Wright Park."
     },
     "fee": {
       "en": "Baguio VISITA lists ₱20. Check the posted tariff for exemptions at the gate.",
@@ -251,7 +297,13 @@
     "imageCredit": "Patrickroque01",
     "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
     "historySource": "https://rtf.tpb.gov.ph/cordillera/baguio/",
-    "managementSource": "https://visita.baguio.gov.ph/park-tickets"
+    "managementSource": "https://visita.baguio.gov.ph/park-tickets",
+    "hoursSource": "https://visita.baguio.gov.ph/park-tickets",
+    "hours": {
+      "en": "Visit in daylight and check the city tourism portal’s schedule and weather advisories before heading to the gate.",
+      "tl": "Pumunta habang maliwanag at tingnan ang iskedyul at abiso sa panahon sa portal ng turismo ng lungsod bago tumuloy sa pasukan."
+    },
+    "feeSource": "https://visita.baguio.gov.ph/park-tickets"
   },
   {
     "slug": "good-shepherd-convent",
@@ -286,7 +338,14 @@
           "q": "What can I get if ube jam is sold out?",
           "a": "Look for available fruit preserves and peanut brittle and ask what was stocked that day."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Convent shop",
+        "duration": "20–40 minutes, plus any queue"
+      },
+      "stay": "Stay near Mines View on Gibraltar Road to shop early, or near Pacdal if you want to start at Wright Park first.",
+      "explore": "Look at how the shop packages local flavors for travel. Ube spread, fruit preserves and brittle each take a different form and make different gifts.",
+      "visit": "Put jars upright in a bag with a firm bottom and carry brittle separately to keep it from breaking."
     },
     "tl": {
       "intro": "Kilala ang Good Shepherd sa Gibraltar Road dahil sa tindahan ng Mountain Maid. Dinadayo ito para sa halayang ube, minatamis na prutas at malutong na minatamis na mani. Madali itong puntahan pagkagaling sa Mines View kung gusto mong mag-uwi ng pasalubong mula sa Baguio.",
@@ -314,7 +373,14 @@
           "q": "Ano ang puwedeng bilhin kapag ubos na ang halaya?",
           "a": "Tingnan kung may minatamis na prutas o mani at magtanong kung ano ang bagong dating sa araw na iyon."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Tindahan ng kumbento",
+        "duration": "20–40 minuto, dagdag ang oras sa pila"
+      },
+      "stay": "Manatili malapit sa Mines View sa Gibraltar Road para makapamili nang maaga, o sa Pacdal kung nais unahin ang Wright Park.",
+      "explore": "Tingnan kung paano binabalot ng tindahan ang mga lokal na pagkain para maiuwi. Magkakaiba ang anyo ng halayang ube, minatamis na prutas at malutong na mani kaya iba-iba ring pasalubong ang mga ito.",
+      "visit": "Panatilihing nakatayo ang mga garapon sa bag na may matibay na ilalim. Ihiwalay ang malutong na mani upang hindi madurog."
     },
     "rating": {
       "value": 4.3,
@@ -329,7 +395,17 @@
     "imageCredit": "Irvin Parco Sto. Tomas",
     "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
     "historySource": "https://goodshepherdsisters.info/index.php/economic-justice-1/",
-    "managementSource": "https://goodshepherdsisters.info/index.php/economic-justice-1/"
+    "managementSource": "https://goodshepherdsisters.info/index.php/economic-justice-1/",
+    "hoursSource": "https://goodshepherdsisters.info/index.php/economic-justice-1/",
+    "hours": {
+      "en": "Follow the Mountain Maid announcements linked by the Good Shepherd Sisters for store hours and holiday changes.",
+      "tl": "Sundan ang mga abiso ng Mountain Maid mula sa pahina ng Good Shepherd Sisters para sa oras ng tindahan at pagbabago tuwing pista opisyal."
+    },
+    "feeSource": "https://goodshepherdsisters.info/index.php/economic-justice-1/",
+    "fee": {
+      "en": "Check prices and available products at the shop counter.",
+      "tl": "Tingnan sa puwesto ng tindahan ang presyo at mga produktong mayroon."
+    }
   },
   {
     "slug": "baguio-teachers-camp",
@@ -364,7 +440,14 @@
           "q": "Where should a taxi drop me?",
           "a": "Ask for the Leonard Wood gate on Teachers’ Camp Road and confirm with the driver that you are visiting the entrance."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Historic education campus",
+        "duration": "15–25 minutes for the gate and marker"
+      },
+      "stay": "Stay on Leonard Wood Road for the camp and Botanical Garden, or near Upper Session Road if the visit continues downtown.",
+      "explore": "The scattered halls and cottages reflect the camp’s purpose as a place for educators to live as well as train. Look for the named buildings if the staff allow you inside.",
+      "visit": "Make the entrance your first stop. If the guard can admit you, ask which paths are open during the day’s training sessions."
     },
     "tl": {
       "intro": "Nagsimulang tumanggap ng mga guro ang Baguio Teachers’ Camp noong 1908 at ginagamit pa rin ito para sa pagsasanay at pagpupulong. Makikita ang makasaysayang pasukan sa Leonard Wood Road sa pagitan ng Botanical Garden at sentro ng lungsod.",
@@ -392,7 +475,14 @@
           "q": "Saan dapat magpababa sa taksi?",
           "a": "Sabihin na sa tarangkahan sa Leonard Wood Road sa may Teachers’ Camp Road ka pupunta."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Makasaysayang kampo para sa edukasyon",
+        "duration": "15–25 minuto para sa pasukan at pananda"
+      },
+      "stay": "Manatili sa Leonard Wood Road para sa kampo at Botanical Garden, o malapit sa itaas na Session Road kung tutuloy ka sa sentro.",
+      "explore": "Makikita sa pagkakahiwalay ng mga bulwagan at tirahan na dito nanirahan at nagsanay ang mga guro. Hanapin ang mga gusaling may pangalan kung papayagan kang pumasok.",
+      "visit": "Unahin ang pasukan. Kung papayagan ka ng guwardiya, itanong kung aling mga daan ang bukas habang may pagsasanay."
     },
     "rating": {
       "value": 4.2,
@@ -407,7 +497,17 @@
     "imageCredit": "National Historical Commission of the Philippines",
     "imageLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
     "historySource": "https://philhistoricsites.nhcp.gov.ph/registry_database/baguio-teachers-camp/",
-    "managementSource": "https://www.deped.gov.ph/wp-content/uploads/2018/10/DM_s2008_238.pdf"
+    "managementSource": "https://www.deped.gov.ph/wp-content/uploads/2018/10/DM_s2008_238.pdf",
+    "hoursSource": "https://www.deped.gov.ph/wp-content/uploads/DM_s2024_005.pdf",
+    "hours": {
+      "en": "Arrange interior access with the Teachers’ Camp office around training and event schedules.",
+      "tl": "Makipag-ugnayan sa tanggapan ng Teachers’ Camp para makapasok ayon sa iskedyul ng pagsasanay at mga pagtitipon."
+    },
+    "feeSource": "https://www.deped.gov.ph/wp-content/uploads/DM_s2024_005.pdf",
+    "fee": {
+      "en": "Request current rates from the camp office for booked stays and organized visits.",
+      "tl": "Hingin sa tanggapan ng kampo ang kasalukuyang singil para sa pananatili at organisadong pagbisita."
+    }
   },
   {
     "slug": "laperal-white-house",
@@ -442,7 +542,14 @@
           "q": "What should I confirm before coming for dinner?",
           "a": "Check your reservation and the time of last kitchen orders, especially if coming late."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Heritage residence with restaurant",
+        "duration": "10–20 minutes outside, longer for a meal"
+      },
+      "stay": "Choose Upper Session Road if you want easy access to both Joseph’s and the center. Stay on Leonard Wood Road if the garden is next on your itinerary.",
+      "explore": "Look along the side of the house after taking in the gables. The projecting bays and the slope make the same building look taller from the lower frontage.",
+      "visit": "After an evening meal, meet your ride at the restaurant’s entrance to avoid waiting in the dark on the busier stretch of road."
     },
     "tl": {
       "intro": "Ang Laperal White House ay isang lumang tahanan sa Leonard Wood Road na may puting tabla sa dingding at mataas na bubong. Nasa loob ngayon ang Joseph’s. Kung gusto mong makita ang loob, magplano ng pagbisita bilang kakain sa restawran.",
@@ -470,7 +577,14 @@
           "q": "Ano ang dapat tiyakin bago pumuntang maghapunan?",
           "a": "Kumpirmahin ang reserbasyon at ang huling oras ng pag-order, lalo na kung gagabihin ka."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Makasaysayang bahay na may restawran",
+        "duration": "10–20 minuto sa labas, mas matagal kung kakain"
+      },
+      "stay": "Pumili sa itaas na Session Road para madaling makarating sa Joseph’s at sa sentro. Manatili sa Leonard Wood Road kung hardin ang susunod mong puntahan.",
+      "explore": "Tingnan ang tagiliran pagkatapos pagmasdan ang bubong sa harap. Dahil sa mga bahaging nakausli at sa dalisdis, mas mataas tingnan ang bahay mula sa mas mababang bahagi ng harapan.",
+      "visit": "Pagkatapos maghapunan, sa pasukan ng restawran hintayin ang sundo upang hindi ka magtagal sa madilim at mas abalang bahagi ng kalsada."
     },
     "hours": {
       "en": "Joseph’s dining hours are 11:00 a.m.–10:00 p.m. daily. Last kitchen orders at 8:00 p.m.",
@@ -489,7 +603,13 @@
     "imageCredit": "Ralff Nestor Nacor",
     "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
     "historySource": "https://josephsbaguio.com/",
-    "managementSource": "https://josephsbaguio.com/contact"
+    "managementSource": "https://josephsbaguio.com/contact",
+    "hoursSource": "https://josephsbaguio.com/contact",
+    "feeSource": "https://josephsbaguio.com/contact",
+    "fee": {
+      "en": "Ask Joseph’s for current dining prices and reservation terms.",
+      "tl": "Itanong sa Joseph’s ang kasalukuyang presyo at mga kondisyon ng reserbasyon."
+    }
   },
   {
     "slug": "bamboo-sanctuary",
@@ -524,7 +644,14 @@
           "q": "Why are there different kinds of bamboo here?",
           "a": "The sanctuary holds a living collection for research and education, with space for propagation."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Bamboo sanctuary and paths",
+        "duration": "35–60 minutes"
+      },
+      "stay": "Stay near Pacdal Circle for a short ride to the seminary. If coming from downtown, agree on your return pickup point at the seminary gate.",
+      "explore": "Compare where young shoots appear around established stems. The denser stands leave less light along the trail, while more open stands make it easier to see the branching patterns.",
+      "visit": "Carry water and use shoes with grip. If rain starts, return by the easiest marked path instead of attempting an extra loop."
     },
     "tl": {
       "intro": "May buhay na koleksiyon ng kawayan sa loob ng St. Francis Xavier Seminary sa Liteng, Pacdal. Sa maiikling landas, makikita nang malapitan ang mga tanim. May pulang rehas sa ilang liko sa ilalim ng makapal na dahon.",
@@ -552,7 +679,14 @@
           "q": "Bakit iba-iba ang kawayan dito?",
           "a": "Buhay na koleksiyon ito para sa pananaliksik at pagtuturo at may espasyo para magparami ng mga punla."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Kawayanan at mga landas",
+        "duration": "35–60 minuto"
+      },
+      "stay": "Manatili malapit sa Pacdal Circle para maikli ang biyahe sa seminaryo. Kung mula sa sentro, magtakda ng susunduan sa tarangkahan ng seminaryo.",
+      "explore": "Ihambing kung saan umuusbong ang mga batang kawayan sa paligid ng matatandang puno. Mas madilim sa daanan sa tabi ng siksik na kumpol. Sa mas bukás na kumpol, mas madaling makita ang ayos ng mga sanga.",
+      "visit": "Magdala ng tubig at magsuot ng sapatos na hindi madulas. Kung umulan, dumaan sa pinakamadaling minarkahang landas sa halip na magdagdag ng isa pang ikot."
     },
     "rating": {
       "value": 4.6,
@@ -566,7 +700,17 @@
     "imageSource": "https://baguiocityguide.com/visiting-the-bamboo-eco-park-in-baguio-kyoto-in-baguio/",
     "imageCredit": "Baguio City Guide",
     "historySource": "https://www.worldbamboo.net/_files/ugd/9191d7_1accd3678dec44d1ab47f81f95a3323f.pdf#page=6",
-    "managementSource": "https://thehabitatbaguio.wixsite.com/the-habitat/general-7"
+    "managementSource": "https://thehabitatbaguio.wixsite.com/the-habitat/general-7",
+    "hoursSource": "https://www.waze.com/ur/live-map/directions/ph/car/baguio/bamboo-educational-demo-farm-%28bamboo-sanctuary%29%2C-st.-francis-xavier-seminary?to=place.ChIJb2rRLUOjkTMRGNSmxe7dZLk",
+    "hours": {
+      "en": "Friday–Sunday, 7:30 a.m.–4:30 p.m. per the visitor listing. See the seminary’s notices for holiday changes.",
+      "tl": "Biyernes hanggang Linggo, 7:30 n.u.–4:30 n.h. ayon sa talaan ng bisita. Tingnan ang mga abiso ng seminaryo para sa pagbabago tuwing pista opisyal."
+    },
+    "feeSource": "https://baguio-benguet.com/places/bamboo-sanctuary-st-francis-xavier-seminary/",
+    "fee": {
+      "en": "Free entry is listed for the bamboo paths.",
+      "tl": "Libre ang pagpasok ayon sa talaan para sa kawayanan."
+    }
   },
   {
     "slug": "camp-john-hay",
@@ -601,7 +745,14 @@
           "q": "What should I plan for if it rains?",
           "a": "Keep a paved alternative or an indoor stop on your itinerary and check notices for your chosen trail."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Forested heritage estate",
+        "duration": "2–4 hours"
+      },
+      "stay": "Stay on Loakan Road or inside the camp for early walks near the pines. Choose Upper Session Road if your dinner plans are in the city center.",
+      "explore": "Compare the wide internal roads to the narrow footpaths between pines. The difference affects how much you can see on one walk, even if the sites look close on a map.",
+      "visit": "Choose an exact gate or building when booking a pickup. Giving only the estate name can direct your driver to a different part of the camp."
     },
     "tl": {
       "intro": "Malawak at magubat ang Camp John Hay sa timog-silangang Baguio. Ang dating kampo para sa pahinga ng mga sundalo ay may mga lugar na puwedeng pasyalan, landas sa kagubatan, lumang gusali at mga negosyo na magkakahiwalay sa burol.",
@@ -629,11 +780,18 @@
           "q": "Ano ang magandang plano kung umulan?",
           "a": "Maghanda ng sementadong ruta o pasyalan sa loob ng gusali. Tingnan ang mga abiso para sa landas na pinili mo."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Magubat na pook na may pamanang gusali",
+        "duration": "2–4 na oras"
+      },
+      "stay": "Manatili sa Loakan Road o sa loob ng kampo para makapaglakad nang maaga sa pagitan ng mga pino. Pumili sa itaas na Session Road kung sa sentro ka maghahapunan.",
+      "explore": "Ihambing ang malalapad na kalsada sa loob sa makikitid na landas sa pagitan ng mga pino. Nakaaapekto ang pagkakaiba sa dami ng puwedeng makita sa isang lakad kahit tila magkakalapit ang mga ito sa mapa.",
+      "visit": "Pumili ng tiyak na tarangkahan o gusali kapag nagbubuk ng susundo. Kung pangalan lang ng kampo ang ibibigay mo, maaaring sa ibang bahagi pumunta ang tsuper."
     },
     "fee": {
-      "en": "Estate entry is listed as free. Individual facilities and activities can charge separately.",
-      "tl": "Nakalistang libre ang pagpasok sa kampo. Maaaring may sariling bayad ang mga pasilidad at gawain."
+      "en": "Baguio VISITA lists free estate access. JHMC lists ₱85 as the regular Historical Core admission.",
+      "tl": "Libre ang pangkalahatang pagpasok sa kampo ayon sa Baguio VISITA. ₱85 ang karaniwang singil ng JHMC sa makasaysayang bahagi."
     },
     "rating": {
       "value": 4.7,
@@ -648,7 +806,13 @@
     "imageCredit": "Ceejayjoshp",
     "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
     "historySource": "https://icrs.gcg.gov.ph/profiles/jhmc/",
-    "managementSource": "https://www.jhmc.com.ph/"
+    "managementSource": "https://www.jhmc.com.ph/",
+    "hoursSource": "https://www.jhmc.com.ph/",
+    "hours": {
+      "en": "Check with the specific facility or trail operator for its hours. JHMC publishes estate announcements and a directory.",
+      "tl": "Itanong sa mismong pasilidad o tagapangasiwa ng landas ang oras nito. May mga abiso at talaan ng negosyo ang JHMC."
+    },
+    "feeSource": "https://www.jhmc.com.ph/fees-and-charges/"
   },
   {
     "slug": "baguio-cathedral",
@@ -683,7 +847,14 @@
           "q": "How do I find out when Mass starts?",
           "a": "Use the diocesan directory to contact the cathedral or look for the schedule posted at the entrance."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Diocesan cathedral and shrine",
+        "duration": "25–45 minutes"
+      },
+      "stay": "Stay near Session Road or Kabayanihan. Accommodation on the cathedral’s side of the hill makes it easier to avoid the long staircase on repeated trips.",
+      "explore": "The round window above the main door provides a visual center between two sharply pointed towers. Stand back in the forecourt to see how the different shapes fit together.",
+      "visit": "If people are leaving a service, wait for the stairs and main doors to clear before photographing the building."
     },
     "tl": {
       "intro": "Nasa burol sa itaas ng Session Road ang Katedral ng Baguio. Opisyal itong dambana ng diyosesis para sa Our Lady of the Atonement. Madali itong makilala sa bilog na bintana sa harapan at dalawang tore.",
@@ -711,7 +882,14 @@
           "q": "Paano ko malalaman ang oras ng misa?",
           "a": "Hanapin ang numero ng katedral sa talaan ng diyosesis o tingnan ang iskedyul sa may pintuan."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Katedral at dambanang pandiyosesis",
+        "duration": "25–45 minuto"
+      },
+      "stay": "Manatili malapit sa Session Road o Kabayanihan. Kung sa panig ng burol na kinaroroonan ng katedral ka tutuloy, mas madaling iwasan ang mahabang hagdan sa paulit-ulit na pagbisita.",
+      "explore": "Nasa gitna ng dalawang matutulis na tore ang bilog na bintana sa ibabaw ng pangunahing pintuan. Umatras sa patyo para makita kung paano nagtutugma ang iba’t ibang hugis.",
+      "visit": "Kung kalalabas ng mga nagsimba, hintaying lumuwag ang hagdan at pangunahing pintuan bago kumuha ng larawan."
     },
     "fee": {
       "en": "Free entry according to Baguio VISITA.",
@@ -730,7 +908,13 @@
     "imageCredit": "LMP 2001",
     "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
     "historySource": "https://baguiodiocese.org/Home/",
-    "managementSource": "https://baguiodiocese.org/Home/"
+    "managementSource": "https://baguiodiocese.org/Home/",
+    "hoursSource": "https://baguiodiocese.org/Home/",
+    "hours": {
+      "en": "Consult the diocesan directory or the cathedral noticeboard for the timetable. Plan sightseeing between services.",
+      "tl": "Tingnan ang iskedyul sa talaan ng diyosesis o sa pisara ng katedral. Magplano ng pamamasyal sa pagitan ng mga misa."
+    },
+    "feeSource": "https://visita.baguio.gov.ph/park-tickets"
   },
   {
     "slug": "burnham-park",
@@ -765,7 +949,14 @@
           "q": "Which stop works well after the lake?",
           "a": "Baguio City Public Market is a separate daytime stop nearby. Cross at a marked crossing on the way to the market."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Central public park and lake",
+        "duration": "45–90 minutes"
+      },
+      "stay": "Choose lodging near Kisad Road or Burnham Park to fit in a lake circuit before a downtown visit on foot.",
+      "explore": "Walk along two different banks and watch the angle of the hills change behind the buildings. The open water makes it easier to appreciate how closely the city wraps around the park.",
+      "visit": "Agree on a fixed meeting place beside the lake if part of your group is boating and part is walking. Leave the boarding line clear."
     },
     "tl": {
       "intro": "Nasa mababang bahagi ng sentro ng Baguio ang Burnham Park. Madaling gawing palatandaan ang lawa. Mula sa landas sa tabi ng tubig, may mga sangang daan patungo sa hardin, damuhan at mga pook na pampalipas-oras.",
@@ -793,7 +984,14 @@
           "q": "Ano ang magandang puntahan pagkatapos ng lawa?",
           "a": "Malapit ang Baguio City Public Market at maaari itong puntahan sa araw. Gamitin ang tawirang may marka patungo sa pamilihan."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Pampublikong parke at lawa sa sentro",
+        "duration": "45–90 minuto"
+      },
+      "stay": "Pumili ng matutuluyan malapit sa Kisad Road o Burnham Park para may oras umikot sa lawa bago maglakad patungo sa mga pasyalan sa sentro.",
+      "explore": "Maglakad sa dalawang magkaibang pampang at pagmasdan ang pagbabago ng anggulo ng mga burol sa likod ng mga gusali. Dahil sa bukás na tubig, mas madaling makita kung gaano kalapit sa parke ang lungsod.",
+      "visit": "Pumili ng tiyak na tagpuan sa tabi ng lawa kung may sasakay sa bangka at may maglalakad. Huwag harangan ang pila sa sakayan."
     },
     "fee": {
       "en": "Park entry is free. Boat and bicycle rentals have separate charges.",
@@ -812,7 +1010,13 @@
     "imageCredit": "Patrick Roque",
     "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
     "historySource": "https://rtf.tpb.gov.ph/cordillera/baguio/",
-    "managementSource": "https://pia.gov.ph/news/baguio-city-intensifies-anti-littering-drive/"
+    "managementSource": "https://pia.gov.ph/news/baguio-city-intensifies-anti-littering-drive/",
+    "hoursSource": "https://visita.baguio.gov.ph/",
+    "hours": {
+      "en": "Plan a daylight walk and check city advisories. Boat and bicycle vendors operate on separate schedules.",
+      "tl": "Magplanong maglakad habang maliwanag at tingnan ang mga abiso ng lungsod. May sariling oras ang mga nagpapaupa ng bangka at bisikleta."
+    },
+    "feeSource": "https://visita.baguio.gov.ph/park-tickets"
   },
   {
     "slug": "baguio-city-public-market",
@@ -847,7 +1051,14 @@
           "q": "What is an easy way to get oriented inside?",
           "a": "Choose an entrance as a meeting point and follow section signs instead of relying on an indoor phone signal."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Public market",
+        "duration": "45–75 minutes"
+      },
+      "stay": "Choose Lower Session Road or the Harrison Road side of downtown for a short morning walk. Burnham Park is also close if you want to combine both stops.",
+      "explore": "Compare how quickly people move through the fruit and vegetable aisles and the rows of dry goods. Product displays and the rhythm of shopping change with the section.",
+      "visit": "Buy delicate fruit last and arrange your pickup outside the narrow aisles where vehicles can stop safely."
     },
     "tl": {
       "intro": "Bukas sa maghapon ang Baguio City Public Market sa mababang bahagi ng sentro. Sa magkakaugnay na pasilyo, may gulay at prutas, tuyong paninda, kape at pasalubong. Puwedeng dumiretso sa isang seksiyon o maglakad sa ilan sa mga ito.",
@@ -875,7 +1086,14 @@
           "q": "Paano madaling matandaan ang mga dinaanan sa loob?",
           "a": "Pumili ng pasukan bilang tagpuan at sundan ang mga karatula ng mga seksiyon sakaling mahina ang signal ng telepono."
         }
-      ]
+      ],
+      "facts": {
+        "type": "Pampublikong pamilihan",
+        "duration": "45–75 minuto"
+      },
+      "stay": "Pumili sa ibabang bahagi ng Session Road o sa may Harrison Road para maikli ang lalakarin sa umaga. Malapit din ang Burnham Park kung isasabay mo ang dalawang puntahan.",
+      "explore": "Ihambing ang bilis ng kilos ng mga namimili sa hanay ng prutas at gulay at sa mga puwesto ng tuyong paninda. Nag-iiba ang ayos ng paninda at takbo ng pamimili sa bawat bahagi.",
+      "visit": "Huling bilhin ang mga prutas na madaling mabugbog at pumili ng susunduan sa labas ng makitid na pasilyo kung saan ligtas huminto ang sasakyan."
     },
     "rating": {
       "value": 4.3,
@@ -890,6 +1108,16 @@
     "imageCredit": "Ralff Nestor Nacor",
     "imageLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
     "historySource": "https://workpass.baguio.gov.ph/assets/TAX%20ORDINANCE-2000-001.pdf#page=61",
-    "managementSource": "https://workpass.baguio.gov.ph/assets/TAX%20ORDINANCE-2000-001.pdf#page=61"
+    "managementSource": "https://workpass.baguio.gov.ph/assets/TAX%20ORDINANCE-2000-001.pdf#page=61",
+    "hoursSource": "https://workpass.baguio.gov.ph/assets/TAX%20ORDINANCE-2000-001.pdf#page=62",
+    "hours": {
+      "en": "The city ordinance lists 4:00 a.m.–9:00 p.m. daily for market access. Individual stalls can close earlier.",
+      "tl": "Nakatakda sa ordinansa ng lungsod ang 4:00 n.u.–9:00 n.g. araw-araw para sa pamilihan. Maaaring mas maagang magsara ang ilang puwesto."
+    },
+    "feeSource": "https://workpass.baguio.gov.ph/assets/TAX%20ORDINANCE-2000-001.pdf#page=62",
+    "fee": {
+      "en": "Prices vary by stall. Ask for the unit, package or weight price before buying.",
+      "tl": "Iba-iba ang presyo sa mga puwesto. Itanong ang singil kada piraso, pakete o timbang bago bumili."
+    }
   }
 ]
