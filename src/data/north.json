@@ -11,7 +11,28 @@
       "transport": "Ask for the Strawberry Farm entrance on the La Trinidad main road at Km 5. A jeepney or taxi from central Baguio can drop you near the turn into the farm. Pass the produce stalls to reach the field lanes. Use the signed Km 5 turnoff onto Strawberry Farm Road in Betag. Walk past the produce and souvenir stalls before entering the field lanes.",
       "tip": "Go early for cooler weather and leave the planting beds clear. Entry is free, while picking and produce purchases are charged separately.",
       "photo": "Frame the planted rows from the end of a lane for a view that shows how the terraces or field beds are laid out. Photograph growers only with their permission.",
-      "next": "Stop at Bell Church and the Colors of StoBoSa on the way back toward Baguio. Both are near the city boundary, while the farm lies farther into the valley."
+      "next": "Stop at Bell Church and the Colors of StoBoSa on the way back toward Baguio. Both are near the city boundary, while the farm lies farther into the valley.",
+      "about": "The fields occupy land owned by Benguet State University and cultivated by local growers. Look for parallel beds, irrigation lines and the paths growers keep clear between plantings. The proposed farm improvements discussed by the municipality focus on preserving a working agricultural landscape while making it easier for visitors to see it.",
+      "route": [
+        "Enter from the Km 5 farm turnoff and walk past the produce sellers.",
+        "Ask a grower which fields are open, then follow the farm lanes to the designated plot.",
+        "Return through the entrance stalls for packed produce and arrange a ride on the main road."
+      ],
+      "faq": [
+        {
+          "q": "Can I buy strawberries without picking them?",
+          "a": "Yes. Browse the stands near the entrance and ask which berries came from the local harvest."
+        },
+        {
+          "q": "When can I pick strawberries?",
+          "a": "Growing conditions determine which plots can accept pickers. Ask at the stalls when you arrive and agree on the rate before starting."
+        },
+        {
+          "q": "Do I need boots?",
+          "a": "Closed shoes with grip are usually enough on dry lanes. Wear shoes you can clean if rain has left mud between the beds."
+        }
+      ],
+      "operatorLabel": "Land owned by"
     },
     "tl": {
       "intro": "Lakarin ang mga daanan sa bukid sa Km 5 para makita kung paano nagtatanim ng presa ang mga magsasaka sa lambak ng La Trinidad. May nagtitinda rin sa may pasukan, kaya may mabibili kahit nagpapahinga ang mga taniman. Pag-aari ng Benguet State University ang lupa at mga lokal na magsasaka ang nag-aalaga sa mga taniman.",
@@ -19,7 +40,28 @@
       "transport": "Sabihin sa drayber na sa pasukan ng Strawberry Farm sa Km 5 ka bababa. Puwedeng sumakay ng dyip o taksi mula sa sentro ng Baguio. Lampasan ang mga tindahan ng ani papunta sa mga daanan sa bukid. Sa Km 5 sa Betag, sundan ang karatula papasok sa Strawberry Farm Road. Lampasan ang mga tindahan ng ani at pasalubong bago pumasok sa mga daanan sa bukid.",
       "tip": "Pumunta nang maaga habang malamig pa at manatili sa daanan. Libre ang pagpasok. May hiwalay na bayad sa pamimitas at pagbili ng ani.",
       "photo": "Kunan ang magkakasunod na taniman mula sa dulo ng daanan para makita ang ayos ng mga hanay. Magpaalam muna bago kunan ang mga magsasaka.",
-      "next": "Dumaan sa Bell Church at Colors of StoBoSa sa pagbalik sa Baguio. Kapwa malapit ang mga iyon sa hangganan ng lungsod, samantalang nasa mas loob ng lambak ang bukid."
+      "next": "Dumaan sa Bell Church at Colors of StoBoSa sa pagbalik sa Baguio. Kapwa malapit ang mga iyon sa hangganan ng lungsod, samantalang nasa mas loob ng lambak ang bukid.",
+      "about": "Pag-aari ng Benguet State University ang lupang sinasaka ng mga lokal na magtatanim. Tingnan ang magkakatabing pilapil, mga daluyan ng tubig at ang mga daang pinananatiling maluwag sa pagitan ng mga tanim. Nakatuon ang mga mungkahi ng munisipyo sa pagpapanatili ng sakahan habang ginagawang mas madali itong dalawin.",
+      "route": [
+        "Pumasok sa likuan ng bukid sa Km 5 at lampasan ang mga nagtitinda ng ani.",
+        "Itanong sa magsasaka kung aling taniman ang bukas at sundan ang mga daan patungo sa itinurong puwesto.",
+        "Bumalik sa mga tindahan sa pasukan para bumili ng nakabalot na ani at maghanap ng masasakyan sa pangunahing kalsada."
+      ],
+      "faq": [
+        {
+          "q": "Puwede bang bumili ng presa kahit hindi mamitas?",
+          "a": "Oo. Tumingin sa mga tindahan malapit sa pasukan at itanong kung alin ang mula sa lokal na ani."
+        },
+        {
+          "q": "Kailan maaaring mamitas ng presa?",
+          "a": "Depende sa lagay ng mga pananim kung aling taniman ang bukas. Magtanong pagdating at linawin muna ang presyo bago mamitas."
+        },
+        {
+          "q": "Kailangan ba ng bota?",
+          "a": "Karaniwang sapat ang saradong sapatos na may kapit kapag tuyo ang daanan. Magsuot ng sapatos na madaling linisin kung maputik matapos umulan."
+        }
+      ],
+      "operatorLabel": "May-ari ng lupa"
     },
     "fee": {
       "en": "Free entry. Picking and produce are charged separately.",
@@ -36,7 +78,10 @@
       "url": "https://www.google.com/maps/search/?api=1&query=La+Trinidad+Strawberry+Farm%2C+Km+5%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJCyMfBaWjkTMRPuhksgmvOUg",
       "source": "https://wanderlog.com/place/details/211051/strawberry-farm-home-of-giant-strawberry-cake",
       "sourceName": "Wanderlog · Google Maps"
-    }
+    },
+    "historySource": "https://www.latrinidadbenguet.com/post/tieza-eyes-agri-tourism-hub-for-lt",
+    "operator": "Benguet State University",
+    "managementSource": "https://www.latrinidadbenguet.com/post/tieza-eyes-agri-tourism-hub-for-lt"
   },
   {
     "slug": "bell-church",
@@ -50,7 +95,27 @@
       "transport": "From Baguio, take a La Trinidad jeepney or taxi and ask for Bell Church Road in Balili. The temple access turns off the main highway. Use the temple entrance uphill instead of stopping at the roadside artwork viewpoint. At the La Trinidad welcome arch in Balili, look for the decorated arch marking Bell Church Road. Follow the short side road uphill to the temple gate.",
       "tip": "Keep your voice low, dress for a worship site and check posted photography rules before entering prayer areas. Allow time for slopes and steps.",
       "photo": "An outdoor arch makes a natural foreground for the raised temple roofs. Shoot from the edge of the open courtyard so people can enter.",
-      "next": "See the Colors of StoBoSa from the public roadside viewing area after the temple, then continue farther into La Trinidad for the strawberry fields."
+      "next": "See the Colors of StoBoSa from the public roadside viewing area after the temple, then continue farther into La Trinidad for the strawberry fields.",
+      "about": "The temple is a Chinese-Filipino place of worship in Balili. Its steep site gives the precinct a vertical layout. Painted arches and steps lead from one terrace to the next, and bells, pagoda roofs and dragon details mark the transition into the worship spaces.",
+      "route": [
+        "Find Bell Church Road off the main highway and follow it uphill to the gate.",
+        "Pause in the first public courtyard and look for the rooflines and carved dragons.",
+        "Return by the same uphill road, then go to the public StoBoSa viewpoint if time allows."
+      ],
+      "faq": [
+        {
+          "q": "Can visitors go inside every building?",
+          "a": "Follow the notices and the directions of people at the temple. Public courtyards are a good starting point when prayers are taking place."
+        },
+        {
+          "q": "Can Bell Church and StoBoSa be visited together?",
+          "a": "Yes. Use Bell Church Road for the temple and the public roadside viewpoint for StoBoSa. The two stops have different access points."
+        },
+        {
+          "q": "What is the walk like from the highway?",
+          "a": "The last stretch climbs the access road, and the precinct itself uses steps between terraces. Ask your driver for the closest permitted drop-off if climbing is difficult."
+        }
+      ]
     },
     "tl": {
       "intro": "Ang Bell Church ay isang sambahang Tsino-Pilipino sa daan mula Baguio papuntang La Trinidad. Mula sa paakyat na pasukan ay mararating ang mga bakuran, makukulay na arko at mga gusali ng templo.",
@@ -58,7 +123,27 @@
       "transport": "Mula Baguio, sumakay ng dyip na patungong La Trinidad o magtaksi. Sabihin na sa Bell Church Road sa Balili ka pupunta. Lumikong paakyat mula sa pangunahing kalsada papuntang templo. Hiwalay ang pasukan sa puwestong tanawan ng makukulay na bahay. Sa arko ng pagbati sa La Trinidad sa Balili, hanapin ang makulay na arkong palatandaan ng Bell Church Road. Sundan ang maikling paakyat na kalsada hanggang sa tarangkahan ng templo.",
       "tip": "Magsuot ng angkop sa sambahan, hinaan ang boses at basahin ang mga tuntunin sa pagkuha ng larawan bago pumasok sa mga lugar ng panalangin. Maglaan ng oras sa ahon at hagdan.",
       "photo": "Isama sa unahan ng kuha ang isang arko at sa likod ang mga bubong ng templo. Pumuwesto sa gilid ng bukas na bakuran para malayang makadaan ang mga taong papasok.",
-      "next": "Pagkatapos sa templo, tingnan ang Colors of StoBoSa mula sa pampublikong tanawan sa tabi ng kalsada. Maaari ring magpatuloy sa mga taniman ng presa sa loob ng La Trinidad."
+      "next": "Pagkatapos sa templo, tingnan ang Colors of StoBoSa mula sa pampublikong tanawan sa tabi ng kalsada. Maaari ring magpatuloy sa mga taniman ng presa sa loob ng La Trinidad.",
+      "about": "Sambahan ng pamayanang Tsino-Pilipino ang templo sa Balili. Nasa matarik na lugar ito, kaya magkakaiba ang taas ng mga bakuran. Nag-uugnay ang mga makukulay na arko at hagdan sa bawat terasa, habang makikita ang mga kampana, bubong na parang pagoda at mga disenyong dragon sa paglapit sa sambahan.",
+      "route": [
+        "Hanapin ang Bell Church Road mula sa pangunahing kalsada at umakyat hanggang sa tarangkahan.",
+        "Huminto sa unang pampublikong bakuran at mapansing mabuti ang mga bubong at inukit na dragon.",
+        "Bumalik sa dinaanang kalsada at pumunta sa pampublikong tanawan ng StoBoSa kung may oras pa."
+      ],
+      "faq": [
+        {
+          "q": "Puwede bang pasukin ng bisita ang lahat ng gusali?",
+          "a": "Sundin ang mga karatula at tagubilin sa templo. Mainam magsimula sa pampublikong bakuran habang may nagdarasal."
+        },
+        {
+          "q": "Puwede bang pagsabayin ang Bell Church at StoBoSa?",
+          "a": "Oo. Dumaan sa Bell Church Road para sa templo at sa pampublikong tanawan sa tabi ng kalsada para sa StoBoSa. Magkaiba ang kanilang mga pasukan."
+        },
+        {
+          "q": "Matatarik ba ang daanan mula sa pangunahing kalsada?",
+          "a": "Paakyat ang huling bahagi ng kalsada at may hagdan sa pagitan ng mga terasa. Itanong sa drayber ang pinakamalapit na pinahihintulutang babaan kung mahirap umakyat."
+        }
+      ]
     },
     "image": "/gallery/nearby/bell-church.webp",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Bell_Church_Benguet.jpg",
@@ -71,7 +156,8 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Bell+Church%2C+Bell+Church+Road%2C+Balili%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJo60Jv-ejkTMRxuo8z6gqlQk",
       "source": "https://wanderlog.com/place/details/4565",
       "sourceName": "Wanderlog · Google Maps"
-    }
+    },
+    "historySource": "https://visita.baguio.gov.ph/park-tickets"
   },
   {
     "slug": "valley-of-colors",
@@ -85,7 +171,27 @@
       "transport": "Ask for the Valley of Colors viewing area in Balili along the Baguio–La Trinidad road. A La Trinidad-bound jeepney or taxi can drop you nearby. Use a marked crossing to reach the public side with the open view. Use the roadside public viewing area by the hanging bridge in Balili. Take in the painted hillside from the public side before deciding whether to cross the bridge.",
       "tip": "The artwork is a living neighborhood. Enjoy it from the public viewing area, leave doorways clear, and keep out of residential lanes unless invited.",
       "photo": "Use a wide composition for the full slope, then zoom in for the color patterns without stepping into moving traffic or onto private stairs.",
-      "next": "Bell Church Road is the next stop to look for if you are combining art and architecture at the Baguio boundary."
+      "next": "Bell Church Road is the next stop to look for if you are combining art and architecture at the Baguio boundary.",
+      "about": "The project turned selected homes in the Stonehill, Botiwtiw and Sadjap areas into one large painting. Community participation made it possible to carry the design across many occupied buildings. The hillside complete with roofs and windows is part of what you see from the public viewpoint.",
+      "route": [
+        "Get off in Balili and locate a marked crossing near the public viewing area.",
+        "Step back at the public viewpoint to take in the whole hillside before looking for smaller motifs.",
+        "Use the crossing again to reach your onward stop or continue toward Bell Church Road."
+      ],
+      "faq": [
+        {
+          "q": "Do people live in the painted houses?",
+          "a": "Yes. The artwork is part of a residential community. Use the public viewing area and respect residents’ privacy."
+        },
+        {
+          "q": "What does StoBoSa stand for?",
+          "a": "The name combines Stonehill, Botiwtiw and Sadjap, the three communities represented in the hillside project."
+        },
+        {
+          "q": "Can I see the whole work from the roadside?",
+          "a": "The public viewpoint gives the clearest overall view. The higher houses become harder to see at close range."
+        }
+      ]
     },
     "tl": {
       "intro": "Ang Colors of StoBoSa ay likhang-sining sa gilid ng bundok na binubuo ng mga bahay na tinitirhan sa Balili. Pinagsama sa pangalan ang Stonehill, Botiwtiw at Sadjap, ang tatlong pamayanang bumubuo sa makulay na dalisdis.",
@@ -93,7 +199,27 @@
       "transport": "Sabihin na sa tanawan ng Valley of Colors sa Balili ka pupunta sa kahabaan ng kalsadang Baguio–La Trinidad. Maaaring bumaba sa malapit mula sa dyip na papuntang La Trinidad o sa taksi. Tumawid sa nakatalagang tawiran patungo sa bukas na tanawan. Sa Balili, pumunta sa pampublikong tanawan sa tabi ng kalsada malapit sa nakasabit na tulay. Tingnan muna ang makukulay na bahay mula sa pampublikong bahagi bago magpasiyang tumawid sa tulay.",
       "tip": "May mga nakatira sa mga bahay na makukulay. Manatili sa pampublikong tanawan, huwag humarang sa mga pintuan at pumasok lamang sa mga eskinita ng mga residente kung inanyayahan.",
       "photo": "Gumamit ng malawak na kuha para masama ang buong dalisdis, saka palapitin sa lente ang mga kulay nang hindi lumulusong sa kalsada o umaakyat sa pribadong hagdan.",
-      "next": "Hanapin ang Bell Church Road para maisunod ang arkitektura ng templo sa pagtingin sa sining sa hangganan ng Baguio."
+      "next": "Hanapin ang Bell Church Road para maisunod ang arkitektura ng templo sa pagtingin sa sining sa hangganan ng Baguio.",
+      "about": "Sa proyekto, pinagsama sa isang malaking ipinintang larawan ang mga piling bahay sa Stonehill, Botiwtiw at Sadjap. Sa tulong ng mga residente, pinag-ugnay ang disenyo sa maraming gusaling tinitirhan. Bahagi ng makikita mula sa pampublikong tanawan ang mismong dalisdis, mga bintana at mga bubong.",
+      "route": [
+        "Bumaba sa Balili at hanapin ang nakatalagang tawiran malapit sa pampublikong tanawan.",
+        "Mula sa tanawan, umatras nang kaunti para makita ang buong dalisdis bago hanapin ang maliliit na disenyo.",
+        "Gamitin muli ang tawiran para makarating sa susunod na sakayan o magpatuloy papuntang Bell Church Road."
+      ],
+      "faq": [
+        {
+          "q": "May nakatira ba sa mga bahay na pininturahan?",
+          "a": "Oo. Bahagi ng isang pamayanang tinitirhan ang likhang-sining. Manatili sa pampublikong tanawan at igalang ang pribadong buhay ng mga residente."
+        },
+        {
+          "q": "Ano ang ibig sabihin ng StoBoSa?",
+          "a": "Pinagsamang pangalan ito ng Stonehill, Botiwtiw at Sadjap, ang tatlong pamayanang kabilang sa proyekto."
+        },
+        {
+          "q": "Makikita ba ang buong likhang-sining mula sa tabi ng kalsada?",
+          "a": "Mula sa pampublikong tanawan pinakamadaling makita ang kabuuan. Mahirap masilayan ang matataas na bahay kapag masyadong malapit sa dalisdis."
+        }
+      ]
     },
     "image": "/gallery/nearby/valley-of-colors.webp",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Colors_of_Stobosa.jpg",
@@ -106,7 +232,8 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Colors+of+StoBoSa+%28Valley+of+Colors%29%2C+Balili%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJo7Bd_uejkTMRRTZ964PVlJs",
       "source": "https://wanderlog.com/place/details/107790/valley-of-colors",
       "sourceName": "Wanderlog · Google Maps"
-    }
+    },
+    "historySource": "https://www.tourism.gov.ph/destination/cordillera-administrative-region/benguet/"
   },
   {
     "slug": "mount-kalugong",
@@ -120,7 +247,27 @@
       "transport": "Tell your driver you need the Mount Kalugong Cultural Village entrance in Tawang, not the Mount Yangbew trailhead. If arriving by jeepney via La Trinidad, arrange the uphill connection and the return ride before setting out. Follow Kalugong Road uphill to the Cultural Village entrance in Tawang. At the fork, follow the sign for the Cultural Village.",
       "tip": "Stick to staff-designated paths around the limestone. Wet rock can be slippery and the gaps can be deep. Postpone the viewpoint if rain or fog makes the ground hard to see.",
       "photo": "Keep your feet on level ground and use a pine branch or limestone outcrop to frame the scene. A wider shot shows the relationship between the forest, rocks and valley.",
-      "next": "Save Mount Yangbew for a separate hike or continue down to the Strawberry Farm for an easier second stop on the valley floor."
+      "next": "Save Mount Yangbew for a separate hike or continue down to the Strawberry Farm for an easier second stop on the valley floor.",
+      "about": "Tawang village elders identified Kalugong among the area's separate visitor destinations. Large limestone blocks break up the ridge and produce the hat-shaped profile associated with the local name. The pine areas and ground-level paths offer a good view of the limestone without any need to climb onto it.",
+      "route": [
+        "Go to the Cultural Village entrance and ask which paths are open.",
+        "Follow the designated pine path to view the limestone from stable ground.",
+        "Finish at a clear designated viewpoint and return to the same entrance."
+      ],
+      "faq": [
+        {
+          "q": "What does Kalugong mean?",
+          "a": "The name is associated with a hat-shaped rock formation on the mountain."
+        },
+        {
+          "q": "Can I rest without climbing the rocks?",
+          "a": "Yes. Use the designated paths and pine areas. The limestone is visible from stable ground."
+        },
+        {
+          "q": "Is the Mount Yangbew trailhead the same entrance?",
+          "a": "Each place has separate access. Ask for Mount Kalugong Cultural Village when arranging your ride."
+        }
+      ]
     },
     "tl": {
       "intro": "Nasa itaas ng lambak ng La Trinidad ang Mount Kalugong. Kapansin-pansin dito ang mga batong apog sa pagitan ng mga punong pino at daanan. Ang pangalan ay tumutukoy sa sombrero, na inihahalintulad sa hugis ng isa sa mga bato.",
@@ -128,7 +275,27 @@
       "transport": "Sabihin sa drayber na sa pasukan ng Mount Kalugong Cultural Village sa Tawang ka pupunta. Iba ang pasukan paakyat sa Mount Yangbew. Kung magdidyip sa La Trinidad, ayusin muna ang sasakyan paakyat at pabalik. Sundan ang paakyat na Kalugong Road patungo sa pasukan ng Cultural Village sa Tawang. Sa sangandaan, sundan ang karatula para sa Cultural Village.",
       "tip": "Sundin ang mga daanang itinuro ng tagapangasiwa. Madulas ang basang batong apog at maaaring malalim ang mga puwang sa pagitan. Ipagpaliban ang pagpunta sa tanawan kapag mahirap makita ang tatapakan dahil sa ulan o hamog.",
       "photo": "Pumuwesto sa patag na lupa at isama sa gilid ng kuha ang sanga ng pino o nakausling bato. Makikita sa malawak na larawan ang ugnayan ng gubat, mga bato at lambak.",
-      "next": "Ilaan sa ibang lakad ang Mount Yangbew o bumaba sa Strawberry Farm para sa mas magaang ikalawang hinto sa kapatagan."
+      "next": "Ilaan sa ibang lakad ang Mount Yangbew o bumaba sa Strawberry Farm para sa mas magaang ikalawang hinto sa kapatagan.",
+      "about": "Kinilala ng mga nakatatanda ng Tawang ang Kalugong bilang isa sa mga natatanging pasyalan ng barangay. May malalaking batong apog sa gulod, kabilang ang hugis-sombrerong pinagmulan ng tawag sa lugar. Mula sa mga pino at mga daan sa patag na lupa, mapagmamasdan ang mga bato nang hindi kailangang akyatin ang mga ito.",
+      "route": [
+        "Pumunta sa pasukan ng Cultural Village at itanong kung aling daan ang bukas.",
+        "Sundan ang nakatalagang daan sa mga pino para tingnan ang mga batong apog mula sa matatag na lupa.",
+        "Magtapos sa isang malinaw at nakatalagang tanawan at bumalik sa parehong pasukan."
+      ],
+      "faq": [
+        {
+          "q": "Ano ang ibig sabihin ng Kalugong?",
+          "a": "Kaugnay ang pangalan ng batong kahawig ng sombrero sa bundok."
+        },
+        {
+          "q": "May mapagpapahingahan ba nang hindi inaakyat ang mga bato?",
+          "a": "Oo. Dumaan sa mga nakatalagang landas at bahaging may pino. Makikita ang batong apog mula sa matatag na lupa."
+        },
+        {
+          "q": "Iisa ba ang pasukan nito at ng Mount Yangbew?",
+          "a": "May sariling pasukan ang bawat lugar. Sabihin na sa Mount Kalugong Cultural Village ka papunta kapag nag-aayos ng sasakyan."
+        }
+      ]
     },
     "image": "/gallery/nearby/mount-kalugong.webp",
     "imageSource": "https://commons.wikimedia.org/wiki/File:The_rock_formations_in_Mt_Kalugong.jpg",
@@ -141,7 +308,8 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Mount+Kalugong+Cultural+Village%2C+Tawang%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJB6cmEqKjkTMRyE0D3fWobnk",
       "source": "https://wanderlog.com/place/details/347155",
       "sourceName": "Wanderlog · Google Maps"
-    }
+    },
+    "historySource": "https://www.sunstar.com.ph/more-articles/tourist-sites-in-tawang-village-named-"
   },
   {
     "slug": "mount-yangbew",
@@ -155,7 +323,27 @@
       "transport": "Travel toward Tawang via La Trinidad. Ask at the Tawang barangay office about registration and the active jump-off near Tawang Elementary School; navigation to the summit alone can miss the road access point.",
       "tip": "Start during daylight after checking the weather and access with the barangay. Carry drinking water and a layer for the exposed summit. Wet stretches can make the rocky sections slippery.",
       "photo": "Walk the open summit trail for a clear foreground of grass and distant ridges. Stay on the trail rather than crossing steep slopes to chase a gap in the clouds.",
-      "next": "For a gentler finish, go back down to the Strawberry Farm or keep Mount Kalugong for a separate itinerary with its own entrance."
+      "next": "For a gentler finish, go back down to the Strawberry Farm or keep Mount Kalugong for a separate itinerary with its own entrance.",
+      "about": "Community consultations with local elders helped establish Yangbew as the name of the ridge. Older directions still use Mount Jumbo. Barangay Tawang handles local access arrangements and is the right place to ask about registration before going to the trailhead.",
+      "route": [
+        "Check in with Barangay Tawang for access and registration.",
+        "Follow the designated path from the active trailhead, leaving room for people coming downhill.",
+        "Walk the open crest only as far as visibility allows, then descend by the same trail."
+      ],
+      "faq": [
+        {
+          "q": "Why do some signs say Mount Jumbo?",
+          "a": "Mount Jumbo is an older name still used in directions. Mount Yangbew identifies the same ridge in Barangay Tawang."
+        },
+        {
+          "q": "Can I register at the summit?",
+          "a": "Ask Barangay Tawang where to register before starting. The official entry arrangements can change."
+        },
+        {
+          "q": "Does the summit have shade?",
+          "a": "The crest is largely open and grassy. Bring a layer for wind and sun protection on clear days."
+        }
+      ]
     },
     "tl": {
       "intro": "Ang Mount Yangbew, na tinatawag ding Mount Jumbo, ay ang bukas at madamong tuktok sa itaas ng Barangay Tawang. Mula sa barangay, paakyat ang landas hanggang sa maluwang na gulod na tanaw ang La Trinidad kapag maaliwalas.",
@@ -163,7 +351,27 @@
       "transport": "Magtungo sa Tawang sa pamamagitan ng La Trinidad. Magtanong sa tanggapan ng barangay tungkol sa pagpaparehistro at kasalukuyang simula ng landas malapit sa Tawang Elementary School. Iba ang lokasyon ng pin ng tuktok sa pasukan mula sa kalsada.",
       "tip": "Magsimula habang maliwanag matapos alamin ang lagay ng panahon at pahintulot sa barangay. Magdala ng inuming tubig at dagdag na patong na damit para sa mahanging tuktok. Maaaring madulas ang mabatong daan kapag basa.",
       "photo": "Sundan ang landas sa bukas na tuktok upang maisama ang damo sa unahan at ang malalayong gulod sa likuran. Huwag lumihis sa matarik na bahagi para lamang makakuha ng puwang sa ulap.",
-      "next": "Bumaba sa Strawberry Farm para sa mas magaang huling hinto, o ilaan ang Mount Kalugong sa hiwalay na lakad dahil may sarili itong pasukan."
+      "next": "Bumaba sa Strawberry Farm para sa mas magaang huling hinto, o ilaan ang Mount Kalugong sa hiwalay na lakad dahil may sarili itong pasukan.",
+      "about": "Itinatag ang pangalang Yangbew matapos kumonsulta sa mga nakatatanda ng pamayanan. Ginagamit pa rin ang Mount Jumbo sa ilang lumang direksiyon. Ang Barangay Tawang ang nangangasiwa sa lokal na pagpasok at dapat tanungin tungkol sa pagpaparehistro bago magtungo sa simula ng landas.",
+      "route": [
+        "Magtanong sa Barangay Tawang tungkol sa pahintulot at pagpaparehistro.",
+        "Sundan ang nakatalagang daan mula sa pasukan at magbigay-daan sa mga bumababa.",
+        "Maglakad sa bukas na gulod habang malinaw ang tanaw, saka bumaba sa dinaanang landas."
+      ],
+      "faq": [
+        {
+          "q": "Bakit Mount Jumbo ang nakasulat sa ilang karatula?",
+          "a": "Mas lumang pangalan ang Mount Jumbo na ginagamit pa rin sa pagtuturo ng daan. Iisang gulod sa Barangay Tawang ang tinutukoy ng Mount Yangbew at Mount Jumbo."
+        },
+        {
+          "q": "Puwede bang magparehistro sa tuktok?",
+          "a": "Itanong sa Barangay Tawang kung saan magparehistro bago umakyat. Maaaring magbago ang kaayusan sa pagpasok."
+        },
+        {
+          "q": "May lilim ba sa tuktok?",
+          "a": "Karamihan sa gulod ay bukas at madamo. Magdala ng damit panangga sa hangin at proteksiyon sa araw kapag maaliwalas."
+        }
+      ]
     },
     "image": "/gallery/nearby/mount-yangbew.webp",
     "imageSource": "https://www.cordilleransun.com/2016/03/hiking-destination-in-la-trinidad-gets.html",
@@ -177,7 +385,9 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Mount+Yangbew+%28Mount+Jumbo%29%2C+Barangay+Tawang%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJlVO1KFyjkTMRRwyHLEs2MDY",
       "source": "https://wanderlog.com/place/details/2010716/mt-yangbew",
       "sourceName": "Wanderlog · Google Maps"
-    }
+    },
+    "historySource": "https://www.cordilleransun.com/2016/03/hiking-destination-in-la-trinidad-gets.html",
+    "managementSource": "https://www.sunstar.com.ph/more-articles/mount-yangbew-re-opens-to-hikers"
   },
   {
     "slug": "baguio-night-market",
@@ -191,7 +401,27 @@
       "transport": "Walk from the lower end of Session Road or the Burnham Park side toward Harrison Road and follow marked crossings. For a taxi, ask for Harrison Road near the night market and stop outside the active stall area.",
       "tip": "Stalls typically set up around 9 p.m. Check city advisories when rain is heavy. Carry small bills, keep your bag close and give other shoppers room when you stop.",
       "photo": "The lines of lights show the market best from the end of a stall row. Keep walkways open and ask before photographing identifiable vendors or shoppers.",
-      "next": "Visit Burnham Park in daylight and return to the same part of downtown for the market after dinner. The daytime Baguio City Public Market is a separate stop."
+      "next": "Visit Burnham Park in daylight and return to the same part of downtown for the market after dinner. The daytime Baguio City Public Market is a separate stop.",
+      "about": "The City Government of Baguio oversees the evening use of Harrison Road, where the daytime street layout becomes a temporary line of stalls. The market is known for ukay-ukay. Clothing racks and tables share the corridor with food sellers and help explain why the setup is busiest once vendors have opened.",
+      "route": [
+        "Start from the Burnham Park side and cross at the marked Harrison Road crossing.",
+        "Browse the ukay-ukay section, then follow the pedestrian flow to the food stalls.",
+        "Leave by a marked crossing and meet your ride outside the busiest section."
+      ],
+      "faq": [
+        {
+          "q": "What should I examine before buying used clothing?",
+          "a": "Check seams, zips and stains in the light near the stall. Ask about the price and try-on arrangement before buying."
+        },
+        {
+          "q": "Does rain affect the market?",
+          "a": "Yes. The city can adjust or suspend operations in bad weather. Read its latest advisory before leaving."
+        },
+        {
+          "q": "Can I rely on card payment?",
+          "a": "Carry small notes and coins. If you prefer to pay by card or phone, confirm with each vendor before ordering."
+        }
+      ]
     },
     "tl": {
       "intro": "Sa gabi, napupuno ng mga hanay ng damit, kagamitan at pagkain ang bahagi ng Harrison Road sa tabi ng Burnham Park. May sarili itong lugar at oras ng bentahan, hiwalay sa pampublikong pamilihan na dinadalaw sa araw.",
@@ -199,7 +429,27 @@
       "transport": "Mula sa ibabang dulo ng Session Road o sa panig ng Burnham Park, maglakad patungong Harrison Road at gamitin ang mga nakatalagang tawiran. Kung magtataksi, magpababa malapit sa pamilihan pero sa labas ng hanay ng mga puwesto.",
       "tip": "Karaniwang nag-aayos ng mga paninda bandang alas nuwebe ng gabi. Tingnan ang abiso ng lungsod kapag malakas ang ulan. Magdala ng barya o maliliit na perang papel, ilapit sa katawan ang bag at magbigay-daan sa iba kapag hihinto.",
       "photo": "Kunan mula sa dulo ng isang hanay para makita ang sunod-sunod na ilaw. Huwag harangan ang daanan at magpaalam bago kunan ang mga makikilalang tindero o mamimili.",
-      "next": "Bisitahin ang Burnham Park habang maliwanag at balikan ang bahaging ito ng sentro pagkatapos ng hapunan. Ibang hinto ang Baguio City Public Market na dinadalaw sa araw."
+      "next": "Bisitahin ang Burnham Park habang maliwanag at balikan ang bahaging ito ng sentro pagkatapos ng hapunan. Ibang hinto ang Baguio City Public Market na dinadalaw sa araw.",
+      "about": "Pinangangasiwaan ng Pamahalaang Lungsod ng Baguio ang paggamit ng Harrison Road sa gabi, kapag nagiging hanay ng pansamantalang mga puwesto ang bahaging daanan sa araw. Kilala ang pamilihan sa ukay-ukay. Magkakatabi ang mga sabitan ng damit at tindahan ng pagkain, kaya dumarami ang tao kapag nakapagbukas na ang mga nagtitinda.",
+      "route": [
+        "Magsimula sa panig ng Burnham Park at gamitin ang nakatalagang tawiran sa Harrison Road.",
+        "Tumingin sa mga ukay-ukay, saka sumabay sa daloy ng mga naglalakad papunta sa mga tindahan ng pagkain.",
+        "Lumabas sa nakatalagang tawiran at makipagtagpo sa susundo sa labas ng pinakamasikip na bahagi."
+      ],
+      "faq": [
+        {
+          "q": "Ano ang dapat tingnan bago bumili ng ukay-ukay na damit?",
+          "a": "Suriin ang mga tahi, siper at mantsa sa liwanag ng tindahan. Itanong ang presyo at kung maaaring magsukat bago bumili."
+        },
+        {
+          "q": "Nakaaapekto ba ang ulan sa pamilihan?",
+          "a": "Oo. Maaaring baguhin o ihinto ng lungsod ang pagbubukas kapag masama ang panahon. Basahin ang pinakahuling abiso bago umalis."
+        },
+        {
+          "q": "Puwede bang umasa sa pagbabayad sa kard?",
+          "a": "Magdala ng barya at maliliit na perang papel. Kung gusto mong magbayad gamit ang kard o telepono, itanong muna sa bawat tindero bago umorder."
+        }
+      ]
     },
     "operator": "City Government of Baguio",
     "hours": {
@@ -216,7 +466,9 @@
       "url": "https://www.google.com/maps?cid=9907117815081615345",
       "source": "https://baguionightmarket.com/sources/",
       "sourceName": "Google Maps"
-    }
+    },
+    "historySource": "https://www.tourism.gov.ph/destination/cordillera-administrative-region/baguio-city/",
+    "managementSource": "https://www.govserv.org/PH/Baguio-City/112724673914215/Baguio-Visita"
   },
   {
     "slug": "emilio-aguinaldo-museum",
@@ -230,7 +482,27 @@
       "transport": "Look up the Emilio F. Aguinaldo Museum on Happy Glen Loop or ask a taxi to stop at the museum entrance. The name alone can be confused with Aguinaldo Shrine in Kawit, Cavite.",
       "tip": "Contact the museum before visiting to reserve a tour and ask about current admission. Bring time for the interpretation instead of treating the building as an exterior photo stop.",
       "photo": "Start with an outside photo where the museum name is visible. Inside, ask staff which exhibits can be photographed before taking out a camera.",
-      "next": "Pair it with Baguio Cathedral or Session Road. Allow time for the uphill stretches between the downtown stops."
+      "next": "Pair it with Baguio Cathedral or Session Road. Allow time for the uphill stretches between the downtown stops.",
+      "about": "According to Inquirer reporting, one of Emilio Aguinaldo’s daughters established the museum in 1985 as a home for a flag her family identifies with the declaration of independence. Its later redesign expanded the visit into an interactive account of the independence movement and the people involved in it.",
+      "route": [
+        "Contact the museum and arrange a tour before you leave.",
+        "Go to the signed entrance on Happy Glen Loop and check in for the Road to Independence exhibit.",
+        "After the tour, allow time to walk uphill toward the cathedral or back to Session Road."
+      ],
+      "faq": [
+        {
+          "q": "Is this the Aguinaldo Shrine in Kawit?",
+          "a": "The Baguio museum has collections at Happy Glen Loop. Kawit’s shrine is a separate institution in Cavite."
+        },
+        {
+          "q": "Do visitors always see the original flag?",
+          "a": "Ask what material is on display for your visit. Preservation and gallery arrangements determine what objects visitors can see."
+        },
+        {
+          "q": "Can groups just turn up?",
+          "a": "Contact the museum first to agree on the tour schedule and group size."
+        }
+      ]
     },
     "tl": {
       "intro": "Isinasalaysay ng museo sa Baguio ang pakikibaka para sa kalayaan ng Pilipinas sa pamamagitan ng mga eksibit tungkol kay Emilio Aguinaldo. Nasa Happy Glen Loop ito sa sentro, kaya madaling isunod ang isa pang hinto sa lungsod.",
@@ -238,7 +510,27 @@
       "transport": "Hanapin ang Emilio F. Aguinaldo Museum sa Happy Glen Loop o magpababa sa taksi sa mismong pasukan. Madaling mapagkamalan ang pangalan nito na Aguinaldo Shrine sa Kawit, Cavite.",
       "tip": "Makipag-ugnayan muna sa museo para magpareserba ng paglilibot at malaman ang kasalukuyang bayad. Maglaan ng oras sa paliwanag ng gabay at sa mga eksibit sa loob.",
       "photo": "Kunan muna ang labas kung saan mababasa ang pangalan ng museo. Sa loob, itanong sa tauhan kung aling eksibit ang puwedeng kunan bago ilabas ang kamera.",
-      "next": "Isunod ang Katedral ng Baguio o Session Road. Maglaan ng oras para sa mga paakyat na bahagi sa pagitan ng mga hintuan."
+      "next": "Isunod ang Katedral ng Baguio o Session Road. Maglaan ng oras para sa mga paakyat na bahagi sa pagitan ng mga hintuan.",
+      "about": "Ayon sa ulat ng Inquirer, itinatag noong 1985 ng isa sa mga anak na babae ni Emilio Aguinaldo ang museo para sa watawat na iniuugnay ng kanyang pamilya sa pagpapahayag ng kalayaan. Sa sumunod na pagbabago sa mga eksibit, nadagdagan ang mga paraang masusundan ang kilusan para sa kalayaan at ang mga taong naging bahagi nito.",
+      "route": [
+        "Makipag-ugnayan sa museo at magtakda ng paglilibot bago umalis.",
+        "Pumunta sa pasukang may karatula sa Happy Glen Loop at magpalista para sa eksibit na Road to Independence.",
+        "Pagkatapos ng paglilibot, maglaan ng oras sa paakyat na lakad papuntang katedral o pabalik sa Session Road."
+      ],
+      "faq": [
+        {
+          "q": "Ito rin ba ang Aguinaldo Shrine sa Kawit?",
+          "a": "Nasa Happy Glen Loop ang koleksiyon ng museo sa Baguio. Hiwalay na institusyon sa Cavite ang dambana sa Kawit."
+        },
+        {
+          "q": "Laging makikita ba ng mga bisita ang orihinal na watawat?",
+          "a": "Itanong kung ano ang nakatanghal sa araw ng pagbisita. Nakadepende sa pangangalaga at ayos ng galeriya kung anong bagay ang maaaring makita."
+        },
+        {
+          "q": "Puwede bang dumating agad ang isang pangkat?",
+          "a": "Makipag-ugnayan muna sa museo para mapagkasunduan ang oras ng paglilibot at bilang ng mga kasama."
+        }
+      ]
     },
     "image": "/gallery/nearby/emilio-aguinaldo-museum.webp",
     "imageSource": "https://newsinfo.inquirer.net/1603507/aguinaldo-descendant-frayed-1st-ph-flag-losing-battle-with-time",
@@ -251,7 +543,8 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Emilio+Aguinaldo+Museum%2C+Happy+Glen+Loop%2C+Baguio+City%2C+Benguet&query_place_id=ChIJE600NEOhkTMRLxwwdAK_A48",
       "source": "https://www.google.com/maps/search/General%2BEmilio%2BAguinaldo%2BMuseum%2BBaguio",
       "sourceName": "Google Maps"
-    }
+    },
+    "historySource": "https://newsinfo.inquirer.net/14128/aguinaldo-museum-in-baguio-now-%E2%80%98interactive%E2%80%99-for-other-heroes-too/amp"
   },
   {
     "slug": "philippine-military-academy",
@@ -265,7 +558,27 @@
       "transport": "Take Loakan Road and navigate to the PMA main gate at Fort Gregorio del Pilar. A taxi or a jeepney bound for PMA can bring you to the gate. Tell the driver you are going to the visitor entrance.",
       "tip": "Bring valid identification and follow gate staff’s instructions. Visitor areas and schedules can change for academy activities. Use the published visitor guidance before you leave central Baguio.",
       "photo": "The stone entrance arch is the clearest exterior landmark. Before taking photos around the campus, ask the staff where photography is allowed.",
-      "next": "Plan it as a separate Loakan trip or combine it with Camp John Hay on a day when both parts of the itinerary have enough time."
+      "next": "Plan it as a separate Loakan trip or combine it with Camp John Hay on a day when both parts of the itinerary have enough time.",
+      "about": "The National Historical Commission marker records the inauguration of the present academy at Fort Gregorio del Pilar in 1950. The Philippine Military Academy remains responsible for its campus and sets visitor access, including which heritage spaces and museum areas are available on a given day.",
+      "route": [
+        "Present valid identification at the Loakan Road main gate and ask which public areas are open.",
+        "Follow the permitted visitor route and visit the museum if staff confirm it is open.",
+        "Return to the visitor gate, leaving extra time to meet the onward taxi or jeepney."
+      ],
+      "faq": [
+        {
+          "q": "Which pin should I use for the entrance?",
+          "a": "Choose the main gate on Loakan Road. A general campus pin can lead farther inside the grounds."
+        },
+        {
+          "q": "Can I count on seeing the cadets drill?",
+          "a": "The drill schedule belongs to the academy and can change. Treat it as a possible extra to the heritage visit."
+        },
+        {
+          "q": "Can I take photos throughout the campus?",
+          "a": "Ask gate staff which spaces allow photos and follow notices along the visitor route."
+        }
+      ]
     },
     "tl": {
       "intro": "Aktibong paaralan ang Philippine Military Academy sa Fort Gregorio del Pilar. Tumatanggap ito ng mga bisita sa makasaysayang bakuran kapag pinahihintulutan ng akademya. Nakatuon ang pagbisita sa kasaysayan ng kampus at mga tradisyon ng mga kadete.",
@@ -273,7 +586,27 @@
       "transport": "Dumaan sa Loakan Road at hanapin ang pangunahing tarangkahan ng PMA sa Fort Gregorio del Pilar. Maaaring magtaksi o sumakay ng dyip na pa-PMA. Sabihin na sa pasukan ng mga bisita ang punta mo.",
       "tip": "Magdala ng katibayan ng pagkakakilanlan at sundin ang tagubilin sa tarangkahan. Maaaring magbago ang iskedyul at mga puwedeng puntahan kapag may aktibidad ang akademya. Basahin ang gabay sa pagbisita bago umalis sa sentro ng Baguio.",
       "photo": "Madaling makilala ang batong arko sa pasukan. Bago kumuha ng litrato sa paligid ng kampus, itanong sa mga tauhan kung saan pinahihintulutan ang pagkuha.",
-      "next": "Ilaan ito sa hiwalay na lakad sa Loakan o isabay sa Camp John Hay kung may sapat na oras para sa dalawang lugar."
+      "next": "Ilaan ito sa hiwalay na lakad sa Loakan o isabay sa Camp John Hay kung may sapat na oras para sa dalawang lugar.",
+      "about": "Itinala sa panandang pangkasaysayan ng National Historical Commission ang pagpapasinaya sa kasalukuyang akademya sa Fort Gregorio del Pilar noong 1950. Pinangangasiwaan pa rin ng Philippine Military Academy ang kampus at ang pagpasok ng mga bisita sa mga makasaysayang lugar at museo ayon sa iskedyul nito.",
+      "route": [
+        "Magpakita ng balidong pagkakakilanlan sa pangunahing tarangkahan sa Loakan Road at itanong kung aling bahagi ang bukas.",
+        "Sundan ang pinahihintulutang daan para sa mga bisita at pumunta sa museo kung bukas ito ayon sa mga tauhan.",
+        "Bumalik sa tarangkahan ng mga bisita at maglaan ng oras sa paghihintay ng taksi o dyip."
+      ],
+      "faq": [
+        {
+          "q": "Aling marka sa mapa ang dapat gamitin para sa pasukan?",
+          "a": "Piliin ang pangunahing tarangkahan sa Loakan Road. Maaaring mas malayo sa loob ng bakuran ang karaniwang marka para sa kampus."
+        },
+        {
+          "q": "Sigurado bang makakapanood ng pagsasanay ng mga kadete?",
+          "a": "Ang akademya ang nagtatakda ng pagsasanay at maaaring magbago ang oras. Ituring itong dagdag na maaaring mapanood habang bumibisita."
+        },
+        {
+          "q": "Puwede bang kumuha ng larawan saanman sa kampus?",
+          "a": "Itanong sa bantay kung saang mga lugar puwedeng kumuha ng larawan at sundin ang mga karatula sa daan ng mga bisita."
+        }
+      ]
     },
     "operator": "Philippine Military Academy",
     "image": "/gallery/nearby/philippine-military-academy.webp",
@@ -287,7 +620,9 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Philippine+Military+Academy%2C+Fort+Gregorio+del+Pilar%2C+Loakan+Road%2C+Baguio+City%2C+Benguet&query_place_id=ChIJaVEbAEChkTMRWrPPQQyMbj4",
       "source": "https://wanderlog.com/place/details/555423",
       "sourceName": "Wanderlog · Google Maps"
-    }
+    },
+    "historySource": "https://philhistoricsites.nhcp.gov.ph/registry_database/philippine-military-academy/",
+    "managementSource": "https://www.pma.edu.ph/"
   },
   {
     "slug": "slu-museum-of-igorot-cultures",
@@ -301,7 +636,27 @@
       "transport": "Go to the Saint Louis University main campus on A. Bonifacio Street. Present identification at the campus gate and ask for the Museum of Igorot Cultures and Arts on the second floor of the Charles Vath Building.",
       "tip": "Walk-in admission is free according to SLU. Allow for the campus check-in and contact museum staff to arrange a guided visit if you are coming as a group.",
       "photo": "Ask the attendant which objects may be photographed. A close, flash-free shot of a permitted display can capture details of a weave without affecting other visitors.",
-      "next": "Combine it with Museo Kordilyera at UP Baguio if you have time for two distinct university collections. Plan around their separate campus entry procedures."
+      "next": "Combine it with Museo Kordilyera at UP Baguio if you have time for two distinct university collections. Plan around their separate campus entry procedures.",
+      "about": "Saint Louis University runs the museum as part of its Center for Indigenous Studies. Alongside collecting and displaying Cordillera material culture, the center supports research and training in performing arts. The museum's exhibits and the cultural work on campus give two ways to understand the traditions they preserve.",
+      "route": [
+        "Show ID at the main campus gate on A. Bonifacio Street and ask for the Charles Vath Building.",
+        "Go to the museum on the second floor and ask the attendant where to begin.",
+        "Compare two exhibits with their labels before leaving the campus through the visitor gate."
+      ],
+      "faq": [
+        {
+          "q": "Is the SLU museum the same as Museo Kordilyera?",
+          "a": "SLU's museum is on A. Bonifacio Street. Museo Kordilyera is at the University of the Philippines Baguio."
+        },
+        {
+          "q": "Is the museum open during the lunch break?",
+          "a": "The listed morning session ends at 11:30 a.m. and afternoon hours begin at 1 p.m. Allow extra time for campus check-in."
+        },
+        {
+          "q": "Does the museum offer interpretation for groups?",
+          "a": "Museum tours are among the center’s listed services. Contact it to ask about guided group visits."
+        }
+      ]
     },
     "tl": {
       "intro": "Nasa Saint Louis University ang museong ito na nagtatanghal ng mga bagay at sining ng mga katutubong pamayanan sa Cordillera. May gawain din ang mga tauhan sa pagsasaliksik at edukasyon bukod sa mga eksibit.",
@@ -309,7 +664,27 @@
       "transport": "Pumunta sa pangunahing kampus ng Saint Louis University sa A. Bonifacio Street. Magpakita ng katibayan ng pagkakakilanlan sa tarangkahan at itanong ang Museo ng mga Kultura at Sining ng Igorot sa ikalawang palapag ng Charles Vath Building.",
       "tip": "Ayon sa SLU, libre ang pagpasok sa mga kusang bumibisita. Maglaan ng oras sa pagpasok sa kampus at makipag-ugnayan sa museo para sa paglilibot na may gabay kung pangkat ang kasama.",
       "photo": "Itanong sa tagapangasiwa kung aling bagay ang maaaring kunan. Sa pinapayagang eksibit, makukuha ang detalye ng habi sa malapit na kuhang walang flash at hindi nakagagambala sa iba.",
-      "next": "Isabay sa Museo Kordilyera sa UP Baguio kung may oras para sa dalawang magkaibang koleksiyon ng pamantasan. Alamin ang magkahiwalay na patakaran sa pagpasok sa kampus."
+      "next": "Isabay sa Museo Kordilyera sa UP Baguio kung may oras para sa dalawang magkaibang koleksiyon ng pamantasan. Alamin ang magkahiwalay na patakaran sa pagpasok sa kampus.",
+      "about": "Pinangangasiwaan ng Saint Louis University ang museo bilang bahagi ng Center for Indigenous Studies. Bukod sa pangangalap at pagtatanghal ng mga bagay mula sa Cordillera, sinusuportahan ng sentro ang pananaliksik at pagsasanay sa mga sining na itinatanghal. Makikilala ang mga tradisyong pinangangalagaan ng sentro sa mga eksibit at sa mga gawaing pangkultura sa kampus.",
+      "route": [
+        "Magpakita ng ID sa pangunahing tarangkahan sa A. Bonifacio Street at itanong ang Charles Vath Building.",
+        "Pumunta sa museo sa ikalawang palapag at itanong sa tagapangasiwa kung saan magsisimula.",
+        "Paghambingin ang dalawang eksibit at basahin ang paliwanag bago lumabas sa tarangkahan ng mga bisita."
+      ],
+      "faq": [
+        {
+          "q": "Iisa ba ang museo ng SLU at ang Museo Kordilyera?",
+          "a": "Nasa A. Bonifacio Street ang museo ng SLU. Nasa University of the Philippines Baguio ang Museo Kordilyera."
+        },
+        {
+          "q": "Bukas ba ang museo sa oras ng tanghalian?",
+          "a": "Nagtatapos nang 11:30 ng umaga ang unang bahagi ng iskedyul at muling nagbubukas nang ala una ng hapon. Maglaan ng oras sa pagpasok sa kampus."
+        },
+        {
+          "q": "May gabay ba ang museo para sa mga pangkat?",
+          "a": "May paglilibot sa mga serbisyong inililista ng sentro. Makipag-ugnayan upang magtanong tungkol sa pagbisita ng pangkat na may gabay."
+        }
+      ]
     },
     "operator": "Saint Louis University",
     "fee": {
@@ -331,7 +706,9 @@
       "url": "https://www.google.com/maps/search/?api=1&query=SLU+Museum+of+Igorot+Cultures+and+Arts%2C+2F+Charles+Vath+Building%2C+Saint+Louis+University%2C+A.+Bonifacio+Street%2C+Baguio+City&query_place_id=ChIJ-fdVr2ChkTMR0fOHwGgMeOo",
       "source": "https://wanderlog.com/place/details/30809/museo-de-artes-y-culturas",
       "sourceName": "Wanderlog · Google Maps"
-    }
+    },
+    "historySource": "https://www.slu.edu.ph/museum-of-igorot-culture-and-arts/",
+    "managementSource": "https://www.slu.edu.ph/museum-of-igorot-culture-and-arts/"
   },
   {
     "slug": "mount-costa",
@@ -345,7 +722,27 @@
       "transport": "Ask for Mount Costa on Pico–Lamtang Road in Barangay Puguis. If using a taxi, confirm the return ride before wandering through the gardens. The entrance is away from the valley’s Km 5 strawberry farm.",
       "tip": "Wear shoes that can handle uneven or wet stone and check admission with the operator before leaving Baguio. Leave time for the longer path if the weather is clear.",
       "photo": "Move around a mirror installation to see how it changes the view, or use a bend in the stone path to lead the eye into the garden. Keep to the walkway around the beds.",
-      "next": "Add the La Trinidad Strawberry Farm if you are continuing into the valley. Allow time for the separate drive between the garden and the farm."
+      "next": "Add the La Trinidad Strawberry Farm if you are continuing into the valley. Allow time for the separate drive between the garden and the farm.",
+      "about": "Mount Costa's layout divides the Puguis hillside into themed garden rooms. The Mirror Garden uses reflections to alter the view of the surrounding plants, while the maze makes the layout itself part of the visit. The setting rewards visitors who pause to compare how each garden uses space.",
+      "route": [
+        "Begin at the Pico–Lamtang Road entrance and ask which trails are open.",
+        "Choose a circuit that includes the Mirror Garden and return to the main path if any branch is closed.",
+        "Finish close to the entrance and meet your arranged ride on the same road."
+      ],
+      "faq": [
+        {
+          "q": "Can I fit the garden into a short visit?",
+          "a": "Yes. Choose a short circuit focused on two or three gardens and leave longer branches for a slower visit."
+        },
+        {
+          "q": "Where should my driver wait?",
+          "a": "Arrange pickup at the same Pico–Lamtang Road entrance before entering."
+        },
+        {
+          "q": "What can I see beyond the flower beds?",
+          "a": "The themed paths include reflective panels and layouts such as a maze. Explore what is open on the day."
+        }
+      ]
     },
     "tl": {
       "intro": "Ang Mount Costa ay hanay ng mga dinisenyong hardin sa Puguis, sa kanlurang bahagi ng La Trinidad. Pinagdudugtong ng mga landas ang maliliit na tanawin na may magkakaibang disenyo.",
@@ -353,7 +750,27 @@
       "transport": "Sabihin na sa Mount Costa sa Pico–Lamtang Road, Barangay Puguis, ka pupunta. Kung magtataksi, ayusin ang sakay pabalik bago maglibot. Hiwalay ang pasukan sa bukid ng presa sa Km 5.",
       "tip": "Magsuot ng sapatos na puwede sa bako-bako o basang batong daanan at alamin muna ang kasalukuyang bayad bago umalis sa Baguio. Maglaan ng oras para sa mas mahabang landas kung maaliwalas.",
       "photo": "Lumipat ng puwesto sa paligid ng salamin para makita kung paano nagbabago ang repleksiyon, o gawing gabay ng mata ang liko ng batong landas sa larawan. Manatili sa daanan sa tabi ng mga halaman.",
-      "next": "Isama ang La Trinidad Strawberry Farm kung tutuloy ka sa lambak. Maglaan ng oras para sa hiwalay na biyahe sa pagitan ng hardin at bukid."
+      "next": "Isama ang La Trinidad Strawberry Farm kung tutuloy ka sa lambak. Maglaan ng oras para sa hiwalay na biyahe sa pagitan ng hardin at bukid.",
+      "about": "Hinati sa mga harding may kanya-kanyang tema ang dalisdis ng Puguis sa Mount Costa. Binabago ng mga repleksiyon sa Mirror Garden ang tanawin ng nakapaligid na halaman, habang bahagi ng karanasan sa labirinto ang paghahanap mismo ng daan. Mapapansin sa paghinto kung paano ginagamit ang espasyo sa bawat hardin.",
+      "route": [
+        "Magsimula sa pasukan sa Pico–Lamtang Road at itanong kung aling mga landas ang bukas.",
+        "Pumili ng ikot na kasama ang Mirror Garden at bumalik sa pangunahing landas kung sarado ang isang likuan.",
+        "Magtapos malapit sa pasukan at sakyan ang napagkasunduang sundo sa parehong kalsada."
+      ],
+      "faq": [
+        {
+          "q": "Puwede bang dalawin ang hardin nang sandali lang?",
+          "a": "Oo. Pumili ng maikling ikot na dumaraan sa dalawa o tatlong hardin. Balikan ang mga landas na mas mahaba kapag mas marami kang oras."
+        },
+        {
+          "q": "Saan dapat maghintay ang drayber?",
+          "a": "Makipagkasundong sa parehong pasukan sa Pico–Lamtang Road ang sundo bago ka pumasok."
+        },
+        {
+          "q": "Ano ang makikita bukod sa mga bulaklak?",
+          "a": "May mga landas na idinisenyo gamit ang mga salamin at ayos na parang labirinto. Libutin ang mga bahaging bukas sa araw ng pagbisita."
+        }
+      ]
     },
     "image": "/gallery/nearby/mount-costa.webp",
     "imageSource": "https://www.tripadvisor.com/Attraction_Review-g676743-d12173747-Reviews-Mount_Costa-La_Trinidad_Benguet_Province_Cordillera_Region_Luzon.html",
@@ -366,6 +783,7 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Mount+Costa%2C+33+Pico%E2%80%93Lamtang+Road%2C+Puguis%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJrRpOnT2ikTMRdvizMV4_cUo",
       "source": "https://evendo.com/locations/philippines/luzon/landmark/mount-costa",
       "sourceName": "Evendo · Google Maps"
-    }
+    },
+    "historySource": "https://baguio-benguet.com/places/mount-costa-garden/"
   }
 ]

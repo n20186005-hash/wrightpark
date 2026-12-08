@@ -21,17 +21,16 @@ const url = alternates[lang];
 const image = place.image ? new URL(place.image, siteConfig.baseUrl).href : undefined;
 const related = neighborhoods.find(({ group }) => group.includes(place))?.group
   .filter((candidate) => candidate.slug !== place.slug).slice(0, 4) ?? [];
+const operator = copy.operator ?? place.operator;
+const managementSource = place.managementSource ?? place.source;
 const facts = [
   [t.location, place.location],
-  [t.operator, place.operator],
   [t.hours, place.hours?.[lang]],
   [t.fee, place.fee?.[lang]],
 ].filter(([, value]) => value);
 const faq = [
   { q: t.write, a: copy.transport },
-  { q: t.see, a: copy.highlight },
-  { q: t.bring, a: copy.tip },
-  { q: t.take, a: copy.photo },
+  ...copy.faq,
   { q: t.combine, a: copy.next },
 ];
 const schema = [
@@ -58,7 +57,7 @@ const schema = [
 
 <BaseLayout lang={lang} messages={ui[lang]} path={`nearby/${place.slug}`} switchPath
   pageTitle={`${place.name} | Wright Park`} pageMeta={{ description: copy.intro, image, imageAlt: place.name }}
-  alternates={alternates} pageSchema={schema} pageMap={map} faqItems={faq}>
+  alternates={alternates} pageSchema={schema} pageMap={map} pageAddress={place.location} faqItems={faq}>
   <article class="bg-cream">
     <div class="mx-auto max-w-3xl px-4 py-12 md:py-16">
       <nav class="text-sm text-charcoal/70">
@@ -69,12 +68,29 @@ const schema = [
       <h1 class="mt-6 font-serif text-3xl font-bold text-green-deep md:text-4xl">{place.name}</h1>
       <p class="mt-3 text-lg text-charcoal/75">{place.location}</p>
       <p class="mt-4 leading-relaxed text-charcoal/80">{copy.intro}</p>
+      <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-charcoal/80">
+        {place.rating && <a class="font-semibold text-green-deep underline" href="#reviews">{place.rating.value}/5 ({place.rating.count.toLocaleString(lang)})</a>}
+        {place.hours?.[lang] && <span>{place.hours[lang]}</span>}
+        <a class="rounded-full bg-green-deep px-4 py-2 font-semibold text-white" href={map}>{t.map}</a>
+      </div>
       {image && (
         <figure class="mt-6">
           <img class="max-h-[32rem] w-full rounded-2xl object-contain" src={place.image} alt={place.name} decoding="async" fetchpriority="high" />
           {place.imageSource && <figcaption class="mt-2 text-xs text-charcoal/70"><a class="underline" href={place.imageSource}>{place.imageCredit ?? t.photographer}</a></figcaption>}
         </figure>
       )}
+      <section id="about" class="glass-card mt-8 rounded-2xl p-5 sm:p-6">
+        <h2 class="font-serif text-2xl font-semibold text-green-deep">{t.about} {place.name}</h2>
+        {operator && (
+          <p class="mt-3 text-charcoal/80">
+            <strong>{copy.operatorLabel ?? t.operator}</strong> <a class="text-green-deep underline" href={managementSource}>{operator}</a>
+          </p>
+        )}
+        <p class="mt-3 leading-relaxed text-charcoal/80">{copy.about}</p>
+        {place.historySource && place.historySource !== managementSource && (
+          <a class="mt-3 inline-block text-sm text-green-deep underline" href={place.historySource}>{t.historySource}</a>
+        )}
+      </section>
       <section class="glass-card mt-8 rounded-2xl p-5">
         <h2 class="font-serif text-xl font-semibold text-green-deep">{t.facts}</h2>
         <dl class="mt-4 divide-y divide-charcoal/10">
@@ -88,16 +104,17 @@ const schema = [
         <a class="mt-3 inline-block text-green-deep underline" href={place.source}>{t.source}</a>
       </section>
       <div class="mt-8 space-y-8">
-        {[[t.highlights, copy.highlight], [t.transport, copy.transport], [t.tips, copy.tip], [t.photo, copy.photo]].map(([heading, body]) => (
+        {[[t.plan, copy.tip], [t.highlights, copy.highlight], [t.transport, copy.transport], [t.photo, copy.photo]].map(([heading, body]) => (
           <section><h2 class="font-serif text-xl font-semibold text-green-deep">{heading}</h2><p class="mt-2 leading-relaxed text-charcoal/80">{body}</p></section>
         ))}
         <section>
           <h2 class="font-serif text-xl font-semibold text-green-deep">{t.itinerary}</h2>
           <ol class="mt-3 list-decimal space-y-2 pl-5 text-charcoal/80">
-            <li>{copy.highlight}</li><li>{copy.photo}</li><li>{copy.next}</li>
+            {copy.route.map((step) => <li>{step}</li>)}
           </ol>
+          <p class="mt-3 leading-relaxed text-charcoal/80"><strong>{t.onward}</strong> {copy.next}</p>
         </section>
-        <section>
+        <section id="reviews" class="scroll-mt-28">
           <h2 class="font-serif text-xl font-semibold text-green-deep">{t.reviews}</h2>
           {place.rating && <p class="mt-2">{place.rating.value}/5 · {place.rating.count.toLocaleString(lang)} · <a class="underline" href={place.rating.source ?? map}>{place.rating.sourceName ?? 'Google Maps'}</a> · {t.reviewed} <time datetime={place.rating.date}>{place.rating.date}</time></p>}
           <a class="mt-2 inline-block text-green-deep underline" href={place.rating?.url ?? map}>{t.googleReviews}</a>

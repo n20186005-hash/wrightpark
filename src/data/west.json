@@ -11,7 +11,27 @@
       "transport": "From Session Road, continue uphill to Governor Pack Road and use the UP Baguio campus entrance. Ask the gate staff for the museum if you arrive during classes.",
       "tip": "Check the university’s exhibition and visitor notices before coming, particularly around school breaks. Ask about photography at the entrance.",
       "photo": "Photograph the timber screen and the museum name from the entrance court. Inside, check the rules for the specific exhibition.",
-      "next": "Continue along Governor Pack Road to Baguio Museum when both museums are open. They are separate collections and make a good pairing."
+      "next": "Continue along Governor Pack Road to Baguio Museum when both museums are open. They are separate collections and make a good pairing.",
+      "about": "UP Baguio runs the ethnographic museum as a home for its Cordillera research. The museum interprets both physical objects and living knowledge across communities such as the Bontok, Ibaloy, Ifugao, Isneg, Kalinga, and Kankana-ey.",
+      "route": [
+        "Look for the campus gate on Governor Pack Road and ask for museum access.",
+        "Read the gallery introduction before choosing a section to spend time in.",
+        "Exit the campus toward Sunshine Park if continuing to Baguio Museum."
+      ],
+      "faq": [
+        {
+          "q": "What sort of collection is this?",
+          "a": "The exhibits interpret the cultures of the Cordillera from an ethnographic perspective informed by university research."
+        },
+        {
+          "q": "Where should a textile enthusiast begin?",
+          "a": "Start with the introductory labels and follow the textile displays in the current exhibition to compare techniques and uses."
+        },
+        {
+          "q": "Can I rely on the same hours as the university?",
+          "a": "Check museum notices for gallery access. Campus access and exhibition schedules can differ."
+        }
+      ]
     },
     "tl": {
       "intro": "Iniuugnay ng museo ng etnograpiya sa UP Baguio ang mga bagay at kuwentong pasalita sa mga pamayanang gumawa at gumamit ng mga ito. Mainam itong puntahan bago bumisita sa isang pagawaan ng mga likhang-kamay upang makilala ang iba’t ibang pangkat sa Cordillera.",
@@ -19,7 +39,27 @@
       "transport": "Mula sa Session Road, umahon patungong Governor Pack Road at dumaan sa pasukan ng kampus ng UP Baguio. Magtanong sa bantay kung saan ang museo kung may klase.",
       "tip": "Tingnan ang mga abiso ng unibersidad tungkol sa eksibit at pagbisita, lalo na tuwing bakasyon sa paaralan. Magtanong sa pasukan tungkol sa pagkuha ng litrato.",
       "photo": "Kuhanan ang kahoy na harapan at pangalan ng museo mula sa liwasan sa labas. Sundin ang tuntunin sa pagkuha ng larawan sa bawat eksibit.",
-      "next": "Magpatuloy sa Governor Pack Road papuntang Baguio Museum kapag parehong bukas ang dalawang museo. Magkaiba ang kanilang mga koleksiyon at magandang pagsamahin sa isang lakad."
+      "next": "Magpatuloy sa Governor Pack Road papuntang Baguio Museum kapag parehong bukas ang dalawang museo. Magkaiba ang kanilang mga koleksiyon at magandang pagsamahin sa isang lakad.",
+      "about": "Pinamamahalaan ng UP Baguio ang museo ng etnograpiya bilang tahanan ng pananaliksik nito tungkol sa Cordillera. Ipinapaliwanag dito kapwa ang mga bagay at ang buhay na kaalaman sa mga pamayanang Bontok, Ibaloy, Ifugao, Isneg, Kalinga, at Kankana-ey.",
+      "route": [
+        "Hanapin ang tarangkahan ng kampus sa Governor Pack Road at magtanong tungkol sa pagpasok sa museo.",
+        "Basahin ang pambungad sa galeriya bago pumili ng bahaging nais mong paglaanan ng oras.",
+        "Lumabas ng kampus patungong Sunshine Park kung tutuloy sa Baguio Museum."
+      ],
+      "faq": [
+        {
+          "q": "Anong uri ng koleksiyon ang narito?",
+          "a": "Ipinapaliwanag ng mga eksibit ang mga kultura ng Cordillera batay sa pananaliksik sa etnograpiya ng unibersidad."
+        },
+        {
+          "q": "Saan magandang magsimula kung mahilig ako sa mga tela?",
+          "a": "Basahin ang mga pambungad na paliwanag at sundan ang mga telang nakatanghal upang maihambing ang paraan ng paggawa at gamit ng mga ito."
+        },
+        {
+          "q": "Pareho ba ang oras ng museo at ng unibersidad?",
+          "a": "Tingnan ang abiso tungkol sa pagpasok sa galeriya. Maaaring magkaiba ang oras ng pagpasok sa kampus at ang iskedyul ng eksibit."
+        }
+      ]
     },
     "operator": "University of the Philippines Baguio",
     "image": "/gallery/nearby/museo-kordilyera.webp",
@@ -32,7 +72,9 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Museo%20Kordilyera%2C%20UP%20Baguio%2C%20Governor%20Pack%20Road%2C%20Baguio%20City",
       "source": "https://wanderlog.com/place/details/144457",
       "sourceName": "Wanderlog"
-    }
+    },
+    "historySource": "https://www.upb.edu.ph/office-of-the-vice-chancellor-for-academic-affairs/museo-kordilyera/",
+    "managementSource": "https://www.upb.edu.ph/office-of-the-vice-chancellor-for-academic-affairs/museo-kordilyera/"
   },
   {
     "slug": "baguio-museum",
@@ -46,7 +88,27 @@
       "transport": "From Upper Session Road, take Governor Pack Road toward Sunshine Park and look for the signed museum stairs. Tell a taxi driver you want Baguio Museum at Sunshine Park.",
       "tip": "Confirm which floors are open at the front desk. If your group wants a guided visit, use the phone number in the museum listing before you go.",
       "photo": "The steep roof and stair approach make a clear exterior photograph from the park side. Ask before taking pictures of individual objects.",
-      "next": "Combine the museum with an afternoon walk down Session Road or continue to UP Baguio for Museo Kordilyera."
+      "next": "Combine the museum with an afternoon walk down Session Road or continue to UP Baguio for Museo Kordilyera.",
+      "about": "Baguio Museum Inc. cares for a collection that began in 1977 under the name Baguio Mountain Provinces Museum. Its use of artifacts and displays on local history links the development of Baguio with the daily life and material heritage of the region.",
+      "route": [
+        "Enter Sunshine Park from Governor Pack Road and look for the museum sign above the stairs.",
+        "Ask which galleries are open and begin with the collections that cover the Cordillera.",
+        "Finish with the city history displays and use the park as a meeting point after the visit."
+      ],
+      "faq": [
+        {
+          "q": "Is this the same museum as Museo Kordilyera?",
+          "a": "They are separate institutions. Baguio Museum uses Sunshine Park as its approach and Museo Kordilyera is inside UP Baguio."
+        },
+        {
+          "q": "Is Monday good for visiting both museums?",
+          "a": "The museum directory lists Baguio Museum as closed on Mondays. Choose another day and confirm the campus museum schedule separately."
+        },
+        {
+          "q": "What can a family focus on during a short visit?",
+          "a": "Choose one group of objects, such as clothing or tools, and compare what their labels say about the communities that used them."
+        }
+      ]
     },
     "tl": {
       "intro": "Itinatag noong 1977 bilang Baguio Mountain Provinces Museum, pinagsasama ng maliit na museong ito ang mga kagamitang mula sa Cordillera at mga eksibit tungkol sa kasaysayan ng Baguio.",
@@ -54,7 +116,27 @@
       "transport": "Mula sa Upper Session Road, sundan ang Governor Pack Road patungong Sunshine Park at hanapin ang karatula sa hagdan ng museo. Kung magtaksi, sabihing sa Baguio Museum sa Sunshine Park ang baba.",
       "tip": "Tanungin sa tanggapan kung aling mga palapag ang bukas. Kung gusto ng grupo ng gabay, tumawag muna sa numerong nakalista para sa museo.",
       "photo": "Kita ang matarik na bubong at hagdan mula sa panig ng parke. Magpaalam muna bago kunan ng larawan ang mga bagay sa eksibit.",
-      "next": "Isabay ito sa paglalakad pababa sa Session Road sa hapon, o tumuloy sa UP Baguio upang bisitahin ang Museo Kordilyera."
+      "next": "Isabay ito sa paglalakad pababa sa Session Road sa hapon, o tumuloy sa UP Baguio upang bisitahin ang Museo Kordilyera.",
+      "about": "Pinangangalagaan ng Baguio Museum Inc. ang koleksiyong nagsimula noong 1977 sa pangalang Baguio Mountain Provinces Museum. Iniuugnay ng mga kagamitan at eksibit sa kasaysayan ang pag-unlad ng Baguio sa pang-araw-araw na buhay at pamana ng rehiyon.",
+      "route": [
+        "Pumasok sa Sunshine Park mula sa Governor Pack Road at hanapin ang karatula ng museo sa itaas ng hagdan.",
+        "Magtanong kung aling mga galeriya ang bukas at magsimula sa mga koleksiyon tungkol sa Cordillera.",
+        "Tapusin sa eksibit tungkol sa kasaysayan ng lungsod at magkita-kita sa parke pagkatapos."
+      ],
+      "faq": [
+        {
+          "q": "Ito rin ba ang Museo Kordilyera?",
+          "a": "Magkaibang institusyon ang dalawa. Sa Sunshine Park ang daan patungong Baguio Museum at nasa loob ng UP Baguio ang Museo Kordilyera."
+        },
+        {
+          "q": "Magandang araw ba ang Lunes para sa dalawang museo?",
+          "a": "Sarado tuwing Lunes ang Baguio Museum ayon sa talaan ng museo. Pumili ng ibang araw at tingnan nang hiwalay ang iskedyul ng museo sa kampus."
+        },
+        {
+          "q": "Ano ang maaaring pagtuunan ng pamilya sa maikling pagbisita?",
+          "a": "Pumili ng isang pangkat ng mga bagay, gaya ng kasuotan o kagamitan, at ihambing ang nakasulat tungkol sa mga gumamit sa mga ito."
+        }
+      ]
     },
     "operator": "Baguio Museum Inc.",
     "hours": {
@@ -71,7 +153,9 @@
       "url": "https://www.google.com/maps?cid=4962309738869833730",
       "source": "https://wanderlog.com/place/details/555431",
       "sourceName": "Wanderlog"
-    }
+    },
+    "historySource": "https://www.visitmuseums.ph/listings/baguio-museum-inc",
+    "managementSource": "https://www.visitmuseums.ph/listings/baguio-museum-inc"
   },
   {
     "slug": "session-road",
@@ -85,7 +169,27 @@
       "transport": "Start near Upper Session Road for a downhill walk, or use the Magsaysay Avenue end if coming from the market. Cross at marked crossings and allow extra time at busy junctions.",
       "tip": "Pick one side of the road for browsing and use the next marked crossing to change sides. The climb back up can feel longer after a full day on Baguio’s hills.",
       "photo": "From a broad section of pavement, photograph down the slope to capture the line of shopfronts. Keep the walkway clear while framing the shot.",
-      "next": "Visit Baguio Cathedral for a hilltop landmark above the commercial strip, then continue downtown to the public market."
+      "next": "Visit Baguio Cathedral for a hilltop landmark above the commercial strip, then continue downtown to the public market.",
+      "about": "Session Road developed into one of Baguio’s best-known public spaces. Its steep setting and rows of street-facing businesses help explain how the town’s commercial life and pedestrian habits have taken shape together.",
+      "route": [
+        "Start at the upper end and find the main downhill sidewalk.",
+        "Pause in a café or on a wide section for a look down the business district.",
+        "Use a marked crossing and continue toward Magsaysay Avenue for the public market."
+      ],
+      "faq": [
+        {
+          "q": "Is Session Road always pedestrian-only on Sundays?",
+          "a": "Check the city’s event notices before planning around a street closure. Use the sidewalks when ordinary traffic is running."
+        },
+        {
+          "q": "Which direction involves less climbing?",
+          "a": "Starting from Upper Session Road lets you browse down the hill toward the market area."
+        },
+        {
+          "q": "Can I visit Session Road for free?",
+          "a": "Walking along the public street is free. Budget separately for meals, events, and purchases from individual businesses."
+        }
+      ]
     },
     "tl": {
       "intro": "Pinagdurugtong ng pahilis na kalsadang ito ang mataas na bahagi ng sentro at ang mga lansangan patungo sa Pampublikong Pamilihan ng Baguio. Maraming kapihan, panaderya, at tindahan na maaaring paghintuan habang naglalakad.",
@@ -93,12 +197,33 @@
       "transport": "Magsimula malapit sa Upper Session Road kung gustong lumakad pababa. Kung galing sa pamilihan, pumasok mula sa dulo sa Magsaysay Avenue. Tumawid sa guhit na tawiran at maglaan ng panahon sa mga abalang sangandaan.",
       "tip": "Pumili muna ng isang panig sa pagtingin sa mga tindahan at gamitin ang susunod na tawiran kung lilipat. Mas ramdam ang ahon pabalik matapos ang buong araw na lakaran sa Baguio.",
       "photo": "Mula sa maluwang na bahagi ng bangketa, kunan ang hanay ng mga tindahan pababa sa dalisdis. Huwag harangan ang mga dumaraan.",
-      "next": "Umakyat sa Katedral ng Baguio sa ibabaw ng abalang lansangan, saka tumuloy sa pampublikong pamilihan."
+      "next": "Umakyat sa Katedral ng Baguio sa ibabaw ng abalang lansangan, saka tumuloy sa pampublikong pamilihan.",
+      "about": "Naging isa ang Session Road sa mga pinakakilalang pampublikong pook ng Baguio. Ipinapakita ng matarik na daan at ng magkakatabing tindahan kung paano magkasabay na nabuo ang buhay ng kalakalan at ang mga gawi sa paglalakad sa sentro.",
+      "route": [
+        "Magsimula sa mataas na dulo at hanapin ang pangunahing bangketang pababa.",
+        "Huminto sa isang kapihan o sa malapad na bahagi ng bangketa upang matanaw ang sentro.",
+        "Gumamit ng guhit na tawiran at magpatuloy patungong Magsaysay Avenue para sa pampublikong pamilihan."
+      ],
+      "faq": [
+        {
+          "q": "Palagi bang para lamang sa naglalakad ang Session Road tuwing Linggo?",
+          "a": "Tingnan ang mga abiso sa programa ng lungsod bago umasa na sarado ito sa sasakyan. Gamitin ang bangketa kapag may karaniwang trapiko."
+        },
+        {
+          "q": "Saan dadaan para mas kaunti ang ahon?",
+          "a": "Magsimula sa Upper Session Road para makita ang mga tindahan habang bumababa patungong pamilihan."
+        },
+        {
+          "q": "Libre bang puntahan ang Session Road?",
+          "a": "Libre ang paglalakad sa pampublikong lansangan. Maglaan ng hiwalay na gastos para sa pagkain, programa at pamimili."
+        }
+      ]
     },
     "image": "/gallery/nearby/session-road.webp",
     "imageSource": "https://baguiotransient.net/guides/walking-distance-burnham-park-transient-baguio",
     "imageCredit": "Baguio Transient",
-    "placeId": "ChIJVXnY3EKhkTMRtk1WbiYlVpY"
+    "placeId": "ChIJVXnY3EKhkTMRtk1WbiYlVpY",
+    "historySource": "https://thecordillerareview.upb.edu.ph/wp-content/uploads/2021/05/TCR-VII-1_Seng-Guan_Healing-Baguio-City_-Pine-Trees-Tourism-and-Nostalgia-in-a-Fabled-Mountain-City-doi.pdf"
   },
   {
     "slug": "diplomat-hotel",
@@ -112,7 +237,27 @@
       "transport": "Use Diplomat Road for the visitor approach and give a taxi driver the old hotel name as well as Dominican Hill. Mirador has a separate entrance on another hill road.",
       "tip": "Follow on-site barriers and access notices. Leave time to wait for clouds to clear if the building disappears in fog.",
       "photo": "The grounds in front of the façade are best for showing the full width of the building. Use a permitted side path for a closer look at the arches.",
-      "next": "Continue to Mirador Heritage and Eco-Spirituality Park for a quieter second stop, allowing time for travel between the separate entrances."
+      "next": "Continue to Mirador Heritage and Eco-Spirituality Park for a quieter second stop, allowing time for travel between the separate entrances.",
+      "about": "The Philippine historical marker records the retreat’s use as a school, its wartime damage, and its reopening after repairs. It served as a hotel from 1973 to 1987 before ownership passed to the City Government of Baguio in 2005.",
+      "route": [
+        "Arrive via Diplomat Road and check which parts of the grounds are open.",
+        "View the façade from the permitted forecourt and look for the historical marker.",
+        "Arrange a pickup on Diplomat Road for the separate approach to Mirador."
+      ],
+      "faq": [
+        {
+          "q": "Can visitors go into the ruined building?",
+          "a": "Follow the barriers and staff directions on arrival. The exterior and the public grounds are the main reasons to stop."
+        },
+        {
+          "q": "What makes the architecture worth a visit?",
+          "a": "The central entrance, repeated arches, and upper windows show how the old retreat was composed across the hilltop."
+        },
+        {
+          "q": "Does the stop still operate as a hotel?",
+          "a": "The building’s hotel period ended in 1987. Plan your visit around the public heritage grounds."
+        }
+      ]
     },
     "tl": {
       "intro": "Idinisenyo ni Padre Roque Ruaño ang pahingahan ng mga Dominikano na binuksan noong 1915 at naging Diplomat Hotel mula 1973 hanggang 1987. Kapansin-pansin ang malapad na harapang bato at ang bakuran nito sa tuktok ng burol.",
@@ -120,7 +265,27 @@
       "transport": "Dumaan sa Diplomat Road at sabihin sa drayber ng taksi ang pangalan ng lumang hotel at ang Dominican Hill. May sariling pasukan ang Mirador sa ibang kalsada ng burol.",
       "tip": "Sundin ang mga harang at abiso tungkol sa pagpasok. Maglaan ng oras na humupa ang ulap kung natatabunan ng hamog ang gusali.",
       "photo": "Mula sa bakuran sa harap makukuha ang buong lapad ng gusali. Dumaan sa pinahihintulutang daan sa tagiliran kung gusto mong kunan ang mga arko nang mas malapitan.",
-      "next": "Tumuloy sa Mirador Heritage and Eco-Spirituality Park para sa isang mas tahimik na pagbisita. Maglaan ng oras sa pagbiyahe sa pagitan ng magkaibang pasukan."
+      "next": "Tumuloy sa Mirador Heritage and Eco-Spirituality Park para sa isang mas tahimik na pagbisita. Maglaan ng oras sa pagbiyahe sa pagitan ng magkaibang pasukan.",
+      "about": "Nakatala sa panandang pangkasaysayan ang paggamit sa gusali bilang paaralan, ang pinsala rito noong digmaan, at ang pagpapaayos dito pagkatapos. Naging hotel ito mula 1973 hanggang 1987 at inilipat ang pagmamay-ari sa Pamahalaang Lungsod ng Baguio noong 2005.",
+      "route": [
+        "Dumaan sa Diplomat Road at alamin kung aling mga bahagi ng bakuran ang bukas.",
+        "Tingnan ang harapan mula sa pinahihintulutang bahagi ng bakuran at hanapin ang panandang pangkasaysayan.",
+        "Magpaayos ng sundo sa Diplomat Road para sa hiwalay na pasukan ng Mirador."
+      ],
+      "faq": [
+        {
+          "q": "Maaari bang pumasok sa lumang gusali?",
+          "a": "Sundin ang mga harang at tagubilin ng mga tauhan pagdating. Pangunahing tanawin dito ang labas ng gusali at ang pampublikong bakuran."
+        },
+        {
+          "q": "Ano ang kapansin-pansin sa arkitektura?",
+          "a": "Makikita sa gitnang pasukan, hanay ng mga arko, at mga bintana sa itaas ang pagkakaayos ng pahingahan sa tuktok ng burol."
+        },
+        {
+          "q": "Tumatanggap pa ba ito ng mga bisitang matutulog?",
+          "a": "Natapos ang paggamit dito bilang hotel noong 1987. Ituon ang pagbisita sa mga bahaging bukas sa publiko."
+        }
+      ]
     },
     "operator": "City Government of Baguio",
     "image": "/gallery/nearby/diplomat-hotel.webp",
@@ -133,7 +298,9 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Heritage+Hill+and+Nature+Park+Garden%2C+Baguio&query_place_id=ChIJg-YHS22hkTMR5CR0EvfCV6g",
       "source": "https://www.google.com/travel/hotels/entity/ChkIhJ652oaMyNovGg0vZy8xMWZkNzA0eDdtEAE",
       "sourceName": "Google Travel"
-    }
+    },
+    "historySource": "https://philhistoricsites.nhcp.gov.ph/registry_database/dominican-hill-and-retreat-house/",
+    "managementSource": "https://philhistoricsites.nhcp.gov.ph/registry_database/dominican-hill-and-retreat-house/"
   },
   {
     "slug": "mirador-heritage-park",
@@ -147,7 +314,27 @@
       "transport": "Ask for the Mirador park entrance at St. Theresa Extension when taking a taxi. Allow extra time for the approach via the Lourdes Grotto area.",
       "tip": "Keep voices low near prayer spaces and wear shoes suited to steps. Consult the operator’s visitor guidance for the current stewardship offering.",
       "photo": "Frame the red gate and the valley beyond from the memorial path. Move aside once you have a shot so other visitors can pass.",
-      "next": "For a second west-side sight, catch a ride to the former Diplomat Hotel. The two hilltop stops have distinct visitor entrances."
+      "next": "For a second west-side sight, catch a ride to the former Diplomat Hotel. The two hilltop stops have distinct visitor entrances.",
+      "about": "Mirador Jesuit Villa shapes the park around its tradition of spiritual retreat. Its planted paths, rock formations, and memorials provide places for quiet reflection, while the Lourdes Grotto marks a longstanding tradition of pilgrimage on the hill.",
+      "route": [
+        "Use the visitor entrance on St. Theresa Extension and check the route board.",
+        "Follow the bamboo paths at an easy pace and reserve energy for the steps to the memorial.",
+        "Pause at a viewpoint, then use the signed return route to meet your ride at the entrance."
+      ],
+      "faq": [
+        {
+          "q": "Can I visit without climbing to the highest viewpoint?",
+          "a": "Choose a shorter section of the signed trail and turn back before the steeper stairways."
+        },
+        {
+          "q": "Are the park and Lourdes Grotto on the same hill?",
+          "a": "Both sit on Mirador Hill. Navigate to the park’s visitor entrance on St. Theresa Extension for this walk."
+        },
+        {
+          "q": "What should I bring for the bamboo paths?",
+          "a": "Wear shoes with good grip and carry water. Keep a light rain layer handy in case fog turns to drizzle."
+        }
+      ]
     },
     "tl": {
       "intro": "Pinagdurugtong ng mga landas sa pahingahang Heswita ang mga kawayanan, harding bato, lugar ng panalangin, at bantayog ng kapayapaan. Dahan-dahang lumakad upang mapansin ang mga halaman at madama ang katahimikan ng lugar.",
@@ -155,7 +342,27 @@
       "transport": "Kung magtaksi, hanapin ang pasukan ng parke sa St. Theresa Extension. Maglaan ng dagdag na oras sa pagdaan sa paligid ng Lourdes Grotto.",
       "tip": "Hinaan ang boses sa mga lugar ng panalangin at magsuot ng sapatos na angkop sa hagdan. Tingnan ang gabay ng tagapangasiwa para sa kasalukuyang ambag sa pangangalaga ng parke.",
       "photo": "Kuhanan mula sa landas ng bantayog ang pulang tarangkahan at lambak sa likod nito. Tumabi pagkakuha ng larawan upang makadaan ang iba.",
-      "next": "Sumakay papunta sa dating Diplomat Hotel kung nais pang mamasyal sa kanlurang bahagi ng lungsod. Magkaiba ang pasukan ng dalawang pook sa burol."
+      "next": "Sumakay papunta sa dating Diplomat Hotel kung nais pang mamasyal sa kanlurang bahagi ng lungsod. Magkaiba ang pasukan ng dalawang pook sa burol.",
+      "about": "Hinihubog ng Mirador Jesuit Villa ang parke ayon sa tradisyon nito ng espirituwal na pagninilay. Ang mga landas, batuhan, at bantayog ay mga lugar ng tahimik na pagninilay. Kaugnay rin ng burol ang matagal nang pamamanata sa Lourdes Grotto.",
+      "route": [
+        "Gamitin ang pasukan sa St. Theresa Extension at basahin ang mapa ng mga landas.",
+        "Dahan-dahang sundan ang mga landas sa kawayanan at magtira ng lakas para sa hagdan patungong bantayog.",
+        "Huminto sa tanawan at sundan ang mga karatula pabalik sa pasukan upang tagpuin ang sundo."
+      ],
+      "faq": [
+        {
+          "q": "Maaari bang bumisita nang hindi inaakyat ang pinakamataas na tanawan?",
+          "a": "Pumili ng mas maikling bahaging may karatula at bumalik bago dumating sa mas matarik na hagdan."
+        },
+        {
+          "q": "Magkaburol ba ang parke at Lourdes Grotto?",
+          "a": "Parehong nasa Mirador Hill ang dalawa. Hanapin ang pasukan ng parke sa St. Theresa Extension para sa lakad na ito."
+        },
+        {
+          "q": "Ano ang dapat dalhin sa kawayanan?",
+          "a": "Magsuot ng sapatos na may kapit at magdala ng tubig. Maghanda ng magaang panangga sa ulan kung mauwi sa ambon ang hamog."
+        }
+      ]
     },
     "operator": "Mirador Jesuit Villa",
     "image": "/gallery/nearby/mirador-heritage-park.webp",
@@ -168,7 +375,9 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Mirador%20Heritage%20and%20Eco-Spirituality%20Park%2C%2015%20St.%20Theresa%20Extension%2C%20Mirador%20Hill%2C%20Baguio%20City",
       "source": "https://www.google.com/travel/hotels/entity/ChoI3qmSsqnOhMzMARoNL2cvMTFrNHJ6MG0xaBAB",
       "sourceName": "Google Travel"
-    }
+    },
+    "historySource": "https://mirador.phjesuits.org/mirador-heritage-and-eco-spirituality-park/",
+    "managementSource": "https://mirador.phjesuits.org/mirador-heritage-and-eco-spirituality-park/"
   },
   {
     "slug": "bencab-museum",
@@ -182,7 +391,28 @@
       "transport": "From Baguio, use the Asin Road approach to Km 6 in Tuba. Confirm the route and return pickup if you take a taxi, especially toward closing time.",
       "tip": "Leave enough time before the last entry to see the galleries comfortably. Ask reception about guided tours if you intend to walk the EcoTrail.",
       "photo": "For an exterior shot, use the signed entrance. Follow room-specific photography rules in the galleries.",
-      "next": "Return toward Baguio for a second art stop at Tam-awan Village, allowing for the change from Asin Road to Pinsao Proper."
+      "next": "Return toward Baguio for a second art stop at Tam-awan Village, allowing for the change from Asin Road to Pinsao Proper.",
+      "about": "The galleries developed around Benedicto Cabrera’s collecting and artistic practice. Cordillera objects are shown alongside Philippine contemporary art, giving visitors room to consider how the artist’s interests extend beyond his own paintings.",
+      "route": [
+        "Arrive at the signed Asin Road entrance well before the last entry.",
+        "Start with a gallery on a theme that interests you and use the stairs or visitor route to continue to the other collections.",
+        "If you have time for the EcoTrail, ask about its separate admission at reception before leaving the galleries."
+      ],
+      "faq": [
+        {
+          "q": "Can I use the museum ticket for the EcoTrail?",
+          "a": "The museum lists a separate admission for the EcoTrail. Ask reception about trail availability and guide arrangements."
+        },
+        {
+          "q": "What time should I arrive for a late visit?",
+          "a": "The official last entry is 5:30 pm. Arrive earlier if you want to explore more than one gallery at a relaxed pace."
+        },
+        {
+          "q": "Is BenCab Museum in the center of Baguio?",
+          "a": "It sits along Asin Road in Tuba, Benguet. Set the destination to Km 6 and plan transport separately from a downtown walk."
+        }
+      ],
+      "operatorLabel": "Museum project by"
     },
     "tl": {
       "intro": "Ipinapakita ng museo sa Asin Road ang mga gawa ni Benedicto Cabrera, sining ng mga makabagong alagad ng sining na Pilipino, at mga likhang mula sa Cordillera. Nasa gilid ito ng bangin kaya may tanawin din sa labas matapos libutin ang mga galeriya.",
@@ -190,7 +420,28 @@
       "transport": "Mula sa Baguio, dumaan sa Asin Road hanggang Km 6 sa Tuba. Kung magtaksi, linawin ang daan at lugar ng sundo pabalik, lalo na kung malapit nang magsara.",
       "tip": "Dumating nang may sapat na oras bago ang huling pasok upang malibot ang mga galeriya. Magtanong sa tanggapan tungkol sa gabay kung balak lumakad sa EcoTrail.",
       "photo": "Kuhanan ang karatula sa pasukan para sa larawan ng labas ng museo. Sundin ang tuntunin sa pagkuha ng larawan sa bawat galeriya.",
-      "next": "Bumalik patungong Baguio para sa isa pang lakbay-sining sa Tam-awan Village. Maglaan ng oras sa biyahe mula sa Asin Road hanggang Pinsao Proper."
+      "next": "Bumalik patungong Baguio para sa isa pang lakbay-sining sa Tam-awan Village. Maglaan ng oras sa biyahe mula sa Asin Road hanggang Pinsao Proper.",
+      "about": "Nabuo ang mga galeriya mula sa pangongolekta at paglikha ni Benedicto Cabrera. Magkatabing makikita ang mga likha mula sa Cordillera at makabagong sining ng Pilipinas, na nagpapakita kung gaano kalawak ang interes ng pintor.",
+      "route": [
+        "Dumating sa pasukang may karatula sa Asin Road bago pa ang takdang huling pasok.",
+        "Magsimula sa galeriya ng paksang gusto mo at gamitin ang hagdan o itinakdang daan upang mapuntahan ang iba pang koleksiyon.",
+        "Kung may panahon para sa EcoTrail, magtanong sa tanggapan tungkol sa hiwalay na bayad bago lumabas sa mga galeriya."
+      ],
+      "faq": [
+        {
+          "q": "Puwede bang gamitin sa EcoTrail ang tiket sa museo?",
+          "a": "Hiwalay ang bayad sa EcoTrail ayon sa museo. Magtanong sa tanggapan kung bukas ang landas at kung paano kumuha ng gabay."
+        },
+        {
+          "q": "Anong oras dapat dumating kung sa hapon bibisita?",
+          "a": "Hanggang 5:30 ng hapon ang huling pasok ayon sa museo. Agahan pa kung gusto mong libutin nang dahan-dahan ang ilang galeriya."
+        },
+        {
+          "q": "Nasa sentro ba ng Baguio ang BenCab Museum?",
+          "a": "Nasa Asin Road ito sa Tuba, Benguet. Hanapin ang Km 6 at maghanda ng masasakyan mula sa sentro."
+        }
+      ],
+      "operatorLabel": "Proyekto ng"
     },
     "hours": {
       "en": "Tuesday–Sunday, 9 am–6 pm. Last entry 5:30 pm. Closed Monday, Christmas Day and New Year’s Day.",
@@ -210,7 +461,10 @@
       "url": "https://www.google.com/maps/search/?api=1&query=BenCab%20Museum%2C%20Km%206%20Asin%20Road%2C%20Tuba%2C%20Benguet",
       "source": "https://www.google.com/travel/hotels/entity/ChcIh6HI94P7o7gPGgsvZy8xd2JydjlqZhAB",
       "sourceName": "Google Travel"
-    }
+    },
+    "historySource": "https://bencabmuseum.org/museum-galleries/",
+    "operator": "BenCab Art Foundation",
+    "managementSource": "https://bencabmuseum.org/bencab-art-foundation/"
   },
   {
     "slug": "tam-awan-village",
@@ -224,7 +478,27 @@
       "transport": "Use the numbered address in Pinsao Proper or the village name for a taxi. If pairing it with Igorot Stone Kingdom, check the roadside route before choosing to walk.",
       "tip": "Wear shoes with grip for the hillside paths and ask which houses can be entered. Check the village’s program if you are visiting for a workshop.",
       "photo": "Photograph a house from the path so the slopes and raised floor both appear in the frame. Keep off porches where access is restricted.",
-      "next": "Pair the village with Easter Weaving Room to see a different living craft or add Igorot Stone Kingdom for a second stop in Pinsao."
+      "next": "Pair the village with Easter Weaving Room to see a different living craft or add Igorot Stone Kingdom for a second stop in Pinsao.",
+      "about": "Chanum Foundation began reconstructing Ifugao houses in Baguio in 1998. The hillside village brings those buildings and Kalinga houses into a setting where visitors can connect Cordilleran craftsmanship with present-day artistic activity.",
+      "route": [
+        "Enter at 366-C Pinsao Proper and ask which buildings are open.",
+        "Follow the lower path to compare how the houses stand above the slope.",
+        "Leave time to see current art displays on the way out and arrange a ride to your next stop."
+      ],
+      "faq": [
+        {
+          "q": "Are all the houses from the same Cordillera community?",
+          "a": "The village includes reconstructed houses from both Ifugao and Kalinga traditions. Look for the identification at each building."
+        },
+        {
+          "q": "Can I step inside each house?",
+          "a": "Use entrances that staff have opened and follow any posted visitor restrictions."
+        },
+        {
+          "q": "How can I time a visit for an arts event?",
+          "a": "Check the village’s current calendar or call before heading to Pinsao if you want to join a workshop or see a particular exhibition."
+        }
+      ]
     },
     "tl": {
       "intro": "Sa makahoy na dalisdis ng Tam-awan naroon ang mga muling itinayong bahay ng Ifugao at Kalinga, kasama ang mga gawaing pansining at pangkultura. Bahagi ng pagbisita ang paglalakad sa pagitan ng mga bahay.",
@@ -232,7 +506,27 @@
       "transport": "Gamitin ang numero ng tirahan sa Pinsao Proper o ang pangalan ng nayon kung magtaksi. Kung isasabay sa Igorot Stone Kingdom, tingnan muna ang kalagayan ng daan bago magpasyang maglakad.",
       "tip": "Magsuot ng sapatos na may kapit para sa mga landas sa burol at magtanong kung aling mga bahay ang maaaring pasukin. Tingnan ang programa ng nayon kung may nais kang salihang gawaan.",
       "photo": "Kuhanan ang isang bahay mula sa landas upang mapasama sa larawan ang dalisdis at ang nakaangat na sahig. Huwag umakyat sa balkonaheng sarado sa bisita.",
-      "next": "Isabay sa Easter Weaving Room upang makita ang isa pang buhay na kasanayan, o tumuloy sa Igorot Stone Kingdom para sa isa pang pook sa Pinsao."
+      "next": "Isabay sa Easter Weaving Room upang makita ang isa pang buhay na kasanayan, o tumuloy sa Igorot Stone Kingdom para sa isa pang pook sa Pinsao.",
+      "about": "Nagsimulang muling magtayo ng mga bahay ng Ifugao sa Baguio ang Chanum Foundation noong 1998. Pinagsasama ng nayon sa dalisdis ang mga bahay na ito at mga bahay ng Kalinga upang maiugnay ang kasanayan sa paglikha ng Cordillera sa sining ngayon.",
+      "route": [
+        "Pumasok sa 366-C Pinsao Proper at itanong kung aling mga gusali ang bukas.",
+        "Sundan ang mababang landas upang maihambing kung paano nakatayo sa dalisdis ang mga bahay.",
+        "Maglaan ng oras sa mga kasalukuyang eksibit bago lumabas at maghanda ng masasakyan sa kasunod na pook."
+      ],
+      "faq": [
+        {
+          "q": "Iisang pamayanan lang ba ang pinagmulan ng mga bahay?",
+          "a": "Kabilang sa nayon ang mga muling itinayong bahay na mula sa tradisyon ng Ifugao at Kalinga. Hanapin ang paliwanag sa tabi ng bawat gusali."
+        },
+        {
+          "q": "Maaari bang pumasok sa bawat bahay?",
+          "a": "Gamitin ang mga pasukang binuksan ng tauhan at sundin ang mga paskil tungkol sa pagbisita."
+        },
+        {
+          "q": "Paano maisasabay ang pagbisita sa isang gawaing pansining?",
+          "a": "Tingnan ang kasalukuyang kalendaryo ng nayon o tumawag bago pumunta sa Pinsao kung may gawaang nais salihan o eksibit na gustong makita."
+        }
+      ]
     },
     "operator": "Chanum Foundation, Inc.",
     "hours": {
@@ -248,7 +542,9 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Tam-awan%20Village%2C%20366-C%20Pinsao%20Proper%2C%20Baguio%20City",
       "source": "https://www.google.com/travel/hotels/entity/ChoI3qmSsqnOhMzMARoNL2cvMTFrNHJ6MG0xaBAB",
       "sourceName": "Google Travel"
-    }
+    },
+    "historySource": "https://tamawanvillage.com/",
+    "managementSource": "https://tamawanvillage.com/"
   },
   {
     "slug": "easter-weaving-room",
@@ -262,7 +558,27 @@
       "transport": "Set your destination to 2 Easter Road in Guisad. A taxi from central Baguio is convenient if you plan to carry purchases or continue to Pinsao.",
       "tip": "Call before visiting if seeing the looms matters to your group. Workshop activity depends on the workday, and staff permission is needed for close viewing.",
       "photo": "Ask staff before photographing people or work in progress. If permitted, a close view of the loom helps show how the threads build a pattern.",
-      "next": "Continue to Tam-awan Village for traditional houses and visual art, or return downtown to the ethnographic galleries of Baguio Museum."
+      "next": "Continue to Tam-awan Village for traditional houses and visual art, or return downtown to the ethnographic galleries of Baguio Museum.",
+      "about": "Easter Weaving Room, Inc. traces its workshop tradition back to 1908. Its account of production follows the threads from warping and threading to weaving and sewing, a useful context before looking through the finished textiles.",
+      "route": [
+        "Call about workshop access before your trip to Guisad.",
+        "At the shop, compare the patterns and ask which finished pieces are made on its looms.",
+        "If the workshop is open for viewing, follow the staff’s instructions and keep clear of the working area."
+      ],
+      "faq": [
+        {
+          "q": "Is a loom demonstration part of every visit?",
+          "a": "Ask in advance if the workshop can accommodate visitors. Production work varies through the day."
+        },
+        {
+          "q": "What details are useful when choosing a textile?",
+          "a": "Compare the weave, the weight of the fabric, and its intended use. Ask staff about the origin and care of the item."
+        },
+        {
+          "q": "Are visitors allowed to handle the threads on the loom?",
+          "a": "Leave working threads to the artisans. Staff can advise whether a piece or sample may be handled."
+        }
+      ]
     },
     "tl": {
       "intro": "Ang Easter Weaving Room ay pagawaan at tindahan ng tela sa Guisad na nagsimula noong 1908. Dito mauunawaan kung paano ginagawa ang mga hinabing telang nakikita sa mga museo ng lungsod.",
@@ -270,7 +586,27 @@
       "transport": "Itakda sa mapa ang 2 Easter Road sa Guisad. Maginhawang magtaksi mula sa sentro ng Baguio kung may bitbit na pinamili o tutuloy sa Pinsao.",
       "tip": "Tumawag bago pumunta kung mahalaga sa grupo na makita ang mga habihan. Nakasalalay sa iskedyul ng trabaho ang makikita at kailangan ang pahintulot ng mga tauhan para makalapit.",
       "photo": "Magpaalam muna bago kunan ng larawan ang mga tao o ang kanilang ginagawa. Kung pinahihintulutan, kuhanan nang malapitan ang habihan upang makita kung paano bumubuo ng disenyo ang mga sinulid.",
-      "next": "Magpatuloy sa Tam-awan Village para sa mga tradisyonal na bahay at likhang-sining, o bumalik sa sentro upang makita ang mga galeriya ng etnograpiya sa Baguio Museum."
+      "next": "Magpatuloy sa Tam-awan Village para sa mga tradisyonal na bahay at likhang-sining, o bumalik sa sentro upang makita ang mga galeriya ng etnograpiya sa Baguio Museum.",
+      "about": "Nagsimula noong 1908 ang tradisyon ng pagawaan ng Easter Weaving Room, Inc. Sinusundan sa paliwanag nito ang mga sinulid mula sa paghahanda at pagsusuot sa habihan hanggang sa paghahabi at pananahi. Mainam itong malaman bago tumingin sa mga natapos na tela.",
+      "route": [
+        "Tumawag tungkol sa pagpasok sa pagawaan bago bumiyahe sa Guisad.",
+        "Sa tindahan, ihambing ang mga disenyo at itanong kung aling mga natapos na tela ang ginawa sa kanilang habihan.",
+        "Kung bukas sa bisita ang pagawaan, sundin ang tagubilin ng mga tauhan at panatilihing maluwang ang pinagtatrabahuhan."
+      ],
+      "faq": [
+        {
+          "q": "May pagpapakita ba ng paghahabi sa bawat pagbisita?",
+          "a": "Magtanong muna kung maaaring tumanggap ng mga bisita ang pagawaan. Nag-iiba ang gawaing isinasagawa sa buong araw."
+        },
+        {
+          "q": "Ano ang dapat tingnan sa pagpili ng tela?",
+          "a": "Ihambing ang habi, bigat ng tela, at gamit na paglalaanan nito. Itanong sa mga tauhan kung saan ito ginawa at paano aalagaan."
+        },
+        {
+          "q": "Maaari bang hawakan ng mga bisita ang sinulid sa habihan?",
+          "a": "Ipaubaya sa mga manghahabi ang sinulid na ginagawa pa. Maaaring magturo ang tauhan ng piraso o halimbawang puwedeng hawakan."
+        }
+      ]
     },
     "operator": "Easter Weaving Room, Inc.",
     "hours": {
@@ -287,7 +623,9 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Easter%20Weaving%20Room%2C%202%20Easter%20Road%2C%20Guisad%2C%20Baguio%20City",
       "source": "https://wanderlog.com/place/details/1840628/easter-weaving-inc",
       "sourceName": "Wanderlog"
-    }
+    },
+    "historySource": "https://easterweavinginc.com/",
+    "managementSource": "https://easterweavinginc.com/"
   },
   {
     "slug": "igorot-stone-kingdom",
@@ -301,7 +639,27 @@
       "transport": "Take Long Long Benguet Road and use the signed visitor entrance for Igorot Stone Kingdom. The city tourism portal lists a separate parking charge.",
       "tip": "Take breaks on wider landings if you are visiting with children or older relatives. Pay attention to wet steps in fog or rain.",
       "photo": "A lower viewing point gives room to fit the towers and terraced walls into one frame. Wait until the stairway clears before taking a picture.",
-      "next": "Continue to Tam-awan Village for a look at reconstructed Cordilleran houses, using the main road between the two entrances."
+      "next": "Continue to Tam-awan Village for a look at reconstructed Cordilleran houses, using the main road between the two entrances.",
+      "about": "Igorot Stone Kingdom Inc. presents Cordilleran stories and masonry through a modern hillside park. The building forms echo the stacked stone surfaces and terraced shapes familiar in the region’s mountain landscapes.",
+      "route": [
+        "Enter at the gate on Long Long Benguet Road and check ticket and parking signs.",
+        "Look across the terraces from a lower level before committing to the stairs.",
+        "Use a wide landing for a break and turn back early if the steps become wet."
+      ],
+      "faq": [
+        {
+          "q": "Is parking part of the entrance ticket?",
+          "a": "The city tourism listing shows parking as a separate charge. Check the posted fee on arrival."
+        },
+        {
+          "q": "Do I need to climb all the steps to see the stonework?",
+          "a": "The lower levels give a broad view of the towers and walls. Climb only as far as your group comfortably can."
+        },
+        {
+          "q": "What do the stone terraces represent?",
+          "a": "The attraction uses terraced forms that evoke mountain landscapes and stone-building traditions of the Cordillera."
+        }
+      ]
     },
     "tl": {
       "intro": "Makabagong pasyalan sa dalisdis ng Pinsao Proper ang Igorot Stone Kingdom. Hango sa mga paraan ng pagtatayo at mga lokal na kuwento ng Cordillera ang mga hagdan-hagdang pader at tore nito.",
@@ -309,7 +667,27 @@
       "transport": "Dumaan sa Long Long Benguet Road at gamitin ang pasukan na may karatula ng Igorot Stone Kingdom. Nakahiwalay sa tiket ang bayad sa paradahan sa talaan ng turismo ng lungsod.",
       "tip": "Magpahinga sa maluwang na patag na bahagi kung may kasamang bata o nakatatanda. Mag-ingat sa basang hagdan kapag mahamog o umuulan.",
       "photo": "Mula sa mababang tanawan, mapagsasama sa iisang larawan ang mga tore at magkakapatong na pader. Hintaying lumuwag ang hagdan bago kumuha ng larawan.",
-      "next": "Magpatuloy sa Tam-awan Village upang makita ang muling itinayong mga bahay ng Cordillera. Gamitin ang pangunahing kalsada sa pagitan ng dalawang pasukan."
+      "next": "Magpatuloy sa Tam-awan Village upang makita ang muling itinayong mga bahay ng Cordillera. Gamitin ang pangunahing kalsada sa pagitan ng dalawang pasukan.",
+      "about": "Ipinakikita ng Igorot Stone Kingdom Inc. ang mga kuwento at gawang-bato ng Cordillera sa isang makabagong parke sa dalisdis. Kahawig ng mga gusali ang magkakapatong na bato at hugis ng mga hagdan-hagdang lupa sa kabundukan ng rehiyon.",
+      "route": [
+        "Pumasok sa tarangkahan sa Long Long Benguet Road at basahin ang karatula ng tiket at paradahan.",
+        "Tanawin muna ang mga pader mula sa mababang antas bago umakyat sa hagdan.",
+        "Magpahinga sa maluwang na bahagi at bumalik agad kung nababasa na ang hagdan."
+      ],
+      "faq": [
+        {
+          "q": "Kasama ba sa tiket ang paradahan?",
+          "a": "May hiwalay na bayad sa paradahan ayon sa talaan ng turismo ng lungsod. Tingnan ang nakapaskil na halaga pagdating."
+        },
+        {
+          "q": "Kailangan bang akyatin ang lahat ng hagdan para makita ang gawang-bato?",
+          "a": "Mula sa mababang bahagi ay kita na ang malaking bahagi ng mga tore at pader. Umakyat lamang hanggang sa kayang abutin ng grupo."
+        },
+        {
+          "q": "Ano ang ipinahihiwatig ng mga hagdan-hagdang pader na bato?",
+          "a": "Ang anyo nito ay hango sa mga tanawin sa kabundukan at tradisyon ng pagtatayo gamit ang bato sa Cordillera."
+        }
+      ]
     },
     "fee": {
       "en": "₱100 per person on Baguio VISITA; parking listed separately.",
@@ -330,7 +708,9 @@
       "en": "Daily, 7 am–6 pm",
       "tl": "Araw-araw, 7 ng umaga–6 ng gabi"
     },
-    "operator": "Igorot Stone Kingdom Inc."
+    "operator": "Igorot Stone Kingdom Inc.",
+    "historySource": "https://visita.baguio.gov.ph/park-tickets/11",
+    "managementSource": "https://visita.baguio.gov.ph/park-tickets/11"
   },
   {
     "slug": "baguio-convention-center",
@@ -344,7 +724,27 @@
       "transport": "Approach from Governor Pack Road near UP Baguio and follow the signs for the convention center. Check the event listing for its own door, queue, and parking arrangements.",
       "tip": "Look up the schedule before making a special trip. Public access and admission depend on the program, especially when the building is shared with private events.",
       "photo": "The front entrance and angled roof are visible from the forecourt. Follow event rules for taking photographs indoors.",
-      "next": "Plan a visit around an event and use the rest of the afternoon for Baguio Museum or Museo Kordilyera on Governor Pack Road."
+      "next": "Plan a visit around an event and use the rest of the afternoon for Baguio Museum or Museo Kordilyera on Governor Pack Road.",
+      "about": "The City Government of Baguio’s convention center is a working municipal venue. Its sloped roof, timber elements, and lobby mural give large public events a setting grounded in the built character of the highland city.",
+      "route": [
+        "Look up a public event on the venue calendar and check its entry instructions.",
+        "Approach from Governor Pack Road and find the assigned lobby or event entrance.",
+        "Use the forecourt as a meeting point after the program before continuing to a nearby museum."
+      ],
+      "faq": [
+        {
+          "q": "Can I enter the convention center on any day?",
+          "a": "Public access depends on the venue calendar and the program. Check that the event you want is open to the public."
+        },
+        {
+          "q": "Where can I ask about other Baguio attractions?",
+          "a": "The City Tourism, Culture and Arts Office is based at the center. Check its published contact information before making a special trip."
+        },
+        {
+          "q": "What makes the building worth noticing before an event?",
+          "a": "From the entrance, look at the angled roof and exposed framing. The lobby’s woodwork and mural are visible when access is open."
+        }
+      ]
     },
     "tl": {
       "intro": "Dito ginaganap ang mga programang pangkultura, eksibit, at pagtitipong pampamayanan ng lungsod. Nasa gusali rin ang tanggapan ng turismo kung saan makapagtatanong tungkol sa mga kasalukuyang ruta at abiso.",
@@ -352,7 +752,27 @@
       "transport": "Dumaan sa Governor Pack Road malapit sa UP Baguio at sundan ang mga karatula papuntang sentro. Tingnan sa tala ng programa ang takdang pinto, pila, at paradahan.",
       "tip": "Alamin ang iskedyul bago sadyain ang lugar. Nakadepende sa programa ang pagpasok at presyo, lalo na kapag may kasabay na pribadong pagtitipon.",
       "photo": "Mula sa bakuran sa harap, kita ang pasukan at matarik na bubong. Sundin ang tuntunin ng programa sa pagkuha ng larawan sa loob.",
-      "next": "Itapat ang pagbisita sa iskedyul ng isang programa, pagkatapos ay mamasyal sa Baguio Museum o Museo Kordilyera sa Governor Pack Road."
+      "next": "Itapat ang pagbisita sa iskedyul ng isang programa, pagkatapos ay mamasyal sa Baguio Museum o Museo Kordilyera sa Governor Pack Road.",
+      "about": "Ang sentrong ito ng Pamahalaang Lungsod ng Baguio ay ginagamit para sa mga pagtitipong munisipal. Ang pahilis na bubong, mga bahaging kahoy, at malaking larawan sa dingding ng bulwagan ay umaayon sa arkitektura ng lungsod sa kabundukan.",
+      "route": [
+        "Maghanap ng pampublikong programa sa kalendaryo ng sentro at basahin ang tuntunin sa pagpasok.",
+        "Dumaan sa Governor Pack Road at hanapin ang nakatalagang bulwagan o pasukan ng programa.",
+        "Magkita-kita sa bakuran sa harap pagkatapos ng programa bago tumuloy sa kalapit na museo."
+      ],
+      "faq": [
+        {
+          "q": "Maaari ba akong pumasok sa sentro anumang araw?",
+          "a": "Nakasalalay sa kalendaryo at programa ang pagpasok ng publiko. Tiyaking bukas sa lahat ang programang nais mong puntahan."
+        },
+        {
+          "q": "Saan maaaring magtanong tungkol sa iba pang pasyalan sa Baguio?",
+          "a": "Nasa sentro ang tanggapan ng turismo, kultura, at sining ng lungsod. Tingnan ang mga paraan ng pakikipag-ugnayan bago sadyain ang tanggapan."
+        },
+        {
+          "q": "Ano ang magandang pansinin sa gusali bago ang programa?",
+          "a": "Mula sa pasukan, tingnan ang pahilis na bubong at lantad na balangkas nito. Kapag bukas ang loob, makikita ang mga bahaging kahoy at larawan sa dingding ng bulwagan."
+        }
+      ]
     },
     "operator": "City Government of Baguio",
     "image": "/gallery/nearby/baguio-convention-center.webp",
@@ -365,6 +785,8 @@
       "url": "https://www.google.com/maps/search/?api=1&query=Baguio%20Convention%20and%20Cultural%20Center%2C%20Governor%20Pack%20Road%2C%20Baguio%20City",
       "source": "https://wanderlog.com/place/details/2011874",
       "sourceName": "Wanderlog"
-    }
+    },
+    "historySource": "https://convease.baguio.gov.ph/",
+    "managementSource": "https://convease.baguio.gov.ph/"
   }
 ]

@@ -1062,36 +1062,42 @@
     "spots": [
       {
         "icon": "building",
+        "guides": ["the-mansion"],
         "name": "The Mansion",
         "distance": "Directly across Leonard Wood Road (2–3 min walk)",
         "desc": "The official summer residence of the President of the Philippines, built during the American colonial era. Its elaborate main gate and landscaped front gardens are the most photographed side, and the public museum inside is open on selected days for guided visits."
       },
       {
         "icon": "leaf",
+        "guides": ["baguio-botanical-garden"],
         "name": "Baguio Botanical Garden",
         "distance": "About 5–10 min walk",
         "desc": "A sprawling terraced garden showcasing Cordillera huts, sculpture trails and themed plant areas including a sunflower garden, orchidarium and pine grove. Also contains a Japanese-inspired tunnel and friendship gardens with international themes."
       },
       {
         "icon": "view",
+        "guides": ["mines-view-park"],
         "name": "Mines View Park",
         "distance": "About 10–15 min walk / short jeepney ride",
         "desc": "A hilltop observation deck with panoramic views over the former gold and copper mining towns of Benguet. Souvenir stalls line the access ramp, and visitors can try on traditional Cordillera woven attire for photos."
       },
       {
         "icon": "park",
+        "guides": ["burnham-park"],
         "name": "Burnham Park",
         "distance": "About 20–30 min walk / short jeepney ride",
         "desc": "Baguio's central urban park, named after city planner Daniel H. Burnham. It features a boating lagoon, rose garden, skating rink, orchidarium and public picnic clusters — the most convenient green space if you are staying in the Session Road area."
       },
       {
         "icon": "star",
+        "guides": ["camp-john-hay"],
         "name": "Camp John Hay",
         "distance": "About 10 min by car or taxi",
         "desc": "A former American military rest and recreation facility now developed as a mixed leisure estate, with pine-lined walking trails, hotels, restaurants, an eco-trail and the historic Bell House museum."
       },
       {
         "icon": "shop",
+        "guides": ["session-road", "baguio-city-public-market"],
         "name": "Session Road & Central Market",
         "distance": "About 15–25 min walk / short jeepney ride",
         "desc": "Baguio's historic main street, lined with cafés, bookshops, clothing stores and the Cathedral at its upper end. The nearby Maharlika (Public) Market sells fresh Benguet vegetables, cut flowers, coffee beans and local handicrafts at non-tourist prices."

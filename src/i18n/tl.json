@@ -914,36 +914,42 @@
     "spots": [
       {
         "icon": "building",
+        "guides": ["the-mansion"],
         "name": "Ang The Mansion",
         "distance": "Direkta sa tapat ng Leonard Wood Road (2–3 minutong lakad)",
         "desc": "Ang opisyal na summer residence ng Pangulo ng Pilipinas, na itinayo noong panahon ng kolonyal na Amerikano. Ang detalyadong pangunahing tarangkahan at mga planadong harapang hardin nito ang pinakamadalas kunan ng larawan, at ang pampublikong museo sa loob ay bukas sa mga piling araw para sa mga gabay na pagbisita."
       },
       {
         "icon": "leaf",
+        "guides": ["baguio-botanical-garden"],
         "name": "Baguio Botanical Garden",
         "distance": "Mga 5–10 minutong lakad",
         "desc": "Isang malawak na hagdan-hagdan na hardin na nagpapakita ng mga dampa ng Cordillera, mga landas ng iskultura at mga temang lugar ng halaman kabilang ang hardin ng sunflower, orchidarium at kakahuyan ng pino. Naglalaman din ito ng isang lagusan na istilong Hapon at mga hardin ng pagkakaibigan na may mga temang internasyonal."
       },
       {
         "icon": "view",
+        "guides": ["mines-view-park"],
         "name": "Mines View Park",
         "distance": "Mga 10–15 minutong lakad / maikling sakay ng jeepney",
         "desc": "Isang deck ng pagmamasid sa tuktok ng burol na may malawak na tanawin sa ibabaw ng mga dating bayan ng pagmimina ng ginto at tanso sa Benguet. Ang mga tindahan ng souvenir ay nakapila sa daanan ng pagpasok, at ang mga bisita ay maaaring subukan ang tradisyunal na hinabing kasuotan ng Cordillera para sa mga larawan."
       },
       {
         "icon": "park",
+        "guides": ["burnham-park"],
         "name": "Burnham Park",
         "distance": "Mga 20–30 minutong lakad / maikling sakay ng jeepney",
         "desc": "Ang gitnang parkeng urban ng Baguio, na ipinangalan sa tagaplano ng lungsod na si Daniel H. Burnham. Nagtatampok ito ng lawa ng bangka, hardin ng rosas, skating rink, orchidarium at mga pangkat ng piknik sa publiko — ang pinakamadaling luntiang lugar kung nananatili ka sa lugar ng Session Road."
       },
       {
         "icon": "star",
+        "guides": ["camp-john-hay"],
         "name": "Camp John Hay",
         "distance": "Mga 10 minuto sa pamamagitan ng sasakyan o taksi",
         "desc": "Isang dating pasilidad ng pahinga at paglilibang ng militar na Amerikano na ngayon ay binuo bilang isang pinagsamang ari-arian ng paglilibang, na may mga landas ng paglalakad na may mga pino, mga hotel, restawran, isang eco-trail at ang makasaysayang museo ng Bell House."
       },
       {
         "icon": "shop",
+        "guides": ["session-road", "baguio-city-public-market"],
         "name": "Session Road at Central Market",
         "distance": "Mga 15–25 minutong lakad / maikling sakay ng jeepney",
         "desc": "Ang makasaysayang pangunahing kalye ng Baguio, na may mga café, tindahan ng libro, tindahan ng damit at ang Katedral sa itaas na dulo nito. Ang kalapit na Maharlika (Pampublikong) Palengke ay nagbebenta ng sariwang gulay ng Benguet, mga pinutol na bulaklak, butil ng kape at mga lokal na handicraft sa mga presyong hindi panturista."

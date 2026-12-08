@@ -16,6 +16,7 @@ interface Props {
   pageTitle?: string;
   pageMeta?: { description: string; image?: string; imageAlt?: string };
   pageMap?: string;
+  pageAddress?: string;
   pageSchema?: Record<string, unknown>[];
   switchPath?: boolean;
   /** Optional FAQ items to use for the FAQPage JSON-LD instead of messages.faq. */
@@ -31,6 +32,7 @@ const {
   pageTitle,
   pageMeta,
   pageMap,
+  pageAddress,
   pageSchema,
   switchPath,
   faqItems: faqOverride,
@@ -223,6 +225,6 @@ const gaConfigSnippet = `
     <main id="main">
       <slot />
     </main>
-    <Footer lang={lang} messages={messages} />
+    <Footer lang={lang} messages={messages} pageMap={pageMap} pageAddress={pageAddress} />
   </body>
 </html>
