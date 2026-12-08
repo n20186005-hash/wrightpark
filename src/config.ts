@@ -1,3 +1,5 @@
+declare const process: { env: { CURRENT_SITE_DOMAIN?: string } } | undefined;
+
 function resolveBaseUrl(): string {
   const raw =
     (typeof process !== 'undefined' ? process.env.CURRENT_SITE_DOMAIN : undefined) ||

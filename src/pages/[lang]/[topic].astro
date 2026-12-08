@@ -4,28 +4,35 @@ import TopicPage from '../../components/TopicPage.astro';
 import { ui } from '../../i18n/ui';
 import { siteConfig } from '../../config';
 
-// English-first topic pages per the SEO report (P0: opening-hours & parking;
-// P1: horseback-riding & how-to-get-there; P2: nearby-attractions).
-const TOPIC_SLUGS = [
-  'opening-hours',
-  'parking',
-  'horseback-riding',
-  'how-to-get-there',
-  'nearby-attractions',
-];
+import { topicKeys, type TopicSlug } from '../../lib/topics';
+import { languagesList } from '../../i18n/ui';
+import { mapsUrl } from '../../config';
 
 export function getStaticPaths() {
-  return TOPIC_SLUGS.map((slug) => ({
-    params: { lang: 'en', topic: slug },
-    props: { lang: 'en', topicSlug: slug },
-  }));
+  return languagesList.flatMap((lang) => Object.keys(topicKeys).map((topicSlug) => ({
+    params: { lang, topic: topicSlug },
+    props: { lang, topicSlug: topicSlug as TopicSlug },
+  })));
 }
 
 const { lang, topicSlug } = Astro.props;
 const messages = ui[lang];
-const topic = messages.topics?.[topicSlug];
-const url = `${siteConfig.baseUrl}/${lang}/${topicSlug}`;
-const alternates = { en: url, xDefault: url };
+const topic = messages.topics?.[topicKeys[topicSlug]];
+const topicUrl = (locale: string) => `${siteConfig.baseUrl}/${locale}/${topicSlug}/`;
+const url = topicUrl(lang);
+const alternates = { en: topicUrl('en'), tl: topicUrl('tl'), xDefault: topicUrl('tl') };
+const pageSchema = [{
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Wright Park', item: `${siteConfig.baseUrl}/${lang}/` },
+    { '@type': 'ListItem', position: 2, name: topic?.title, item: url },
+  ],
+}];
+const pageMeta = {
+  description: topic?.subtitle ?? '',
+  image: `${siteConfig.baseUrl}/gallery/wright-park-pool-of-pines-daybreak-1.jpg`,
+  imageAlt: 'Wright Park',
+};
 const faqItems = (topic?.faq ?? []).map((it: any) => ({ q: it.q, a: it.a }));
 const pageTitle = `${topic?.title} — Wright Park Guide`;
 ---
@@ -37,6 +44,10 @@ const pageTitle = `${topic?.title} — Wright Park Guide`;
   pageTitle={pageTitle}
   faqItems={faqItems}
   alternates={alternates}
+  pageMeta={pageMeta}
+  pageSchema={pageSchema}
+  pageMap={mapsUrl}
+  switchPath
 >
   <TopicPage lang={lang} messages={messages} topicSlug={topicSlug} />
 </BaseLayout>

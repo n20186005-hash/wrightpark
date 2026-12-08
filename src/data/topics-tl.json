@@ -1,0 +1,388 @@
+{
+  "openingHours": {
+    "eyebrow": "Ihanda ang iyong pagbisita",
+    "title": "Oras ng Pagbubukas ng Wright Park sa Baguio",
+    "subtitle": "Alamin kung kailan karaniwang mapupuntahan ang parke, anong oras mainam bumisita at saan titingnan ang pinakabagong iskedyul.",
+    "intro": "Pampublikong parke sa Baguio ang Wright Park. Walang bilihan ng tiket o tarangkahan sa mismong bakuran, kaya karaniwang mapupuntahan ito habang maliwanag. Pinangangasiwaan ito ng pamahalaang lungsod at ginagamit sa mga pagtitipon, kaya maaaring magbago ang oras kapag may pista, bakasyon o pagkukumpuni. Bago bumiyahe, tingnan ang paskil sa parke o magtanong sa Tanggapan ng Turismo ng Lungsod ng Baguio.",
+    "keyFacts": [
+      {
+        "label": "Karaniwang oras",
+        "value": "Habang maliwanag, bandang 06:00–18:00",
+        "note": "Karaniwang oras sa mga pampublikong parke ng Baguio. Tingnan ang paskil sa lugar."
+      },
+      {
+        "label": "Pasukan",
+        "value": "Bukas sa publiko ang bakuran",
+        "note": "Libre ang paglalakad sa tabi ng Luneta ng mga Pino."
+      },
+      {
+        "label": "Pinakamainam na oras",
+        "value": "Mga umaga sa karaniwang araw, 06:00–09:00",
+        "note": "Malamig ang hangin, banayad ang liwanag at kakaunti ang tao."
+      },
+      {
+        "label": "Pinakamaraming tao",
+        "value": "Sabado, Linggo, mga pista opisyal at Panagbenga",
+        "note": "Matao lalo na sa Pebrero–Marso at mga panahon ng bakasyon."
+      },
+      {
+        "label": "Pansamantalang pagsasara",
+        "value": "Bihirang isara ang buong parke",
+        "note": "May mga bahaging pansamantalang isinasara kapag may pagtitipon o pagkukumpuni."
+      }
+    ],
+    "sections": [
+      {
+        "h": "Karaniwang oras ng pagbisita",
+        "body": "Bukas na pampublikong lugar ang Wright Park. Karaniwang maaaring maglakad sa paligid ng Luneta ng mga Pino at sa mga punongkahoy mula madaling-araw hanggang dapithapon. Ang 06:00–18:00 ay karaniwang gabay para sa mga pampublikong parke sa Baguio."
+      },
+      {
+        "h": "Mga oras na kakaunti ang tao",
+        "body": "Pinakatahimik sa mga karaniwang araw bandang 06:00–09:00. Malamig ang hangin, banayad ang liwanag para sa litrato at kakaunti ang dumaraan sa daanan ng mga kabayo. Madalas pumunta ang mga taga-Baguio sa dapithapon. Mas matao kapag Sabado at Linggo, bakasyon sa paaralan at Panagbenga."
+      },
+      {
+        "h": "Mga pista opisyal at pagtitipon",
+        "body": "Sa Panagbenga, na karaniwang ginaganap mula huling bahagi ng Enero hanggang unang bahagi ng Marso, pati sa Semana Santa at bakasyon ng Disyembre, maaaring dumami ang tao at pansamantalang magbago ang daloy sa ilang bahagi ng parke at mga kalapit na daan. Maglaan ng dagdag na oras at asahang limitado ang paradahan."
+      },
+      {
+        "h": "Saan titingnan ang iskedyul",
+        "body": "Maaaring magbago ang oras, pansamantalang pagsasara at mga alituntunin. Magtanong sa Tanggapan ng Turismo ng Lungsod ng Baguio o tingnan ang paskil sa pasukan, lalo na kung may partikular kang gawain o nakatakdang oras ng pagsakay sa kabayo."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Anong oras bukas ang Wright Park?",
+        "a": "Karaniwang mapupuntahan ang bukas na pampublikong parke habang maliwanag, bandang 06:00–18:00. Gabay lamang ang mga oras na ito. Tingnan ang kasalukuyang paskil bago bumiyahe."
+      },
+      {
+        "q": "Bukas ba ang Wright Park sa gabi?",
+        "a": "Karamihan sa mga bisita ay pumupunta habang maliwanag. Mahina ang ilaw at tahimik ang parke pagkagat ng dilim. Mas angkop sa lakad sa gabi ang kalapit na Session Road o Burnham Park."
+      },
+      {
+        "q": "Anong oras pinakamainam bumisita?",
+        "a": "Bandang 06:00–09:00 sa karaniwang araw, malamig ang hangin, maganda ang liwanag at kakaunti ang tao. Maganda rin sa dapithapon, pero mas matao lalo na tuwing Sabado at Linggo."
+      },
+      {
+        "q": "May araw bang sarado ang Wright Park?",
+        "a": "Bihirang isara ang buong parke. Maaaring pansamantalang isara ang ilang bahagi para sa pagtitipon, pagkukumpuni o kaligtasan kapag masama ang panahon. Tingnan ang mga paskil o magtanong sa tanggapan ng turismo."
+      },
+      {
+        "q": "Maaari bang bumisita sa panahon ng Panagbenga?",
+        "a": "Oo. Bukas ang Wright Park sa panahon ng Panagbenga, mula huling bahagi ng Enero hanggang unang bahagi ng Marso. Dumating nang maaga dahil limitado ang paradahan at mas matao sa mga araw ng parada."
+      }
+    ],
+    "updated": "Oktubre 2026"
+  },
+  "parking": {
+    "eyebrow": "Ihanda ang iyong pagbisita",
+    "title": "Paradahan sa Wright Park, Baguio",
+    "subtitle": "Saan maaaring magparada, saan ka ituturo kapag puno ang paradahan at kailan mainam dumating tuwing Sabado o Linggo.",
+    "intro": "Nasa makitid na gulod sa tapat ng The Mansion ang Wright Park, kaya limitado ang paradahan. May pinangangasiwaang paradahan malapit sa pasukan, pero mabilis itong mapuno tuwing Sabado, Linggo at pista opisyal. Kapag puno na, karaniwang itinuturo ng mga kawani ng lungsod ang karagdagang paradahan na malalakad mula roon.",
+    "keyFacts": [
+      {
+        "label": "Paradahan sa parke",
+        "value": "Limitadong puwesto malapit sa pasukan",
+        "note": "Maagang napupuno tuwing Sabado, Linggo at pista opisyal."
+      },
+      {
+        "label": "Karagdagang paradahan",
+        "value": "Mga paradahan ng paaralan, barangay at pamilihan",
+        "note": "Magtanong sa kawani ng lungsod kapag puno na."
+      },
+      {
+        "label": "Bayad sa paradahan",
+        "value": "Karaniwang may itinakdang bayad",
+        "note": "Tingnan ang paskil at maghanda ng barya."
+      },
+      {
+        "label": "Mainam na oras",
+        "value": "Bago mag-09:00 o lampas 16:00",
+        "note": "Mas maluwag sa mga oras na ito."
+      },
+      {
+        "label": "Babaan",
+        "value": "Itinakdang babaan malapit sa pasukan",
+        "note": "Maginhawa para sa matatanda at mga pamilyang may bata."
+      }
+    ],
+    "sections": [
+      {
+        "h": "Paradahan sa Wright Park",
+        "body": "May nakalaang paradahan sa abalang daan sa tapat ng The Mansion. Kaunti ang puwesto roon at maaaring mapuno sa unang ilang oras sa umaga tuwing Sabado, Linggo at bakasyon. Pagkatapos nito, karaniwang itinuturo sa mga drayber ang iba pang paradahan sa paligid."
+      },
+      {
+        "h": "Karagdagang paradahan",
+        "body": "Kapag puno ang paradahan sa parke, karaniwang itinuturo ng mga kawani ng lungsod ang mga bakuran ng pampublikong paaralan, lote ng barangay at paradahan ng pamilihan na ilang minutong lakad ang layo. Magsuot ng komportableng sapatos kung sa mas malayong lugar ka magpaparada."
+      },
+      {
+        "h": "Magkano ang paradahan?",
+        "body": "Karaniwang may itinakdang singil sa mga pinangangasiwaang paradahan. Nakasulat ito sa paskil at kinokolekta ng bantay. Maaaring magbago ang singil, kaya maghanda ng maliliit na perang papel at itanong ang halaga bago iwan ang sasakyan. Ang mga bantay sa paradahan ang tumatanggap ng bayad."
+      },
+      {
+        "h": "Mga abalang araw",
+        "body": "Mas madaling makahanap ng puwesto bago mag-09:00 o pagdating ng hapon. Mataas ang pangangailangan sa paradahan sa Panagbenga, Semana Santa at Disyembre. Maaari ring mag-taksi, magpahatid gamit ang aplikasyon o sumama sa paglilibot na may kasamang paradahan."
+      },
+      {
+        "h": "Babaan malapit sa pasukan",
+        "body": "May nakalaang babaan at paradahan malapit sa pasukan. Nakatutulong ito sa matatanda, sa mga pamilyang may sanggol at sa mga bisitang hirap maglakad nang malayo."
+      }
+    ],
+    "faq": [
+      {
+        "q": "May paradahan ba sa Wright Park?",
+        "a": "Oo. May limitadong paradahan malapit sa pasukan. Mabilis itong mapuno tuwing Sabado, Linggo at pista opisyal. Kapag puno, ituturo ng mga kawani ng lungsod ang karagdagang paradahan."
+      },
+      {
+        "q": "Magkano ang singil sa paradahan?",
+        "a": "Karaniwang may itinakdang singil na nakapaskil sa paradahan. Maaaring magbago ang halaga, kaya itanong sa bantay bago magparada."
+      },
+      {
+        "q": "Saan ako maaaring magparada kapag puno na?",
+        "a": "Karaniwang itinuturo ng mga kawani ng lungsod ang mga bakuran ng pampublikong paaralan, lote ng barangay o paradahan ng pamilihan na malapit sa parke."
+      },
+      {
+        "q": "Maaari ba akong bumaba mismo sa pasukan?",
+        "a": "Oo. May nakalaang babaan malapit sa pasukan, na maginhawa para sa matatanda, pamilya at mga bisitang hirap maglakad nang malayo."
+      },
+      {
+        "q": "May bantay ba sa paradahan?",
+        "a": "Karaniwang may bantay ang mga pinangangasiwaang paradahan, pati ang mga karagdagang paradahan. Dalhin sa iyo ang mahahalagang gamit bago umalis sa sasakyan."
+      }
+    ],
+    "updated": "Oktubre 2026"
+  },
+  "horsebackRiding": {
+    "eyebrow": "Mga maaaring gawin",
+    "title": "Pagsakay sa Kabayo sa Wright Park",
+    "subtitle": "Gabay sa pagsakay sa kabayo o maliit na kabayo sa lilim ng mga pino sa Wright Park.",
+    "intro": "Matagal nang kilala ang Wright Park sa pagsakay sa kabayo. Ang mga lokal na may-ari ng kabayo ang nagpapasakay sa maaliwalas na daanang nalililiman ng mga pino. Maaari kang pumili ng maikling ikot na may umaakay o mas mahabang ruta. Alamin kung paano makipagkasundo sa tagapag-akay at kung ano ang dapat ihanda bago sumakay.",
+    "keyFacts": [
+      {
+        "label": "Kailan may pagsakay",
+        "value": "Araw-araw kapag maganda ang panahon",
+        "note": "Kadalasang maraming nagpapasakay sa umaga at hapon."
+      },
+      {
+        "label": "Karanasan sa pagsakay",
+        "value": "Para sa baguhan at sanay nang sumakay",
+        "note": "May umaakay sa mga bata at baguhan."
+      },
+      {
+        "label": "Pagpapalista",
+        "value": "Magpalista sa mismong lugar",
+        "note": "Maaaring pumila kapag matao."
+      },
+      {
+        "label": "Pagbabayad",
+        "value": "Karaniwang salapi ang gamit",
+        "note": "Itanong muna ang kabuuang halaga."
+      },
+      {
+        "label": "Tagal",
+        "value": "Maikling pagsakay o mas mahabang ikot",
+        "note": "Pagkasunduan ang tagal bago sumakay."
+      }
+    ],
+    "sections": [
+      {
+        "h": "Daanan ng mga kabayo",
+        "body": "Dumaraan ang mga kabayo sa may lilim na landas sa tabi ng Luneta ng mga Pino. Ang mga hanay ng pinong Benguet, ang malamig na hangin at ang tahimik na tubig ang dahilan kung bakit paboritong kunan ng litrato ang pagsakay dito."
+      },
+      {
+        "h": "Ano ang aasahan sa pagsakay",
+        "body": "Maaaring umupa ng kabayo para sa isang ikot. Karaniwang inaakay ng tagapag-alaga ang kabayo para sa mga bata at baguhan. Pumili ng maikling ikot sa paligid o ng mas mahabang ruta, at pagkasunduan ang daraanan at tagal bago magsimula."
+      },
+      {
+        "h": "Singil at pagbabayad",
+        "body": "Ang mga lokal na nagpapasakay ang nagtatakda ng singil. Hiwalay dito ang bayad sa paradahan. Bago sumakay, itanong ang kabuuang halaga, tagal at kung kasama ang bayad sa tagapag-akay. Karaniwang salapi ang gamit kaya maghanda ng maliliit na perang papel."
+      },
+      {
+        "h": "Mga paalala sa pagsakay",
+        "body": "Magsuot ng sapatos na sarado ang dulo at magsuot ng dyaket dahil malamig ang hangin. Sundin ang tagubilin ng tagapag-akay at dumistansya sa ibang kabayo. Dapat may umaakay sa mga batang sasakay. Ipaturo ang ruta at mga hakbang sa kaligtasan bago sumakay kung kailangan mo ng paliwanag."
+      },
+      {
+        "h": "Para sa bata at baguhan",
+        "body": "Patok sa mga bata ang pagsakay sa maliit na kabayo. Sanay ang mga tagapag-akay sa mga unang beses sumakay. Sabihin kung may kinakabahan o napakabatang kasama para makapili sila ng mahinahong kabayo at mas maikli at banayad na ruta."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Maaari bang sumakay ng kabayo sa Wright Park?",
+        "a": "Oo. Matagal nang nagpapasakay ng kabayo ang mga lokal na may-ari sa daanang nalililiman ng mga pino."
+      },
+      {
+        "q": "Magkano ang pagsakay sa kabayo?",
+        "a": "Ang lokal na nagpapatakbo ng pagsakay ang nagtatakda ng singil. Hiwalay ang bayad sa paradahan. Itanong muna ang kabuuang halaga, tagal ng pagsakay at kung kasama ang tagapag-akay."
+      },
+      {
+        "q": "Kailangan bang magpalista nang maaga?",
+        "a": "Karaniwang sa lugar mismo nagpapalista. Dumating nang maaga kung Sabado, Linggo o pista opisyal dahil maaaring mahaba ang pila."
+      },
+      {
+        "q": "Paano makasasakay ang mga bata?",
+        "a": "Karaniwang may umaakay sa kabayo ng bata. Sabihin sa tagapag-akay kung kinakabahan o napakabata ng sasakay para makapili siya ng mahinahong kabayo at mas maikling ruta."
+      },
+      {
+        "q": "Ano ang dapat isuot?",
+        "a": "Magsuot ng sapatos na sarado ang dulo at manipis na dyaket para sa malamig na hangin. Sundin ang tagubilin ng tagapag-akay at dumistansya sa ibang kabayo."
+      }
+    ],
+    "updated": "Oktubre 2026"
+  },
+  "howToGetThere": {
+    "eyebrow": "Pagpunta rito",
+    "title": "Paano Pumunta sa Wright Park sa Baguio",
+    "subtitle": "Mga direksiyon papuntang Wright Park mula sa sentro ng Baguio, Mines View, The Mansion at mga lugar sa kapatagan.",
+    "intro": "Matatagpuan ang Wright Park sa may Leonard Wood Road at Romulo Drive, sa tapat ng pangunahing tarangkahan ng The Mansion. Ilang kilometro lamang ito mula sa Session Road at Burnham Park, kaya madaling isama sa paglibot sa Baguio. Narito ang mga daan papunta rito sakay ng dyip, taksi o bus mula sa mas malayong lugar.",
+    "keyFacts": [
+      {
+        "label": "Mula sa Session Road",
+        "value": "Mga 2–3 km patungong Wright Park",
+        "note": "Mga 10–15 minuto sa taksi o dyip kung maluwag ang daan."
+      },
+      {
+        "label": "Mula sa The Mansion",
+        "value": "Nasa mismong kabila ng kalsada",
+        "note": "Mga 2–3 minutong lakad."
+      },
+      {
+        "label": "Sakay ng dyip",
+        "value": "Mga rutang dumaraan sa Leonard Wood Road",
+        "note": "Sabihin sa drayber na sa Wright Park ka bababa."
+      },
+      {
+        "label": "Sakay ng taksi o pribadong sasakyan",
+        "value": "Maaaring bumaba sa pasukan",
+        "note": "Sabihing Wright Park sa tapat ng The Mansion."
+      },
+      {
+        "label": "Mula sa Maynila",
+        "value": "Daan sa TPLEX patungong Baguio",
+        "note": "Mula sa terminal, sumakay ng taksi o lokal na sasakyang pampubliko."
+      }
+    ],
+    "sections": [
+      {
+        "h": "Mula sa sentro ng Baguio",
+        "body": "Mga 2–3 km ang Wright Park mula sa Session Road. Tinatayang 10–15 minuto ang biyahe sa taksi o sasakyang ipinatawag sa aplikasyon kung maluwag ang trapiko. May mga dyip ding dumaraan sa Leonard Wood Road. Sabihin sa drayber na sa Wright Park ka bababa, sa tapat ng The Mansion."
+      },
+      {
+        "h": "Sakay ng pampublikong dyip",
+        "body": "May ilang ruta ng dyip na dumaraan sa Leonard Wood Road. Sumakay sa dyip mula sa sentro ng Baguio na patungo roon at sabihin sa drayber na sa Wright Park ka bababa. Maikling lakad mula sa babaan ang pasukan sa tapat ng The Mansion."
+      },
+      {
+        "h": "Sakay ng taksi o sasakyang ipinatawag sa aplikasyon",
+        "body": "Maaaring magpababa sa pasukan sa Romulo Drive. Sabihing sa Wright Park ka pupunta at banggitin ang The Mansion, ang tirahan ng Pangulo tuwing tag-init, bilang palatandaan sa kabila ng kalsada."
+      },
+      {
+        "h": "Mula sa Maynila o sa kapatagan",
+        "body": "Karaniwang bumibiyahe ang mga bisita sakay ng bus sa Tarlac–Pangasinan–La Union Expressway (TPLEX) papuntang Baguio. Mula sa terminal, maikli na lamang ang sakay sa taksi o dyip patungong Wright Park. Ipatakbo ang metro ng taksi o linawin ang singil bago magbiyahe."
+      },
+      {
+        "h": "Mula sa The Mansion at Mines View",
+        "body": "Nasa kabila ng daan ang Wright Park mula sa The Mansion, mga 2–3 minutong lakad. Mula naman sa Mines View Park, maikli ang biyahe sa taksi o dyip sa parehong gulod. Kayang pagsamahin ang tatlong lugar sa isang umaga."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Paano ako makapupunta sa Wright Park mula sa Session Road?",
+        "a": "Mga 2–3 km ang layo. Sumakay ng taksi, sasakyang ipinatawag sa aplikasyon o dyip na dumaraan sa Leonard Wood Road. Sabihin na bababa ka sa Wright Park sa tapat ng The Mansion."
+      },
+      {
+        "q": "Malalakad ba ang Wright Park mula sa The Mansion?",
+        "a": "Oo. Katapat ng The Mansion ang pasukan ng parke, mga 2–3 minutong lakad patawid."
+      },
+      {
+        "q": "May pampublikong sasakyang dumaraan sa Wright Park?",
+        "a": "Oo. May mga dyip na dumaraan sa Leonard Wood Road. Sabihin sa drayber na ibaba ka sa Wright Park. Makapagbababa rin sa pasukan ang taksi at sasakyang ipinatawag sa aplikasyon."
+      },
+      {
+        "q": "Gaano kalayo ang Wright Park mula sa Mines View Park?",
+        "a": "Maikling sakay ito sa taksi o dyip sa parehong gulod. Madalas pagsamahin ng mga bisita ang Mines View, Wright Park at The Mansion sa isang umaga."
+      },
+      {
+        "q": "Anong palatandaan ang sasabihin ko sa drayber?",
+        "a": "Sabihin ang Wright Park sa tapat ng pangunahing tarangkahan ng The Mansion, sa may Romulo Drive at Leonard Wood Road."
+      }
+    ],
+    "updated": "Oktubre 2026"
+  },
+  "nearbyAttractions": {
+    "eyebrow": "Mga kalapit na lugar",
+    "title": "Mga Pasyalan Malapit sa Wright Park, Baguio",
+    "subtitle": "Mga pasyalan sa Baguio na malalakad o mararating sa maikling sakay mula sa Wright Park.",
+    "intro": "Magandang panimula ang Wright Park para sa kalahating araw na pamamasyal. Nasa kabila lamang ng kalsada ang The Mansion. Malapit din ang ilang hardin, tanawan at pook na may kasaysayan, kaya madaling pagsamahin ang mga ito sa iisang lakad.",
+    "keyFacts": [
+      {
+        "label": "The Mansion",
+        "value": "Nasa kabila ng kalsada",
+        "note": "Tirahan ng Pangulo tuwing tag-init."
+      },
+      {
+        "label": "Baguio Botanical Garden",
+        "value": "Mga 10–15 minutong lakad",
+        "note": "Mga halamang likas sa lugar at mga landas sa ilalim ng pino."
+      },
+      {
+        "label": "Mines View Park",
+        "value": "Maikling sakay sa gulod",
+        "note": "Tanawan at hanay ng mga tindahan ng pasalubong."
+      },
+      {
+        "label": "Teachers’ Camp",
+        "value": "Kalapit na pook na may kasaysayan",
+        "note": "Makasaysayang lugar ng pagsasanay ng mga guro."
+      },
+      {
+        "label": "Bell Church",
+        "value": "Maikling sakay",
+        "note": "Templong Taoista at mga hardin."
+      }
+    ],
+    "sections": [
+      {
+        "h": "The Mansion",
+        "body": "Nasa kabila ng daan ang opisyal na tirahan ng Pangulo ng Pilipinas tuwing tag-init. Makikita mula sa labas ang magarang tarangkahan at mga hardin. Ito ang pinakamalapit na palatandaan at magandang unang hintuan."
+      },
+      {
+        "h": "Baguio Botanical Garden",
+        "body": "Mga 10–15 minutong lakad mula sa Wright Park ang hardin. May mga halamang likas sa lugar at halamang ornamental sa mga landas na nalililiman ng mga pino. Tahimik itong kasunod ng paglalakad sa Luneta ng mga Pino at angkop sa mga pamilyang may bata."
+      },
+      {
+        "h": "Mines View Park",
+        "body": "Maikling sakay sa taksi o dyip sa parehong gulod ang Mines View Park. Kilala ito sa malawak na tanawin ng lambak at hanay ng mga tindahan ng souvenir at produktong lokal. Madaling isunod sa Wright Park at The Mansion."
+      },
+      {
+        "h": "Teachers’ Camp at Bell Church",
+        "body": "Maikling sakay mula sa Wright Park ang makasaysayang lugar ng pagsasanay na Teachers’ Camp at ang Bell Church, isang templong Taoista na may mga hardin. Magkaiba ang karanasang iniaalok ng dalawang lugar sa isang lakad sa Baguio."
+      },
+      {
+        "h": "Good Shepherd at mga pasalubong",
+        "body": "Kilala sa mga produktong strawberry at ube ang tindahan ng kumbento ng Good Shepherd. Maaari itong lakarin nang mga 15–20 minuto o puntahan sa maikling sakay ng dyip. Magandang bumili roon ng pasalubong pagkagaling sa parke."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Ano ang mga pasyalan malapit sa Wright Park?",
+        "a": "Nasa kabila ng kalsada ang The Mansion. Mga 10–15 minutong lakad ang Baguio Botanical Garden. Malapit din ang Mines View Park, Teachers’ Camp, Bell Church at tindahan ng Good Shepherd."
+      },
+      {
+        "q": "Malalakad ba ang The Mansion mula sa Wright Park?",
+        "a": "Oo. Nasa kabila lamang ng kalsada ang pangunahing tarangkahan ng The Mansion, mga 2–3 minutong lakad."
+      },
+      {
+        "q": "Gaano kalayo ang Mines View Park mula sa Wright Park?",
+        "a": "Maikling sakay ng taksi o dyip sa parehong gulod. Madalas pagsamahin sa isang umaga ang The Mansion, Wright Park at Mines View Park."
+      },
+      {
+        "q": "Sulit bang puntahan ang Baguio Botanical Garden?",
+        "a": "Oo, lalo na kung gusto mo ng mga hardin at tahimik na landas sa ilalim ng pino. Mga 10–15 minutong lakad ito mula sa Wright Park at may mga halamang likas sa lugar."
+      },
+      {
+        "q": "Ano ang mabibiling pasalubong sa paligid?",
+        "a": "Kilala ang tindahan ng Good Shepherd malapit sa Mines View sa mga pagkaing strawberry at ube. Marami ring tindahan ng pasalubong sa Mines View."
+      }
+    ],
+    "updated": "Oktubre 2026"
+  }
+}

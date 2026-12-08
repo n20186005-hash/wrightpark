@@ -1,5 +1,6 @@
 import tl from './tl.json';
 import en from './en.json';
+import topicsTl from '../data/topics-tl.json';
 import { siteConfig } from '../config';
 
 export const defaultLang = 'en';
@@ -10,7 +11,7 @@ export const languages: Record<string, string> = {
   en: 'English',
 };
 
-export const ui: Record<string, any> = { tl, en };
+export const ui: Record<string, any> = { tl: { ...tl, topics: topicsTl }, en };
 
 export function getLangFromUrl(url: URL): string {
   const seg = url.pathname.split('/').filter(Boolean);

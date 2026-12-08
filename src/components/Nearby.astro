@@ -1,11 +1,13 @@
 ---
 import Icon from './Icon.astro';
+import { labels, nearbyPath, type Locale } from '../lib/nearby';
 
 interface Props {
   lang: string;
   messages: any;
 }
-const { messages } = Astro.props;
+const { messages, lang } = Astro.props;
+const locale = lang as Locale;
 const near = messages.nearby;
 const spots = near.spots ?? [];
 const route = near.route;
@@ -34,6 +36,8 @@ const steps = route?.steps ?? [];
         ))
       }
     </div>
+
+    <a href={nearbyPath(locale)} class="mt-5 inline-block font-semibold text-green-deep underline underline-offset-4">{labels[locale].directory}</a>
 
     <div class="mt-10 rounded-2xl border border-gold/30 bg-sand/60 p-6">
       <div class="flex items-center gap-2 text-green-deep">

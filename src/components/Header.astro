@@ -6,8 +6,10 @@ import { languagesList, languages } from '../i18n/ui';
 interface Props {
   lang: string;
   messages: any;
+  pageMap?: string;
+  languagePath?: string;
 }
-const { lang, messages } = Astro.props;
+const { lang, messages, pageMap = mapsUrl, languagePath = '' } = Astro.props;
 
 const nav = [
   { id: 'intro', label: messages.header.intro },
@@ -71,7 +73,7 @@ const navPrimary = nav.filter((item) => primaryIds.includes(item.id));
 
     <div class="flex items-center gap-2">
       <a
-        href={mapsUrl}
+        href={pageMap}
         target="_blank"
         rel="noopener"
         class="hidden items-center gap-1 rounded-full bg-green-deep px-4 py-2 text-sm font-medium text-white transition hover:bg-green md:inline-flex"
@@ -84,7 +86,8 @@ const navPrimary = nav.filter((item) => primaryIds.includes(item.id));
       <select
         id="lang-switch"
         aria-label={messages.header.selectLanguage}
-        onchange="window.location.href='/' + this.value"
+        data-language-path={languagePath}
+        onchange="window.location.href='/' + this.value + this.dataset.languagePath"
         class="rounded-full border border-gold/40 bg-white px-3 py-2 text-sm font-medium text-charcoal"
       >
         {
@@ -120,7 +123,7 @@ const navPrimary = nav.filter((item) => primaryIds.includes(item.id));
         ))
       }
       <a
-        href={mapsUrl}
+        href={pageMap}
         target="_blank"
         rel="noopener"
         class="mt-2 inline-flex items-center gap-1 rounded-full bg-green-deep px-4 py-2 text-sm font-medium text-white"

@@ -1,0 +1,127 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { siteConfig } from '../../../config';
+import { ui } from '../../../i18n/ui';
+import { labels, nearbyAlternates, nearbyPath, neighborhoods, placeMap, places, type Locale } from '../../../lib/nearby';
+
+export function getStaticPaths() {
+  return ['tl', 'en'].flatMap((lang) =>
+    places.map((place) => ({ params: { lang, slug: place.slug }, props: { place } })),
+  );
+}
+
+const { place } = Astro.props;
+const lang = Astro.params.lang as Locale;
+const t = labels[lang];
+const copy = place[lang];
+const map = placeMap(place);
+const alternates = nearbyAlternates(place.slug);
+const url = alternates[lang];
+const image = place.image ? new URL(place.image, siteConfig.baseUrl).href : undefined;
+const related = neighborhoods.find(({ group }) => group.includes(place))?.group
+  .filter((candidate) => candidate.slug !== place.slug).slice(0, 4) ?? [];
+const facts = [
+  [t.location, place.location],
+  [t.operator, place.operator],
+  [t.hours, place.hours?.[lang]],
+  [t.fee, place.fee?.[lang]],
+].filter(([, value]) => value);
+const faq = [
+  { q: t.write, a: copy.transport },
+  { q: t.see, a: copy.highlight },
+  { q: t.bring, a: copy.tip },
+  { q: t.take, a: copy.photo },
+  { q: t.combine, a: copy.next },
+];
+const schema = [
+  {
+    '@type': 'TouristAttraction',
+    '@id': `${url}#place`,
+    name: place.name,
+    description: copy.intro,
+    url,
+    address: place.location,
+    image,
+    hasMap: map,
+  },
+  {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Wright Park', item: `${siteConfig.baseUrl}/${lang}/` },
+      { '@type': 'ListItem', position: 2, name: t.directory, item: nearbyAlternates()[lang] },
+      { '@type': 'ListItem', position: 3, name: place.name, item: url },
+    ],
+  },
+];
+---
+
+<BaseLayout lang={lang} messages={ui[lang]} path={`nearby/${place.slug}`} switchPath
+  pageTitle={`${place.name} | Wright Park`} pageMeta={{ description: copy.intro, image, imageAlt: place.name }}
+  alternates={alternates} pageSchema={schema} pageMap={map} faqItems={faq}>
+  <article class="bg-cream">
+    <div class="mx-auto max-w-3xl px-4 py-12 md:py-16">
+      <nav class="text-sm text-charcoal/70">
+        <a class="underline" href={`/${lang}/`}>Wright Park</a>
+        <span class="px-2">/</span>
+        <a class="underline" href={nearbyPath(lang)}>{t.directory}</a>
+      </nav>
+      <h1 class="mt-6 font-serif text-3xl font-bold text-green-deep md:text-4xl">{place.name}</h1>
+      <p class="mt-3 text-lg text-charcoal/75">{place.location}</p>
+      <p class="mt-4 leading-relaxed text-charcoal/80">{copy.intro}</p>
+      {image && (
+        <figure class="mt-6">
+          <img class="max-h-[32rem] w-full rounded-2xl object-contain" src={place.image} alt={place.name} decoding="async" fetchpriority="high" />
+          {place.imageSource && <figcaption class="mt-2 text-xs text-charcoal/70"><a class="underline" href={place.imageSource}>{place.imageCredit ?? t.photographer}</a></figcaption>}
+        </figure>
+      )}
+      <section class="glass-card mt-8 rounded-2xl p-5">
+        <h2 class="font-serif text-xl font-semibold text-green-deep">{t.facts}</h2>
+        <dl class="mt-4 divide-y divide-charcoal/10">
+          {facts.map(([label, value]) => (
+            <div class="grid gap-1 py-3 sm:grid-cols-3">
+              <dt class="font-medium text-charcoal">{label}</dt>
+              <dd class="text-charcoal/80 sm:col-span-2">{value}</dd>
+            </div>
+          ))}
+        </dl>
+        <a class="mt-3 inline-block text-green-deep underline" href={place.source}>{t.source}</a>
+      </section>
+      <div class="mt-8 space-y-8">
+        {[[t.highlights, copy.highlight], [t.transport, copy.transport], [t.tips, copy.tip], [t.photo, copy.photo]].map(([heading, body]) => (
+          <section><h2 class="font-serif text-xl font-semibold text-green-deep">{heading}</h2><p class="mt-2 leading-relaxed text-charcoal/80">{body}</p></section>
+        ))}
+        <section>
+          <h2 class="font-serif text-xl font-semibold text-green-deep">{t.itinerary}</h2>
+          <ol class="mt-3 list-decimal space-y-2 pl-5 text-charcoal/80">
+            <li>{copy.highlight}</li><li>{copy.photo}</li><li>{copy.next}</li>
+          </ol>
+        </section>
+        <section>
+          <h2 class="font-serif text-xl font-semibold text-green-deep">{t.reviews}</h2>
+          {place.rating && <p class="mt-2">{place.rating.value}/5 · {place.rating.count.toLocaleString(lang)} · <a class="underline" href={place.rating.source ?? map}>{place.rating.sourceName ?? 'Google Maps'}</a> · {t.reviewed} <time datetime={place.rating.date}>{place.rating.date}</time></p>}
+          <a class="mt-2 inline-block text-green-deep underline" href={place.rating?.url ?? map}>{t.googleReviews}</a>
+        </section>
+        <section>
+          <h2 class="font-serif text-xl font-semibold text-green-deep">{t.location}</h2>
+          <p class="mt-2 text-charcoal/80">{place.location}</p>
+          <a class="mt-3 inline-flex rounded-full bg-green-deep px-4 py-2 font-semibold text-white" href={map}>{t.map}</a>
+        </section>
+        <section>
+          <h2 class="font-serif text-xl font-semibold text-green-deep">{t.faq}</h2>
+          {faq.map(({ q, a }) => (
+            <details class="mt-3 rounded-xl border border-charcoal/10 bg-white/60 p-4">
+              <summary class="cursor-pointer font-semibold">{q}</summary><p class="mt-2 text-charcoal/80">{a}</p>
+            </details>
+          ))}
+        </section>
+        <section>
+          <h2 class="font-serif text-xl font-semibold text-green-deep">{t.nearby}</h2>
+          <ul class="mt-3 grid gap-2 sm:grid-cols-2">
+            {related.map((candidate) => <li><a class="text-green-deep underline" href={nearbyPath(lang, candidate.slug)}>{candidate.name}</a></li>)}
+          </ul>
+          <a class="mt-4 inline-block font-semibold text-green-deep underline" href={nearbyPath(lang)}>{t.directory}</a>
+        </section>
+      </div>
+    </div>
+  </article>
+</BaseLayout>

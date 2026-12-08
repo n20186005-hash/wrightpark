@@ -14,6 +14,10 @@ interface Props {
   noindex?: boolean;
   /** Optional document title override (e.g. legal page titles distinct from home). */
   pageTitle?: string;
+  pageMeta?: { description: string; image?: string; imageAlt?: string };
+  pageMap?: string;
+  pageSchema?: Record<string, unknown>[];
+  switchPath?: boolean;
   /** Optional FAQ items to use for the FAQPage JSON-LD instead of messages.faq. */
   faqItems?: { q: string; a: string }[];
   /** Optional full hreflang alternate set (used by English-only topic pages). */
@@ -25,38 +29,43 @@ const {
   path = '',
   noindex = false,
   pageTitle,
+  pageMeta,
+  pageMap,
+  pageSchema,
+  switchPath,
   faqItems: faqOverride,
   alternates: alternatesOverride,
 } = Astro.props;
 
 const title = pageTitle ?? messages.meta?.title ?? siteConfig.name;
-const description = messages.meta?.description ?? '';
-const ogTitle = messages.meta?.ogTitle ?? title;
-const ogDescription = messages.meta?.ogDescription ?? description;
+const description = pageMeta?.description ?? messages.meta?.description ?? '';
+const ogTitle = pageMeta ? title : messages.meta?.ogTitle ?? title;
+const ogDescription = pageMeta ? description : messages.meta?.ogDescription ?? description;
 const heroImage = `${siteConfig.baseUrl}/gallery/wright-park-pool-of-pines-daybreak-1.jpg`;
-const image = heroImage;
+const image = pageMeta ? pageMeta.image : heroImage;
 const images = [
   `${siteConfig.baseUrl}/gallery/wright-park-pool-of-pines-daybreak-1.jpg`,
   `${siteConfig.baseUrl}/gallery/wright-park-pine-forest-morning-mist-2.jpg`,
   `${siteConfig.baseUrl}/gallery/wright-park-pool-of-pines-golden-hour-7.jpg`,
   `${siteConfig.baseUrl}/gallery/wright-park-baguio-city-aerial-pines-12.jpg`,
 ];
-const imageAlt = lang === 'tl'
+const imageAlt = pageMeta?.imageAlt ?? (lang === 'tl'
   ? 'Wright Park (Luneta ng mga Pino) - Pangunahing tanawin sa Lungsod ng Baguio, Pilipinas'
-  : 'Wright Park (Pool of Pines) - Main view in Baguio City, Philippines';
-const fullName = attraction.name[lang] ?? attraction.name.en;
-const shortName = attraction.shortName[lang] ?? attraction.shortName.en;
-const cityName = attraction.city[lang] ?? attraction.city.en;
-const regionName = attraction.region[lang] ?? attraction.region.en;
-const countryName = attraction.country[lang] ?? attraction.country.en;
+  : 'Wright Park (Pool of Pines) - Main view in Baguio City, Philippines');
+const locale = lang === 'tl' ? 'tl' : 'en';
+const fullName = attraction.name[locale];
+const shortName = attraction.shortName[locale];
+const cityName = attraction.city[locale];
+const regionName = attraction.region[locale];
+const countryName = attraction.country[locale];
 const postalCode = attraction.postalCode;
 const entityId = `${siteConfig.baseUrl}/#attraction`;
 
 const basePath = path ? '/' + path.replace(/^\/+|\/+$/g, '') : '';
-const canonical = `${siteConfig.baseUrl}/${lang}${basePath}`;
-const url = `${siteConfig.baseUrl}/${lang}${basePath}`;
+const canonical = alternatesOverride?.[lang] ?? `${siteConfig.baseUrl}/${lang}${basePath}`;
+const url = canonical;
 const alternates = alternatesOverride ?? buildAlternates(path);
-const announceLocales = alternatesOverride ? [lang] : languagesList;
+const announceLocales = languagesList.filter((locale) => locale in alternates);
 const htmlLang = htmlLangAttr(lang);
 
 const siteNameFallback = siteConfig.name;
@@ -71,7 +80,10 @@ const isHome = path === '' || path === '/';
 
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@graph': [
+  '@graph': pageSchema ? [
+    ...pageSchema,
+    ...(faqItems.length ? [{ '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faqItems }] : []),
+  ] : [
     {
       '@type': ['TouristAttraction', 'Place'],
       '@id': entityId,
@@ -83,7 +95,7 @@ const jsonLd = {
       isAccessibleForFree: attraction.isAccessibleForFree,
       address: {
         '@type': 'PostalAddress',
-        streetAddress: attraction.streetAddress[lang] ?? attraction.streetAddress.en,
+        streetAddress: attraction.streetAddress[locale],
         addressLocality: cityName,
         addressRegion: regionName,
         postalCode,
@@ -176,24 +188,24 @@ const gaConfigSnippet = `
     <meta property="og:title" content={ogTitle} />
     <meta property="og:description" content={ogDescription} />
     <meta property="og:url" content={url} />
-    <meta property="og:image" content={image} />
-    <meta property="og:image:alt" content={imageAlt} />
+    {image && <meta property="og:image" content={image} />}
+    {image && <meta property="og:image:alt" content={imageAlt} />}
     <meta property="og:locale" content={ogLocale[lang] ?? lang} />
     {
       announceLocales
         .filter((l) => l !== lang)
         .map((l) => <meta property="og:locale:alternate" content={ogLocale[l] ?? l} />)
     }
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content={image ? "summary_large_image" : "summary"} />
     <meta name="twitter:title" content={ogTitle} />
     <meta name="twitter:description" content={ogDescription} />
-    <meta name="twitter:image" content={image} />
-    <meta name="twitter:image:alt" content={imageAlt} />
+    {image && <meta name="twitter:image" content={image} />}
+    {image && <meta name="twitter:image:alt" content={imageAlt} />}
 
     <script is:inline async src={gaScriptSrc}></script>
     <script is:inline set:html={gaConfigSnippet}></script>
 
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
     <script is:inline>
       if ('serviceWorker' in navigator) {
@@ -207,7 +219,7 @@ const gaConfigSnippet = `
   </head>
   <body>
     <a href="#main" class="skip-link">{messages.header?.skipToContent}</a>
-    <Header lang={lang} messages={messages} />
+    <Header lang={lang} messages={messages} pageMap={pageMap} languagePath={switchPath ? basePath + '/' : undefined} />
     <main id="main">
       <slot />
     </main>
