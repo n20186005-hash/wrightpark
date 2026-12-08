@@ -58,7 +58,7 @@ const navPrimary = nav.filter((item) => primaryIds.includes(item.id));
       <span>{messages.header.siteName}</span>
     </a>
 
-    <nav aria-label="Primary" class="hidden items-center gap-1 xl:flex">
+    <nav aria-label={lang === 'tl' ? 'Pangunahing nabigasyon' : 'Primary navigation'} class="hidden items-center gap-1 xl:flex">
       {
         navPrimary.map((item) => (
           <a
@@ -100,7 +100,7 @@ const navPrimary = nav.filter((item) => primaryIds.includes(item.id));
       <button
         id="menu-toggle"
         type="button"
-        aria-label="Menu"
+        aria-label={lang === 'tl' ? 'Buksan ang menu' : 'Open menu'}
         aria-expanded="false"
         aria-controls="mobile-menu"
         class="rounded-md p-2 text-green-deep xl:hidden"
@@ -111,7 +111,7 @@ const navPrimary = nav.filter((item) => primaryIds.includes(item.id));
   </div>
 
   <div id="mobile-menu" class="hidden border-t border-gold/20 bg-cream xl:hidden">
-    <nav aria-label="Mobile" class="mx-auto flex max-w-6xl flex-col px-4 py-3">
+    <nav aria-label={lang === 'tl' ? 'Nabigasyon sa telepono' : 'Mobile navigation'} class="mx-auto flex max-w-6xl flex-col px-4 py-3">
       {
         nav.map((item) => (
           <a

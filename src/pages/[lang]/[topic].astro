@@ -34,7 +34,7 @@ const pageMeta = {
   imageAlt: 'Wright Park',
 };
 const faqItems = (topic?.faq ?? []).map((it: any) => ({ q: it.q, a: it.a }));
-const pageTitle = `${topic?.title} — Wright Park Guide`;
+const pageTitle = `${topic?.title} — ${messages.header.siteName}`;
 ---
 
 <BaseLayout

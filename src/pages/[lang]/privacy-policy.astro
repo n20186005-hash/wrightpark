@@ -12,9 +12,9 @@ export function getStaticPaths() {
 
 const { lang } = Astro.props;
 const messages = ui[lang];
-const legalTitle = `${messages.legal.privacy.title} — Wright Park Guide`;
+const legalTitle = `${messages.legal.privacy.title} — ${messages.header.siteName}`;
 ---
 
-<BaseLayout lang={lang} messages={messages} path="privacy-policy" noindex pageTitle={legalTitle}>
+<BaseLayout lang={lang} messages={messages} path="privacy-policy" noindex switchPath pageTitle={legalTitle}>
   <LegalPage lang={lang} messages={messages} kind="privacy" />
 </BaseLayout>

@@ -50,6 +50,13 @@
     "ctaMaps": "Tingnan sa mapa",
     "ctaExplore": "Planuhin ang iyong bisita"
   },
+  "topicLinks": [
+    { "slug": "opening-hours", "label": "Oras ng pagbubukas", "desc": "Alamin kung kailan bukas ang Wright Park at kung anong oras magandang bumisita." },
+    { "slug": "parking", "label": "Paradahan", "desc": "Mga paradahan at payo para sa mga araw na maraming bisita." },
+    { "slug": "horseback-riding", "label": "Pagsakay sa kabayo", "desc": "Gabay sa pagsakay sa kabayo o maliit na kabayo sa landas na napapaligiran ng mga pino." },
+    { "slug": "how-to-get-there", "label": "Paano pumunta", "desc": "Mga direksiyon mula sa sentro ng Baguio at mula sa kapatagan." },
+    { "slug": "nearby-attractions", "label": "Mga kalapit na pasyalan", "desc": "Mga lugar na puwedeng isabay, gaya ng The Mansion, Botanical Garden at Mines View Park." }
+  ],
   "hero": {
     "localName": "Luneta ng mga Pino",
     "title": "Wright Park (Luneta ng mga Pino)",
