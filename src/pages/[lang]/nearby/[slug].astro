@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { siteConfig } from '../../../config';
+import { halfDayCopy, halfDayStops } from '../../../lib/half-day';
 import { ui } from '../../../i18n/ui';
 import { labels, nearbyAlternates, nearbyPath, neighborhoods, placeMap, places, type Locale } from '../../../lib/nearby';
 
@@ -119,6 +120,9 @@ const schema = [
           <ul class="mt-3 grid gap-2 sm:grid-cols-2">
             {related.map((candidate) => <li><a class="text-green-deep underline" href={nearbyPath(lang, candidate.slug)}>{candidate.name}</a></li>)}
           </ul>
+          {halfDayStops.some(({ slug }) => slug === place.slug) && (
+            <a class="mt-4 block font-semibold text-green-deep underline" href={nearbyPath(lang) + '#half-day'}>{halfDayCopy[lang].title}</a>
+          )}
           <a class="mt-4 inline-block font-semibold text-green-deep underline" href={nearbyPath(lang)}>{t.directory}</a>
         </section>
       </div>

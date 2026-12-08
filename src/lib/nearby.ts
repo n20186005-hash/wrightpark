@@ -16,6 +16,7 @@ interface Place {
   name: string;
   location: string;
   mapQuery: string;
+  placeId?: string;
   source: string;
   operator?: string;
   hours?: Record<Locale, string>;
@@ -41,8 +42,8 @@ export const nearbyAlternates = (slug?: string) => ({
   en: siteConfig.baseUrl + nearbyPath('en', slug),
   xDefault: siteConfig.baseUrl + nearbyPath('tl', slug),
 });
-export const placeMap = ({ mapQuery }: Place) =>
-  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}`;
+export const placeMap = ({ mapQuery, placeId }: Place) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}${placeId ? `&query_place_id=${encodeURIComponent(placeId)}` : ''}`;
 
 export const labels = {
   en: {

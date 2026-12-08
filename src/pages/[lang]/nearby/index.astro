@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { halfDayCopy, halfDayStops } from '../../../lib/half-day';
 import { ui } from '../../../i18n/ui';
 import { labels, nearbyAlternates, nearbyPath, neighborhoods, type Locale } from '../../../lib/nearby';
 
@@ -9,6 +10,7 @@ export function getStaticPaths() {
 
 const lang = Astro.params.lang as Locale;
 const t = labels[lang];
+const route = halfDayCopy[lang];
 const alternates = nearbyAlternates();
 const itemList = {
   '@type': 'ItemList',
@@ -29,6 +31,18 @@ const itemList = {
     <a href={`/${lang}/#nearby`} class="text-sm text-green-deep underline">Wright Park</a>
     <h1 class="mt-4 font-serif text-3xl font-bold text-green-deep md:text-4xl">{t.directory}</h1>
     <p class="mt-3 max-w-2xl text-charcoal/75">{t.intro}</p>
+    <section id="half-day" class="glass-card scroll-mt-28 mt-8 rounded-2xl p-5 sm:p-7">
+      <h2 class="font-serif text-2xl font-semibold text-green-deep">{route.title}</h2>
+      <p class="mt-3 text-charcoal/75">{route.byline}</p>
+      <ol class="mt-4 list-decimal space-y-3 pl-5 text-charcoal/80">
+        {halfDayStops.map((stop, i) => (
+          <li>
+            <a class="font-semibold text-green-deep underline" href={stop.slug ? nearbyPath(lang, stop.slug) : `/${lang}/`}>{stop.name}</a>
+            <p class="mt-1">{route.notes[i]}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
     {neighborhoods.map(({ area, group }) => (
       <section class="mt-10">
         <h2 class="font-serif text-2xl font-semibold text-green-deep">{t.areas[area]}</h2>

@@ -97,7 +97,8 @@
     },
     "image": "/gallery/nearby/session-road.webp",
     "imageSource": "https://baguiotransient.net/guides/walking-distance-burnham-park-transient-baguio",
-    "imageCredit": "Baguio Transient"
+    "imageCredit": "Baguio Transient",
+    "placeId": "ChIJVXnY3EKhkTMRtk1WbiYlVpY"
   },
   {
     "slug": "diplomat-hotel",

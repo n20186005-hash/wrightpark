@@ -8,7 +8,7 @@
     "en": {
       "intro": "Walk the field lanes at Km 5 to see how La Trinidad growers raise strawberries on the valley floor. The entrance stalls also sell berries, so a visit works even when growers are resting their plots. Benguet State University owns the farmland and local growers tend the plots.",
       "highlight": "The farm walk crosses working growing areas. Ask a grower which rows are open for picking, whether a basket is provided and how the harvest will be weighed before you start.",
-      "transport": "Ask for the Strawberry Farm entrance on the La Trinidad main road at Km 5. A jeepney or taxi from central Baguio can drop you near the turn into the farm. Pass the produce stalls to reach the field lanes.",
+      "transport": "Ask for the Strawberry Farm entrance on the La Trinidad main road at Km 5. A jeepney or taxi from central Baguio can drop you near the turn into the farm. Pass the produce stalls to reach the field lanes. Use the signed Km 5 turnoff onto Strawberry Farm Road in Betag. Walk past the produce and souvenir stalls before entering the field lanes.",
       "tip": "Go early for cooler weather and leave the planting beds clear. Entry is free, while picking and produce purchases are charged separately.",
       "photo": "Frame the planted rows from the end of a lane for a view that shows how the terraces or field beds are laid out. Photograph growers only with their permission.",
       "next": "Stop at Bell Church and the Colors of StoBoSa on the way back toward Baguio. Both are near the city boundary, while the farm lies farther into the valley."
@@ -16,7 +16,7 @@
     "tl": {
       "intro": "Lakarin ang mga daanan sa bukid sa Km 5 para makita kung paano nagtatanim ng presa ang mga magsasaka sa lambak ng La Trinidad. May nagtitinda rin sa may pasukan, kaya may mabibili kahit nagpapahinga ang mga taniman. Pag-aari ng Benguet State University ang lupa at mga lokal na magsasaka ang nag-aalaga sa mga taniman.",
       "highlight": "Dinaraanan sa pagbisita ang mga bahaging aktibong sinasaka. Bago mamitas, itanong kung aling hanay ang bukas, kung may hihiraming basket, at kung paano titimbangin ang napitas.",
-      "transport": "Sabihin sa drayber na sa pasukan ng Strawberry Farm sa Km 5 ka bababa. Puwedeng sumakay ng dyip o taksi mula sa sentro ng Baguio. Lampasan ang mga tindahan ng ani papunta sa mga daanan sa bukid.",
+      "transport": "Sabihin sa drayber na sa pasukan ng Strawberry Farm sa Km 5 ka bababa. Puwedeng sumakay ng dyip o taksi mula sa sentro ng Baguio. Lampasan ang mga tindahan ng ani papunta sa mga daanan sa bukid. Sa Km 5 sa Betag, sundan ang karatula papasok sa Strawberry Farm Road. Lampasan ang mga tindahan ng ani at pasalubong bago pumasok sa mga daanan sa bukid.",
       "tip": "Pumunta nang maaga habang malamig pa at manatili sa daanan. Libre ang pagpasok. May hiwalay na bayad sa pamimitas at pagbili ng ani.",
       "photo": "Kunan ang magkakasunod na taniman mula sa dulo ng daanan para makita ang ayos ng mga hanay. Magpaalam muna bago kunan ang mga magsasaka.",
       "next": "Dumaan sa Bell Church at Colors of StoBoSa sa pagbalik sa Baguio. Kapwa malapit ang mga iyon sa hangganan ng lungsod, samantalang nasa mas loob ng lambak ang bukid."
@@ -27,7 +27,16 @@
     },
     "image": "/gallery/nearby/strawberry-farm.webp",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Strawberry_Farm_in_La_Trinidad,_Benguet.jpg",
-    "imageCredit": "Jubhel Claire Domingo / Wikimedia Commons (CC BY-SA 4.0)"
+    "imageCredit": "Jubhel Claire Domingo / Wikimedia Commons (CC BY-SA 4.0)",
+    "placeId": "ChIJCyMfBaWjkTMRPuhksgmvOUg",
+    "rating": {
+      "value": 4.3,
+      "count": 4105,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=La+Trinidad+Strawberry+Farm%2C+Km+5%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJCyMfBaWjkTMRPuhksgmvOUg",
+      "source": "https://wanderlog.com/place/details/211051/strawberry-farm-home-of-giant-strawberry-cake",
+      "sourceName": "Wanderlog · Google Maps"
+    }
   },
   {
     "slug": "bell-church",
@@ -38,7 +47,7 @@
     "en": {
       "intro": "Bell Church is a Chinese-Filipino place of worship just beyond central Baguio on the road to La Trinidad. A short uphill approach brings you to landscaped courtyards, painted arches and temple buildings.",
       "highlight": "Look for the dragons, bells and brightly painted rooflines as you move between the terraces. The courtyards can be appreciated without interrupting worship or entering a room reserved for devotees.",
-      "transport": "From Baguio, take a La Trinidad jeepney or taxi and ask for Bell Church Road in Balili. The temple access turns off the main highway. Use the temple entrance uphill instead of stopping at the roadside artwork viewpoint.",
+      "transport": "From Baguio, take a La Trinidad jeepney or taxi and ask for Bell Church Road in Balili. The temple access turns off the main highway. Use the temple entrance uphill instead of stopping at the roadside artwork viewpoint. At the La Trinidad welcome arch in Balili, look for the decorated arch marking Bell Church Road. Follow the short side road uphill to the temple gate.",
       "tip": "Keep your voice low, dress for a worship site and check posted photography rules before entering prayer areas. Allow time for slopes and steps.",
       "photo": "An outdoor arch makes a natural foreground for the raised temple roofs. Shoot from the edge of the open courtyard so people can enter.",
       "next": "See the Colors of StoBoSa from the public roadside viewing area after the temple, then continue farther into La Trinidad for the strawberry fields."
@@ -46,14 +55,23 @@
     "tl": {
       "intro": "Ang Bell Church ay isang sambahang Tsino-Pilipino sa daan mula Baguio papuntang La Trinidad. Mula sa paakyat na pasukan ay mararating ang mga bakuran, makukulay na arko at mga gusali ng templo.",
       "highlight": "Hanapin ang mga dragon, kampana at makukulay na bubong sa paglipat sa mga terasa. Mapagmamasdan ang mga bakuran nang hindi nakagagambala sa pagsamba o pumapasok sa silid na nakalaan sa mga deboto.",
-      "transport": "Mula Baguio, sumakay ng dyip na patungong La Trinidad o magtaksi. Sabihin na sa Bell Church Road sa Balili ka pupunta. Lumikong paakyat mula sa pangunahing kalsada papuntang templo. Hiwalay ang pasukan sa puwestong tanawan ng makukulay na bahay.",
+      "transport": "Mula Baguio, sumakay ng dyip na patungong La Trinidad o magtaksi. Sabihin na sa Bell Church Road sa Balili ka pupunta. Lumikong paakyat mula sa pangunahing kalsada papuntang templo. Hiwalay ang pasukan sa puwestong tanawan ng makukulay na bahay. Sa arko ng pagbati sa La Trinidad sa Balili, hanapin ang makulay na arkong palatandaan ng Bell Church Road. Sundan ang maikling paakyat na kalsada hanggang sa tarangkahan ng templo.",
       "tip": "Magsuot ng angkop sa sambahan, hinaan ang boses at basahin ang mga tuntunin sa pagkuha ng larawan bago pumasok sa mga lugar ng panalangin. Maglaan ng oras sa ahon at hagdan.",
       "photo": "Isama sa unahan ng kuha ang isang arko at sa likod ang mga bubong ng templo. Pumuwesto sa gilid ng bukas na bakuran para malayang makadaan ang mga taong papasok.",
       "next": "Pagkatapos sa templo, tingnan ang Colors of StoBoSa mula sa pampublikong tanawan sa tabi ng kalsada. Maaari ring magpatuloy sa mga taniman ng presa sa loob ng La Trinidad."
     },
     "image": "/gallery/nearby/bell-church.webp",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Bell_Church_Benguet.jpg",
-    "imageCredit": "jepoycamboy / Wikimedia Commons (CC BY-SA 2.0)"
+    "imageCredit": "jepoycamboy / Wikimedia Commons (CC BY-SA 2.0)",
+    "placeId": "ChIJo60Jv-ejkTMRxuo8z6gqlQk",
+    "rating": {
+      "value": 4.4,
+      "count": 2272,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=Bell+Church%2C+Bell+Church+Road%2C+Balili%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJo60Jv-ejkTMRxuo8z6gqlQk",
+      "source": "https://wanderlog.com/place/details/4565",
+      "sourceName": "Wanderlog · Google Maps"
+    }
   },
   {
     "slug": "valley-of-colors",
@@ -64,7 +82,7 @@
     "en": {
       "intro": "Colors of StoBoSa is a hillside artwork made with occupied homes in Balili. Its name joins Stonehill, Botiwtiw and Sadjap, the three communities behind the painted hillside.",
       "highlight": "The hillside reads as one composition from across the road. From closer up, you can pick out how the colors cross adjacent roofs and walls while the buildings retain their individual shapes.",
-      "transport": "Ask for the Valley of Colors viewing area in Balili along the Baguio–La Trinidad road. A La Trinidad-bound jeepney or taxi can drop you nearby. Use a marked crossing to reach the public side with the open view.",
+      "transport": "Ask for the Valley of Colors viewing area in Balili along the Baguio–La Trinidad road. A La Trinidad-bound jeepney or taxi can drop you nearby. Use a marked crossing to reach the public side with the open view. Use the roadside public viewing area by the hanging bridge in Balili. Take in the painted hillside from the public side before deciding whether to cross the bridge.",
       "tip": "The artwork is a living neighborhood. Enjoy it from the public viewing area, leave doorways clear, and keep out of residential lanes unless invited.",
       "photo": "Use a wide composition for the full slope, then zoom in for the color patterns without stepping into moving traffic or onto private stairs.",
       "next": "Bell Church Road is the next stop to look for if you are combining art and architecture at the Baguio boundary."
@@ -72,14 +90,23 @@
     "tl": {
       "intro": "Ang Colors of StoBoSa ay likhang-sining sa gilid ng bundok na binubuo ng mga bahay na tinitirhan sa Balili. Pinagsama sa pangalan ang Stonehill, Botiwtiw at Sadjap, ang tatlong pamayanang bumubuo sa makulay na dalisdis.",
       "highlight": "Mula sa kabilang panig ng kalsada, bumubuo ng iisang larawan ang dalisdis. Sa mas malapit na tingin, makikita kung paano nagdurugtong ang mga kulay sa bubong at dingding kahit magkakaiba ang hugis ng mga gusali.",
-      "transport": "Sabihin na sa tanawan ng Valley of Colors sa Balili ka pupunta sa kahabaan ng kalsadang Baguio–La Trinidad. Maaaring bumaba sa malapit mula sa dyip na papuntang La Trinidad o sa taksi. Tumawid sa nakatalagang tawiran patungo sa bukas na tanawan.",
+      "transport": "Sabihin na sa tanawan ng Valley of Colors sa Balili ka pupunta sa kahabaan ng kalsadang Baguio–La Trinidad. Maaaring bumaba sa malapit mula sa dyip na papuntang La Trinidad o sa taksi. Tumawid sa nakatalagang tawiran patungo sa bukas na tanawan. Sa Balili, pumunta sa pampublikong tanawan sa tabi ng kalsada malapit sa nakasabit na tulay. Tingnan muna ang makukulay na bahay mula sa pampublikong bahagi bago magpasiyang tumawid sa tulay.",
       "tip": "May mga nakatira sa mga bahay na makukulay. Manatili sa pampublikong tanawan, huwag humarang sa mga pintuan at pumasok lamang sa mga eskinita ng mga residente kung inanyayahan.",
       "photo": "Gumamit ng malawak na kuha para masama ang buong dalisdis, saka palapitin sa lente ang mga kulay nang hindi lumulusong sa kalsada o umaakyat sa pribadong hagdan.",
       "next": "Hanapin ang Bell Church Road para maisunod ang arkitektura ng templo sa pagtingin sa sining sa hangganan ng Baguio."
     },
     "image": "/gallery/nearby/valley-of-colors.webp",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Colors_of_Stobosa.jpg",
-    "imageCredit": "Department of Tourism – Cordillera Administrative Region / Wikimedia Commons"
+    "imageCredit": "Department of Tourism – Cordillera Administrative Region / Wikimedia Commons",
+    "placeId": "ChIJo7Bd_uejkTMRRTZ964PVlJs",
+    "rating": {
+      "value": 4.1,
+      "count": 2289,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=Colors+of+StoBoSa+%28Valley+of+Colors%29%2C+Balili%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJo7Bd_uejkTMRRTZ964PVlJs",
+      "source": "https://wanderlog.com/place/details/107790/valley-of-colors",
+      "sourceName": "Wanderlog · Google Maps"
+    }
   },
   {
     "slug": "mount-kalugong",
@@ -90,7 +117,7 @@
     "en": {
       "intro": "Mount Kalugong rises above La Trinidad and is best known for limestone formations separated by pines and paths. The name refers to a hat, a shape associated with one of the rocks.",
       "highlight": "The cultural village gives you more than one way to spend the visit. Look across the valley from a designated opening, then explore the pine grove and see the rock formations from ground level.",
-      "transport": "Tell your driver you need the Mount Kalugong Cultural Village entrance in Tawang, not the Mount Yangbew trailhead. If arriving by jeepney via La Trinidad, arrange the uphill connection and the return ride before setting out.",
+      "transport": "Tell your driver you need the Mount Kalugong Cultural Village entrance in Tawang, not the Mount Yangbew trailhead. If arriving by jeepney via La Trinidad, arrange the uphill connection and the return ride before setting out. Follow Kalugong Road uphill to the Cultural Village entrance in Tawang. At the fork, follow the sign for the Cultural Village.",
       "tip": "Stick to staff-designated paths around the limestone. Wet rock can be slippery and the gaps can be deep. Postpone the viewpoint if rain or fog makes the ground hard to see.",
       "photo": "Keep your feet on level ground and use a pine branch or limestone outcrop to frame the scene. A wider shot shows the relationship between the forest, rocks and valley.",
       "next": "Save Mount Yangbew for a separate hike or continue down to the Strawberry Farm for an easier second stop on the valley floor."
@@ -98,14 +125,23 @@
     "tl": {
       "intro": "Nasa itaas ng lambak ng La Trinidad ang Mount Kalugong. Kapansin-pansin dito ang mga batong apog sa pagitan ng mga punong pino at daanan. Ang pangalan ay tumutukoy sa sombrero, na inihahalintulad sa hugis ng isa sa mga bato.",
       "highlight": "May ilang paraan para tuklasin ang cultural village. Tumingin sa lambak mula sa nakatalagang tanawan, saka maglakad sa mga pino at pagmasdan ang mga bato mula sa lupa.",
-      "transport": "Sabihin sa drayber na sa pasukan ng Mount Kalugong Cultural Village sa Tawang ka pupunta. Iba ang pasukan paakyat sa Mount Yangbew. Kung magdidyip sa La Trinidad, ayusin muna ang sasakyan paakyat at pabalik.",
+      "transport": "Sabihin sa drayber na sa pasukan ng Mount Kalugong Cultural Village sa Tawang ka pupunta. Iba ang pasukan paakyat sa Mount Yangbew. Kung magdidyip sa La Trinidad, ayusin muna ang sasakyan paakyat at pabalik. Sundan ang paakyat na Kalugong Road patungo sa pasukan ng Cultural Village sa Tawang. Sa sangandaan, sundan ang karatula para sa Cultural Village.",
       "tip": "Sundin ang mga daanang itinuro ng tagapangasiwa. Madulas ang basang batong apog at maaaring malalim ang mga puwang sa pagitan. Ipagpaliban ang pagpunta sa tanawan kapag mahirap makita ang tatapakan dahil sa ulan o hamog.",
       "photo": "Pumuwesto sa patag na lupa at isama sa gilid ng kuha ang sanga ng pino o nakausling bato. Makikita sa malawak na larawan ang ugnayan ng gubat, mga bato at lambak.",
       "next": "Ilaan sa ibang lakad ang Mount Yangbew o bumaba sa Strawberry Farm para sa mas magaang ikalawang hinto sa kapatagan."
     },
     "image": "/gallery/nearby/mount-kalugong.webp",
     "imageSource": "https://commons.wikimedia.org/wiki/File:The_rock_formations_in_Mt_Kalugong.jpg",
-    "imageCredit": "Jp442 / Wikimedia Commons (CC BY-SA 3.0)"
+    "imageCredit": "Jp442 / Wikimedia Commons (CC BY-SA 3.0)",
+    "placeId": "ChIJB6cmEqKjkTMRyE0D3fWobnk",
+    "rating": {
+      "value": 4.5,
+      "count": 660,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=Mount+Kalugong+Cultural+Village%2C+Tawang%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJB6cmEqKjkTMRyE0D3fWobnk",
+      "source": "https://wanderlog.com/place/details/347155",
+      "sourceName": "Wanderlog · Google Maps"
+    }
   },
   {
     "slug": "mount-yangbew",
@@ -132,7 +168,16 @@
     "image": "/gallery/nearby/mount-yangbew.webp",
     "imageSource": "https://www.cordilleransun.com/2016/03/hiking-destination-in-la-trinidad-gets.html",
     "imageCredit": "The Cordillera Sun",
-    "operator": "Barangay Tawang"
+    "operator": "Barangay Tawang",
+    "placeId": "ChIJlVO1KFyjkTMRRwyHLEs2MDY",
+    "rating": {
+      "value": 4.6,
+      "count": 246,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=Mount+Yangbew+%28Mount+Jumbo%29%2C+Barangay+Tawang%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJlVO1KFyjkTMRRwyHLEs2MDY",
+      "source": "https://wanderlog.com/place/details/2010716/mt-yangbew",
+      "sourceName": "Wanderlog · Google Maps"
+    }
   },
   {
     "slug": "baguio-night-market",
@@ -197,7 +242,16 @@
     },
     "image": "/gallery/nearby/emilio-aguinaldo-museum.webp",
     "imageSource": "https://newsinfo.inquirer.net/1603507/aguinaldo-descendant-frayed-1st-ph-flag-losing-battle-with-time",
-    "imageCredit": "Inquirer News"
+    "imageCredit": "Inquirer News",
+    "placeId": "ChIJE600NEOhkTMRLxwwdAK_A48",
+    "rating": {
+      "value": 4.4,
+      "count": 68,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=Emilio+Aguinaldo+Museum%2C+Happy+Glen+Loop%2C+Baguio+City%2C+Benguet&query_place_id=ChIJE600NEOhkTMRLxwwdAK_A48",
+      "source": "https://www.google.com/maps/search/General%2BEmilio%2BAguinaldo%2BMuseum%2BBaguio",
+      "sourceName": "Google Maps"
+    }
   },
   {
     "slug": "philippine-military-academy",
@@ -224,7 +278,16 @@
     "operator": "Philippine Military Academy",
     "image": "/gallery/nearby/philippine-military-academy.webp",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Philippine_Military_Academy_main_gate.jpg",
-    "imageCredit": "National Historical Commission of the Philippines / Wikimedia Commons"
+    "imageCredit": "National Historical Commission of the Philippines / Wikimedia Commons",
+    "placeId": "ChIJaVEbAEChkTMRWrPPQQyMbj4",
+    "rating": {
+      "value": 4.7,
+      "count": 288,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=Philippine+Military+Academy%2C+Fort+Gregorio+del+Pilar%2C+Loakan+Road%2C+Baguio+City%2C+Benguet&query_place_id=ChIJaVEbAEChkTMRWrPPQQyMbj4",
+      "source": "https://wanderlog.com/place/details/555423",
+      "sourceName": "Wanderlog · Google Maps"
+    }
   },
   {
     "slug": "slu-museum-of-igorot-cultures",
@@ -259,6 +322,15 @@
     "hours": {
       "en": "Monday to Saturday, 8–11:30 a.m. and 1–4:30 p.m. Closed Sunday.",
       "tl": "Lunes hanggang Sabado, alas 8–11:30 ng umaga at ala 1–4:30 ng hapon. Sarado tuwing Linggo."
+    },
+    "placeId": "ChIJ-fdVr2ChkTMR0fOHwGgMeOo",
+    "rating": {
+      "value": 4.6,
+      "count": 30,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=SLU+Museum+of+Igorot+Cultures+and+Arts%2C+2F+Charles+Vath+Building%2C+Saint+Louis+University%2C+A.+Bonifacio+Street%2C+Baguio+City&query_place_id=ChIJ-fdVr2ChkTMR0fOHwGgMeOo",
+      "source": "https://wanderlog.com/place/details/30809/museo-de-artes-y-culturas",
+      "sourceName": "Wanderlog · Google Maps"
     }
   },
   {
@@ -285,6 +357,15 @@
     },
     "image": "/gallery/nearby/mount-costa.webp",
     "imageSource": "https://www.tripadvisor.com/Attraction_Review-g676743-d12173747-Reviews-Mount_Costa-La_Trinidad_Benguet_Province_Cordillera_Region_Luzon.html",
-    "imageCredit": "Mount Costa visitor photo / Tripadvisor"
+    "imageCredit": "Mount Costa visitor photo / Tripadvisor",
+    "placeId": "ChIJrRpOnT2ikTMRdvizMV4_cUo",
+    "rating": {
+      "value": 4.7,
+      "count": 726,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=Mount+Costa%2C+33+Pico%E2%80%93Lamtang+Road%2C+Puguis%2C+La+Trinidad%2C+Benguet&query_place_id=ChIJrRpOnT2ikTMRdvizMV4_cUo",
+      "source": "https://evendo.com/locations/philippines/luzon/landmark/mount-costa",
+      "sourceName": "Evendo · Google Maps"
+    }
   }
 ]
